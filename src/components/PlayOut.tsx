@@ -24,10 +24,12 @@ const STRENGTHS = [{ v: 1500, label: '1500' }, { v: 1800, label: '1800' }, { v: 
 const flip = (s: Score): Score => ({ cp: s.cp !== undefined ? -s.cp : undefined, mate: s.mate !== undefined ? -s.mate : undefined });
 const cpOf = (s: Score) => (s.mate !== undefined ? (s.mate > 0 ? 10000 : -10000) : s.cp ?? 0);
 
-export function PlayOut({ fen, analysis, onClose }: { fen: string; analysis?: AnalysisCache; onClose: () => void }) {
+export function PlayOut({ fen, analysis, onClose, side }: { fen: string; analysis?: AnalysisCache; onClose: () => void; side?: 'white' | 'black' }) {
   const prog = useProgress();
   const elo = prog.settings.playElo;
-  const me = position(fen).turn;                         // the student plays the side to move
+  const startTurn = position(fen).turn;
+  const me = side ?? startTurn;                          // the student's side (defaults to the side to move)
+  const pov = (s: Score | undefined) => (s && startTurn !== me ? flip(s) : s); // start-position scores -> my point of view
   const [hist, setHist] = useState<Ply[]>([{ fen }]);
   const [goal, setGoal] = useState<Goal | null>(null);
   const [busy, setBusy] = useState(false);
@@ -50,7 +52,8 @@ export function PlayOut({ fen, analysis, onClose }: { fen: string; analysis?: An
       if (pieceCount(fen) <= TB_MAX_PIECES) {
         const tb = await probe(fen);
         if (tb && alive) {
-          const o = outcome(tb.category);
+          const o0 = outcome(tb.category);
+          const o = startTurn === me ? o0 : o0 === 'win' ? 'loss' : o0 === 'loss' ? 'win' : o0;
           if (o === 'win') return setGoal({ kind: 'win', source: 'tablebase', target: 0, text: 'Tablebase: this is a theoretical win. Prove it against perfect defence.' });
           if (o === 'draw') return setGoal({ kind: 'draw', source: 'tablebase', target: 20, text: 'Tablebase: this is a theoretical draw. Hold it for 20 moves against perfect play.' });
           if (o === 'loss') return setGoal({ kind: 'hold', source: 'tablebase', target: 15, text: 'Tablebase: this is lost with perfect play. Make it as hard as possible: survive 15 moves.' });
@@ -65,6 +68,7 @@ export function PlayOut({ fen, analysis, onClose }: { fen: string; analysis?: An
         s = (await job.result.catch(() => null))?.lines[0]?.score;
       }
       if (!alive) return;
+      s = pov(s);
       setEvalMe(s);
       const cp = s ? cpOf(s) : 0;
       if (cp >= 150) setGoal({ kind: 'win', source: 'engine', target: 25, text: `You are better (${formatScore(s)}). Convert the advantage: checkmate, or reach a decisive position (+6) while keeping the edge.` });
@@ -73,6 +77,23 @@ export function PlayOut({ fen, analysis, onClose }: { fen: string; analysis?: An
     })();
     return () => { alive = false; };
   }, [fen]);
+
+  // ---- if the opponent is to move at the start (e.g. after an opening line), the engine moves first ----
+  useEffect(() => {
+    if (!goal || hist.length !== 1 || startTurn === me) return;
+    const g = ++gen.current;
+    setBusy(true);
+    (async () => {
+      let move: string | undefined;
+      if (pieceCount(fen) <= TB_MAX_PIECES) move = (await probe(fen))?.moves[0]?.uci;
+      if (!move) {
+        const r = engine().search(fen, elo ? { elo, movetime: 350 } : { depth: 12 });
+        cancelers.current.push(r.cancel);
+        move = (await r.result.catch(() => null))?.best;
+      }
+      if (move) reply([{ fen }], move, g); else setBusy(false);
+    })();
+  }, [goal, hist.length]);
 
   // ---- game-end checks shared by both sides ----
   function terminal(h: Ply[]): { kind: 'mate' | 'draw'; text: string } | null {

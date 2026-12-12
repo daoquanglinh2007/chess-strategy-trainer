@@ -18,7 +18,7 @@ export const KIND: Record<Step['type'], string> = {
   puzzle: 'Puzzle', concept: 'Concept', opening: 'Opening line', lichess: 'Practice', question: 'Question', master: 'Master game',
 };
 
-type Mode = { kind: 'task' } | { kind: 'explore'; fen: string; orientation: 'white' | 'black' } | { kind: 'play'; fen: string };
+type Mode = { kind: 'task' } | { kind: 'explore'; fen: string; orientation: 'white' | 'black' } | { kind: 'play'; fen: string; side?: 'white' | 'black' };
 
 export function StepView({ lesson, step, header, onSolved, checklist = true }: {
   lesson: Lesson; step: Step; header?: preact.ComponentChildren;
@@ -39,7 +39,7 @@ export function StepView({ lesson, step, header, onSolved, checklist = true }: {
     analysis: lesson.analysis, done,
     onSolved: (firstTry: boolean, hinted = false) => onSolved(firstTry, hinted),
     onExplore: (fen: string, orientation: 'white' | 'black') => setMode({ kind: 'explore', fen, orientation }),
-    onPlay: ('fen' in step && !playable(step.fen)) ? undefined : (fen: string) => { if (playable(fen)) setMode({ kind: 'play', fen }); },
+    onPlay: ('fen' in step && !playable(step.fen)) ? undefined : (fen: string, side?: 'white' | 'black') => { if (playable(fen)) setMode({ kind: 'play', fen, side }); },
   };
 
   return (
@@ -55,7 +55,7 @@ export function StepView({ lesson, step, header, onSolved, checklist = true }: {
         )}
       </div>
       {mode.kind === 'explore' && <Explorer fen={mode.fen} orientation={mode.orientation} onClose={() => setMode({ kind: 'task' })} />}
-      {mode.kind === 'play' && <PlayOut fen={mode.fen} analysis={lesson.analysis} onClose={() => setMode({ kind: 'task' })} />}
+      {mode.kind === 'play' && <PlayOut fen={mode.fen} side={mode.side} analysis={lesson.analysis} onClose={() => setMode({ kind: 'task' })} />}
       {mode.kind === 'task' && wantChecklist && !checklistDone && imb && (step.type === 'puzzle' || step.type === 'concept') && (
         <ImbalanceChecklist fen={step.fen} orientation={step.orientation} tag={imb}
           onSkip={() => setChecklistDone(true)}

@@ -14,7 +14,7 @@ export interface StepProps<S extends Step> {
   done: boolean;
   onSolved: (firstTry: boolean, hinted?: boolean) => void;
   onExplore: (fen: string, orientation: 'white' | 'black') => void;
-  onPlay?: (fen: string) => void;      // play the position out against Stockfish
+  onPlay?: (fen: string, side?: 'white' | 'black') => void;      // play the position out against Stockfish
 }
 
 const side = (c: 'white' | 'black') => (c === 'white' ? 'White' : 'Black');
@@ -213,7 +213,6 @@ export function OpeningView({ step, analysis, onSolved, onExplore, onPlay }: Ste
     for (const u of step.line.uci) { const r = playUci(pos, u); if (!r) break; pos = r.pos; }
     return fenOf(pos);
   }, [step.id]);
-  const playable = position(finalFen).turn === step.studentSide;
   return (
     <MoveTrainer
       stepKey={step.id + step.line.uci.join('')}
@@ -224,7 +223,7 @@ export function OpeningView({ step, analysis, onSolved, onExplore, onPlay }: Ste
       analysis={analysis}
       onSolved={onSolved}
       onExplore={(f) => onExplore(f, step.studentSide)}
-      onPlay={onPlay && playable ? () => onPlay(finalFen) : undefined}
+      onPlay={onPlay && (() => onPlay(finalFen, step.studentSide))}
       prompt={<>
         <span class="diag">Opening line</span> <b>{step.name}</b>
         <div class="task">Play {side(step.studentSide)}'s moves from the book; your opponent's replies are played for you.</div>
