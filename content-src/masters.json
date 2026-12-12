@@ -1,0 +1,2252 @@
+{
+ "pawn-chain": [
+  {
+   "type": "master",
+   "id": "m-chain-base-91yrpt",
+   "fen": "r2q1rk1/1p1bppbn/p2p2p1/n1pP3p/P1P1P2P/2NB1P2/1P2N1P1/R1BQ1RK1 b - - 2 13",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "b7b5"
+    ],
+    "san": [
+     "b5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "b5: this pawn move hits the enemy chain at c4. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Vallee, Louis",
+    "black": "Nijboer, Friso",
+    "whiteElo": 2401,
+    "blackElo": 2418,
+    "event": "Championnat de France des Clubs 2026 | Poule Basse",
+    "date": "2026-06-11",
+    "moveNo": 13,
+    "url": "https://lichess.org/broadcast/championnat-de-france-des-clubs-2026-poule-basse/round-1/YXT0BceO/OMKKnJma"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-vqkmug",
+   "fen": "1q3r1k/5rbp/3p1n2/p3p1p1/2P1Pp2/1PN2PP1/P1N3KP/2RQR3 b - - 0 25",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "g5g4"
+    ],
+    "san": [
+     "g4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "g4: this pawn move hits the enemy chain at f3. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Jake Shanty",
+    "black": "Aveskulov, Valeriy",
+    "whiteElo": 2408,
+    "blackElo": 2466,
+    "event": "SixDays Open Budapest September 2026",
+    "date": "2026-09-17",
+    "moveNo": 25,
+    "url": "https://lichess.org/broadcast/sixdays-open-budapest-september-2026/round-6/8yyqYVDq/BbLePtRO"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-5jq4qs",
+   "fen": "Q7/2q1bk1p/2p1p3/1p2P1p1/2pP2P1/2P1P3/6BP/6K1 b - - 2 33",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "c6c5"
+    ],
+    "san": [
+     "c5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "c5: this pawn move hits the enemy chain at d4. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Cruz, Cristhian",
+    "black": "Ticona Rocabado, Licael Roderick",
+    "whiteElo": 2445,
+    "blackElo": 2431,
+    "event": "Copa Independencia del Per\u00fa | ITT GM",
+    "date": "2026-07-22",
+    "moveNo": 33,
+    "url": "https://lichess.org/broadcast/copa-independencia-del-peru-itt-gm/round-1/qQACkh4b/Fx9jXy3a"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-g6r2cf",
+   "fen": "2rq2k1/5r1p/p2pb2b/n2Np1p1/P1P1Pp2/B1NQ1P2/6PP/1R3R1K w - - 0 22",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c4c5"
+    ],
+    "san": [
+     "c5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "c5: this pawn move hits the enemy chain at d6. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "San Martino - Bettalli Francesco",
+    "black": "Carmine - Lodici Lorenzo",
+    "whiteElo": 2401,
+    "blackElo": 2510,
+    "event": "La Giostra della Rocca - Monselice 2026",
+    "date": "2026-08-28",
+    "moveNo": 22,
+    "url": "https://lichess.org/broadcast/la-giostra-della-rocca-monselice-2026/round-4/uXEa6Vhs/00VptSeV"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-b5sn0f",
+   "fen": "3r3k/1b1rq1pp/2pp1p2/1p2nPP1/1N2PQ1P/2P5/1P2B1R1/3R2K1 b - - 4 36",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d6d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "d5: this pawn move hits the enemy chain at e4. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Kosteniuk, Alexandra",
+    "black": "Tsolakidou, Stavroula",
+    "whiteElo": 2504,
+    "blackElo": 2433,
+    "event": "2026 Cairns Cup",
+    "date": "2026-08-12",
+    "moveNo": 36,
+    "url": "https://lichess.org/broadcast/2026-cairns-cup/round-5/3WG8LvYL/ff9mUVce"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-t217b5",
+   "fen": "r2r2k1/1bp1qp2/1p2n1p1/p1p1p2p/4P3/P2PQ2P/1PP1NPPN/R4R1K b - - 1 19",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "c5c4"
+    ],
+    "san": [
+     "c4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "c4: this pawn move hits the enemy chain at d3. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Karthik Venkataraman",
+    "black": "Chasin, Nico",
+    "whiteElo": 2543,
+    "blackElo": 2470,
+    "event": "24th Int. Chess Tournament Spilimbergo 2026",
+    "date": "2026-08-15",
+    "moveNo": 19,
+    "url": "https://lichess.org/broadcast/24th-int-chess-tournament-spilimbergo-2026/round-9/EizHxjwP/nVNtLLHZ"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-apueir",
+   "fen": "r4rk1/1pnbqpbn/p2p2p1/2pPp1Pp/2P1PP1P/2N1B3/PP1N2Q1/R3KB1R w KQ - 1 17",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f4f5"
+    ],
+    "san": [
+     "f5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "f5: this pawn move hits the enemy chain at g6. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Abdisalimov, Abdimalik",
+    "black": "Suyarov, Mukhammadzokhid",
+    "whiteElo": 2528,
+    "blackElo": 2551,
+    "event": "3rd UzChess Cup 2026 | Challengers",
+    "date": "2026-06-07",
+    "moveNo": 17,
+    "url": "https://lichess.org/broadcast/3rd-uzchess-cup-2026-challengers/round-6/Im5uH0x0/UJHh1ID1"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-chain-base-xq0zkw",
+   "fen": "r2q1rk1/4b1np/2ppb1pB/p3p3/2P1Pp2/1PNB3P/P2Q1PP1/2RR2K1 w - - 0 21",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c4c5"
+    ],
+    "san": [
+     "c5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "chain-base",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "When pawn chains are locked, strike the enemy chain at its base.",
+   "explanation": "c5: this pawn move hits the enemy chain at d6. Undermining the chain's base weakens the whole chain and frees your position.",
+   "game": {
+    "white": "Anand, Viswanathan",
+    "black": "Firouzja, Alireza",
+    "whiteElo": 2721,
+    "blackElo": 2748,
+    "event": "Tech Mahindra Global Chess League 2026 | Preliminary Stage",
+    "date": "2026-08-31",
+    "moveNo": 21,
+    "url": "https://lichess.org/broadcast/tech-mahindra-global-chess-league-2026-preliminary-stage/pbg-alaskan-knights-triveni-continental-kings/2dkZyLUk/RyeJV9Vf"
+   }
+  }
+ ],
+ "doubled-rooks": [
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-hvzv62",
+   "fen": "r5k1/1q2bpp1/2p1p2p/1b6/1p1PQ3/1P2B1P1/R4P1P/3R2K1 w - - 4 26",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d1a1"
+    ],
+    "san": [
+     "Rda1"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rda1: doubling rooks on the a-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Di Benedetto, Edoardo",
+    "black": "Rios Gomez, Cristhian Camilo",
+    "whiteElo": 2473,
+    "blackElo": 2412,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Open | Matches 13-37",
+    "date": "2026-09-26",
+    "moveNo": 26,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-13-37/round-10/ztF7mWwC/33ekPrRW"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-kdo39o",
+   "fen": "1n3rk1/2rqbp1p/pp2p1p1/3pP3/1P1P4/PQRBPN2/6PP/2R3K1 b - - 1 21",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "f8c8"
+    ],
+    "san": [
+     "Rfc8"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rfc8: doubling rooks on the c-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Zielonka, Adam",
+    "black": "Sumets, Andrey",
+    "whiteElo": 2420,
+    "blackElo": 2513,
+    "event": "\"Chess week in Przeworsk\" Round Robin GM Norm Tournament 2026",
+    "date": "2026-06-10",
+    "moveNo": 21,
+    "url": "https://lichess.org/broadcast/chess-week-in-przeworsk-round-robin-gm-norm-tournament-2026/round-4/kMNgV7fS/GYCnXQtw"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-wpa939",
+   "fen": "8/R1b5/2k5/8/2pB1p1r/2Pb4/5RP1/4K3 w - - 6 42",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f2a2"
+    ],
+    "san": [
+     "Rfa2"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rfa2: doubling rooks on the a-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Yip, Carissa",
+    "black": "Kosteniuk, Alexandra",
+    "whiteElo": 2468,
+    "blackElo": 2495,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Women | Matches 1-25",
+    "date": "2026-09-23",
+    "moveNo": 42,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-women-matches-1-25/round-7/qMc4guBH/bId35f05"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-p746o0",
+   "fen": "r2r1b2/1b5p/1n1N1kp1/4p3/1PB1p3/7P/P1R2PP1/3RB1K1 w - - 3 45",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c2d2"
+    ],
+    "san": [
+     "Rcd2"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rcd2: doubling rooks on the d-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Ansat, Aldiyar",
+    "black": "Hong, Andrew",
+    "whiteElo": 2485,
+    "blackElo": 2592,
+    "event": "Aktobe Open 2026 - Vladimir Dvorkovich Memorial | Masters",
+    "date": "2026-06-07",
+    "moveNo": 45,
+    "url": "https://lichess.org/broadcast/aktobe-open-2026-vladimir-dvorkovich-memorial-masters/round-5/BJyrfqBu/FdRHLzTx"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-ixbcbc",
+   "fen": "r3k3/pp2n1pb/7p/3R4/2B5/6P1/Pr3P1P/4R1K1 w - - 0 26",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d5e5"
+    ],
+    "san": [
+     "Rde5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rde5: doubling rooks on the e-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Malek, Jan",
+    "black": "Kantans, Toms",
+    "whiteElo": 2560,
+    "blackElo": 2571,
+    "event": "Dru\u017cynowe Mistrzostwa Polski - Ekstraliga 2026",
+    "date": "2026-06-17",
+    "moveNo": 26,
+    "url": "https://lichess.org/broadcast/druzynowe-mistrzostwa-polski-ekstraliga-2026/round-2/5dsmg9Wa/pFeSc2Eo"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-jv6xmv",
+   "fen": "4r1k1/1b3pp1/3q3p/4p3/P2rP2n/6RP/B1RN1PP1/4Q1K1 b - - 2 35",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "e8d8"
+    ],
+    "san": [
+     "Rd8"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rd8: doubling rooks on the d-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Niemann, Hans Moke",
+    "black": "Vaishali, Rameshbabu",
+    "whiteElo": 2697,
+    "blackElo": 2452,
+    "event": "Total Chess World Championship Tour Pilot 2026 | Group Stage | D",
+    "date": "2026-11-12",
+    "moveNo": 35,
+    "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-group-stage-d/round-4/8hbFG5k9/kIL9MQh4"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-tvihqi",
+   "fen": "1rq3k1/5pb1/R1nprnpp/1pp1p3/4P2B/2PPN2P/1P1Q1PPN/4R1K1 w - - 2 24",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "e1a1"
+    ],
+    "san": [
+     "Rea1"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rea1: doubling rooks on the a-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Van Foreest, Jorden",
+    "black": "Karthikeyan, Murali",
+    "whiteElo": 2728,
+    "blackElo": 2661,
+    "event": "Championnat de France des Clubs 2026 | Elimination | Groupe B",
+    "date": "2026-06-07",
+    "moveNo": 24,
+    "url": "https://lichess.org/broadcast/championnat-de-france-des-clubs-2026-elimination-groupe-b/round-4/ijy7xKM3/nkKokzQX"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-doubled-rooks-du9s6z",
+   "fen": "8/1R1Rb2k/4r1p1/1P3r2/8/8/1P5P/1K6 b - - 1 45",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "f5e5"
+    ],
+    "san": [
+     "Rfe5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "doubled-rooks",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "One rook on a file is good. How do you make the pressure overwhelming?",
+   "explanation": "Rfe5: doubling rooks on the e-file doubles the pressure and makes it very hard for the opponent to challenge the file.",
+   "game": {
+    "white": "Aronian, Levon",
+    "black": "So, Wesley",
+    "whiteElo": 2738,
+    "blackElo": 2704,
+    "event": "Total Chess World Championship Tour Pilot 2026 | Finals",
+    "date": "2026-11-19",
+    "moveNo": 45,
+    "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-5-rapid/OLkWRjOE/McjqOnHD"
+   }
+  }
+ ],
+ "who-owns-the-file": [
+  {
+   "type": "master",
+   "id": "m-open-file-v3luc0",
+   "fen": "8/5p2/4r3/7p/2R1pP2/1P3kP1/P4P2/6K1 b - - 2 48",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "e6d6"
+    ],
+    "san": [
+     "Rd6"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rd6: the rook seizes the open d-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Khusenkhojaev, Mustafokhuja",
+    "black": "Noboa Silva, Kevin",
+    "whiteElo": 2404,
+    "blackElo": 2400,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Open | Matches 13-37",
+    "date": "2026-09-26",
+    "moveNo": 48,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-13-37/round-10/ztF7mWwC/PqTs5Y0Z"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-jmiipc",
+   "fen": "4K3/2r5/5p2/1p3k2/1P5p/5P2/1R4P1/8 w - - 5 45",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b2d2"
+    ],
+    "san": [
+     "Rd2"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rd2: the rook seizes the open d-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Barseghyan, Harutyun",
+    "black": "Marcelin, Cyril",
+    "whiteElo": 2461,
+    "blackElo": 2421,
+    "event": "Championnat de France des Clubs 2026 | Elimination | Groupe A",
+    "date": "2026-06-04",
+    "moveNo": 45,
+    "url": "https://lichess.org/broadcast/championnat-de-france-des-clubs-2026-elimination-groupe-a/round-1/sN00qhIT/a9XJ4JWM"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-kh9ee6",
+   "fen": "8/p2r3p/1p4p1/1P1kNp2/3p1P2/2bK2P1/5P1P/3R4 b - - 3 42",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d7c7"
+    ],
+    "san": [
+     "Rc7"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rc7: the rook seizes the open c-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Suleymanli, Suleyman",
+    "black": "Md Imran",
+    "whiteElo": 2412,
+    "blackElo": 2492,
+    "event": "Guba Open 2026 | Group A",
+    "date": "2026-09-08",
+    "moveNo": 42,
+    "url": "https://lichess.org/broadcast/guba-open-2026-group-a/round-7/xxbEMrah/bXZA6SwH"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-2b5q1m",
+   "fen": "1r3k1r/3p1pp1/1p2p1bp/p2qP3/3N1Q1P/P4P2/1P4P1/R2R2K1 w - - 2 27",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "a1c1"
+    ],
+    "san": [
+     "Rac1"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rac1: the rook seizes the open c-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Ahmad, Khagan",
+    "black": "Nguyen, Duc Hoa",
+    "whiteElo": 2524,
+    "blackElo": 2405,
+    "event": "Atyrau Open 2026 | Masters",
+    "date": "2026-10-17",
+    "moveNo": 27,
+    "url": "https://lichess.org/broadcast/atyrau-open-2026-masters/round-6/bPwB7mkh/wGL2iTCu"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-rtee3s",
+   "fen": "8/2p5/1p1p1k2/1P1Pn3/P1B3RP/8/3r4/6K1 w - - 1 47",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "g4f4"
+    ],
+    "san": [
+     "Rf4+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rf4+: the rook seizes the open f-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Kalogridis, Antonios",
+    "black": "Acs, Peter",
+    "whiteElo": 2429,
+    "blackElo": 2558,
+    "event": "Kanizsa Open 2026 | Group A | Top boards",
+    "date": "2026-08-20",
+    "moveNo": 47,
+    "url": "https://lichess.org/broadcast/kanizsa-open-2026-group-a-top-boards/round-6/zWV4fXne/TCvH6eFB"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-790aky",
+   "fen": "r5k1/5p1p/1p4pb/3B4/1R6/2P5/1P3P2/6K1 b - - 0 32",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "a8d8"
+    ],
+    "san": [
+     "Rd8"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rd8: the rook seizes the open d-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Gdanski, Jacek",
+    "black": "Neiksans, Arturs",
+    "whiteElo": 2478,
+    "blackElo": 2557,
+    "event": "Allsvenskan 26/27 (Swedish Team Championship)",
+    "date": "2026-11-07",
+    "moveNo": 32,
+    "url": "https://lichess.org/broadcast/allsvenskan-2627-swedish-team-championship/round-2/09x0RAmi/nZEVVizm"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-w122we",
+   "fen": "3rr3/pp4k1/2p2q2/3p4/3P1P1Q/2P1PR1P/P7/7K w - - 0 31",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f3g3"
+    ],
+    "san": [
+     "Rg3+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rg3+: the rook seizes the open g-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Svane, Frederik",
+    "black": "Sowinski, Pawel",
+    "whiteElo": 2657,
+    "blackElo": 2445,
+    "event": "Dru\u017cynowe Mistrzostwa Polski - Ekstraliga 2026",
+    "date": "2026-06-14",
+    "moveNo": 31,
+    "url": "https://lichess.org/broadcast/druzynowe-mistrzostwa-polski-ekstraliga-2026/round-9/vDIe5JG1/1v4FMl53"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-open-file-9abjp2",
+   "fen": "8/2R5/4N3/1kP5/3K4/6rP/4b3/8 w - - 1 39",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c7b7"
+    ],
+    "san": [
+     "Rb7+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "open-file",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Rooks need open files. Is there one that nobody controls yet?",
+   "explanation": "Rb7+: the rook seizes the open b-file before the opponent can contest it. Owning the file prepares an invasion of the 7th and 8th ranks.",
+   "game": {
+    "white": "Jumabayev, Rinat",
+    "black": "Amar, Elham",
+    "whiteElo": 2564,
+    "blackElo": 2567,
+    "event": "Fagernes International Autumn 2026 | GM",
+    "date": "2026-10-08",
+    "moveNo": 39,
+    "url": "https://lichess.org/broadcast/fagernes-international-autumn-2026-gm/round-7/tWSzFmNu/GTDYdZmg"
+   }
+  }
+ ],
+ "support-points": [
+  {
+   "type": "master",
+   "id": "m-outpost-10lke7",
+   "fen": "2r2rk1/1p2bppp/p2p1n2/q7/3QP3/2N5/bPPBB1PP/2KR3R w - - 0 16",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c3d5"
+    ],
+    "san": [
+     "Nd5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nd5: the knight settles on d5, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Kuru, Atilla",
+    "black": "Ahmad, Khagan",
+    "whiteElo": 2508,
+    "blackElo": 2487,
+    "event": "2026 T\u00fcrkiye Satran\u00e7 Ligi (Turkish League) | S\u00fcper Lig",
+    "date": "2026-08-10",
+    "moveNo": 16,
+    "url": "https://lichess.org/broadcast/2026-turkiye-satranc-ligi-turkish-league-super-lig/round-9/UTfOATVd/AtxfXHVG"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-879a",
+   "fen": "4r1k1/1p1r1pn1/p1n1p2q/2Pp2p1/NP1P2Pb/8/P2Q1PBB/1R1R2K1 w - - 8 25",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "a4b6"
+    ],
+    "san": [
+     "Nb6"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nb6: the knight settles on b6, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Elias Reyes, Jorge Roberto",
+    "black": "Iturrizaga Bonelli, Eduardo",
+    "whiteElo": 2509,
+    "blackElo": 2582,
+    "event": "9th Jugando con las Estrellas 2026",
+    "date": "2026-08-06",
+    "moveNo": 25,
+    "url": "https://lichess.org/broadcast/9th-jugando-con-las-estrellas-2026/round-7/1BYSDFG2/DOWLJOWx"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-t5ul50",
+   "fen": "4rrk1/1p2n1bp/7q/p1p5/2PNp3/1P2P1P1/P2R1R1P/2BQ2K1 w - - 0 24",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4b5"
+    ],
+    "san": [
+     "Nb5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nb5: the knight settles on b5, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Martirosyan, Haik M.",
+    "black": "Petkov, Momchil",
+    "whiteElo": 2661,
+    "blackElo": 2547,
+    "event": "Romanian Team Chess Championships 2026 | Men\u2019s Super League",
+    "date": "2026-10-09",
+    "moveNo": 24,
+    "url": "https://lichess.org/broadcast/romanian-team-chess-championships-2026-mens-super-league/round-7/wPZRidjI/BPdT1M0w"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-yq9s8q",
+   "fen": "2r5/k7/8/pP2P3/4N2P/7K/5PP1/8 w - - 0 41",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "e4d6"
+    ],
+    "san": [
+     "Nd6"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nd6: the knight settles on d6, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Nguyen, Thai Dai Van",
+    "black": "Grandelius, Nils",
+    "whiteElo": 2633,
+    "blackElo": 2603,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Open | Matches 13-37",
+    "date": "2026-09-27",
+    "moveNo": 41,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-13-37/round-11/smkNzAAT/WZmPzLoR"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-ip9pc9",
+   "fen": "3q1rk1/1b4p1/5p1p/1p1pNP2/1PpP2PP/2n1P1Q1/6B1/4R2K w - - 0 31",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "e5g6"
+    ],
+    "san": [
+     "Ng6"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Ng6: the knight settles on g6, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Kuzubov, Yuriy",
+    "black": "Svane, Frederik",
+    "whiteElo": 2603,
+    "blackElo": 2655,
+    "event": "CECLUB Primera Division Linares 2026",
+    "date": "2026-08-21",
+    "moveNo": 31,
+    "url": "https://lichess.org/broadcast/ceclub-primera-division-linares-2026/round-2/WnPl5Rie/NPat3vRu"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-2fkcn",
+   "fen": "r3rnk1/2p2pp1/1b2b2p/1p1pP3/p2P3q/1N1Q2RP/P1B2PP1/R1B3K1 w - - 0 21",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b3c5"
+    ],
+    "san": [
+     "Nc5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nc5: the knight settles on c5, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Rapport, Richard",
+    "black": "Van Foreest, Jorden",
+    "whiteElo": 2680,
+    "blackElo": 2601,
+    "event": "Total Chess World Championship Tour Pilot 2026 | Finals",
+    "date": "2026-11-19",
+    "moveNo": 21,
+    "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-finals/game-6-rapid/6x8Y9PvG/zOK00llp"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-u2v1h7",
+   "fen": "2r2k2/pp3pp1/2bn3p/P2pP2P/5N2/2PB1P2/3K2P1/R7 b - - 0 29",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d6c4"
+    ],
+    "san": [
+     "Nc4+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nc4+: the knight settles on c4, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Sarana, Alexey",
+    "black": "Niemann, Hans Moke",
+    "whiteElo": 2650,
+    "blackElo": 2675,
+    "event": "Jerusalem Masters 2026 | Round Robin",
+    "date": "2026-11-23",
+    "moveNo": 29,
+    "url": "https://lichess.org/broadcast/jerusalem-masters-2026-round-robin/round-2/W2mmYjck/lKZTlI9V"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-outpost-347iq2",
+   "fen": "r3k2r/Nb2p2p/1p3pp1/n2pN2n/2P5/1P4P1/P3PPBP/R2R2K1 w k - 1 18",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "a7b5"
+    ],
+    "san": [
+     "Nb5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "outpost",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Look for a square in the enemy camp that your pawns support and theirs can never attack.",
+   "explanation": "Nb5: the knight settles on b5, a support point: protected by a pawn and immune to enemy pawns. It can only be removed by trading a piece for it.",
+   "game": {
+    "white": "Bacrot, Etienne",
+    "black": "Erdogmus, Yagiz Kaan",
+    "whiteElo": 2612,
+    "blackElo": 2731,
+    "event": "41st European Chess Club Cup 2026 | Open",
+    "date": "2026-10-21",
+    "moveNo": 18,
+    "url": "https://lichess.org/broadcast/41st-european-chess-club-cup-2026-open/round-5/zd7N7QUW/ELEtyZO3"
+   }
+  }
+ ],
+ "active-rook": [
+  {
+   "type": "master",
+   "id": "m-seventh-46ohue",
+   "fen": "5k2/p1R3pp/8/5p2/P1Brb3/1P6/5KPP/8 b - - 1 33",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d4d2"
+    ],
+    "san": [
+     "Rd2+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rd2+: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Dimitrov, Radoslav",
+    "black": "Shogdzhiev, Roman",
+    "whiteElo": 2486,
+    "blackElo": 2445,
+    "event": "Serbian Super League 2026 | Open",
+    "date": "2026-09-26",
+    "moveNo": 33,
+    "url": "https://lichess.org/broadcast/serbian-super-league-2026-open/round-3/XRi23cAe/B8smh4b3"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-s9mvos",
+   "fen": "6k1/pp3ppp/4b3/8/8/PN1rPP2/P4KPP/2R5 w - - 2 29",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c1c7"
+    ],
+    "san": [
+     "Rc7"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rc7: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Zemlyanskii, Ivan",
+    "black": "Sammed Jaykumar, Shete",
+    "whiteElo": 2563,
+    "blackElo": 2420,
+    "event": "Atyrau Open 2026 | Masters",
+    "date": "2026-10-17",
+    "moveNo": 29,
+    "url": "https://lichess.org/broadcast/atyrau-open-2026-masters/round-6/bPwB7mkh/iCm8zLAX"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-pzgle4",
+   "fen": "6r1/p2k4/3P4/1pp1K3/8/P7/1P4P1/5R2 w - - 1 35",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f1f7"
+    ],
+    "san": [
+     "Rf7+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rf7+: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Adhiban, B.",
+    "black": "Ayush Sharma",
+    "whiteElo": 2573,
+    "blackElo": 2440,
+    "event": "1st Chola Chess Open International Grandmasters Chess Tournament 2026",
+    "date": "2026-11-04",
+    "moveNo": 35,
+    "url": "https://lichess.org/broadcast/1st-chola-chess-open-international-grandmasters-chess-tournament-2026/round-6/7CZRYgew/KVNYoTpL"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-32bsmm",
+   "fen": "r1br2k1/p3nppp/1p2p3/8/N7/6P1/PP1RPPBP/4K2R b K - 0 18",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d8d2"
+    ],
+    "san": [
+     "Rxd2"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rxd2: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Laurent-Paoli, Pierre",
+    "black": "Hansen, Sune Berg",
+    "whiteElo": 2550,
+    "blackElo": 2495,
+    "event": "41st European Chess Club Cup 2026 | Open",
+    "date": "2026-10-20",
+    "moveNo": 18,
+    "url": "https://lichess.org/broadcast/41st-european-chess-club-cup-2026-open/round-4/300Vue0W/WIhUTm2K"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-3uh39i",
+   "fen": "6k1/6p1/2R2p2/4p3/1r5p/5P1P/6P1/6K1 w - - 0 37",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c6c7"
+    ],
+    "san": [
+     "Rc7"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rc7: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Nitish Belurkar",
+    "black": "Navara, David",
+    "whiteElo": 2430,
+    "blackElo": 2619,
+    "event": "Sparkassen Chess Trophy 2026 | Open A",
+    "date": "2026-08-09",
+    "moveNo": 37,
+    "url": "https://lichess.org/broadcast/sparkassen-chess-trophy-2026-open-a/round-9/iRbI8VMJ/CbJRBPg0"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-7yh3ez",
+   "fen": "4r3/2pn2kp/1p6/pP3pn1/P1N5/2P3P1/6KP/3R4 w - - 0 33",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d1d7"
+    ],
+    "san": [
+     "Rxd7+"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rxd7+: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Michalik, Peter",
+    "black": "Daneshvar, Bardiya",
+    "whiteElo": 2543,
+    "blackElo": 2572,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Open | Matches 1-12",
+    "date": "2026-09-23",
+    "moveNo": 33,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-1-12/round-7/9l2TSddv/xeTH8rvf"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-qm6bxh",
+   "fen": "6k1/1b2br1p/p5p1/1p6/8/3R3P/B5P1/7K w - - 1 41",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d3d7"
+    ],
+    "san": [
+     "Rd7"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rd7: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Hong, Andrew",
+    "black": "Ivanchuk, Vasyl",
+    "whiteElo": 2604,
+    "blackElo": 2634,
+    "event": "CECLUB Primera Division Linares 2026",
+    "date": "2026-08-30",
+    "moveNo": 41,
+    "url": "https://lichess.org/broadcast/ceclub-primera-division-linares-2026/round-4/VhSJZLbt/QoTX2JXu"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-seventh-1t7f3i",
+   "fen": "8/1p1R4/p4k2/5p1p/5n2/PP3P2/7P/2r2NK1 b - - 0 35",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "c1c2"
+    ],
+    "san": [
+     "Rc2"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "seventh",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "In rook endgames activity is everything. Where does your rook do the most damage?",
+   "explanation": "Rc2: the rook reaches the 7th rank, attacking pawns from the side and cutting off the enemy king: the essence of an active rook.",
+   "game": {
+    "white": "Eljanov, Pavel",
+    "black": "Svane, Frederik",
+    "whiteElo": 2664,
+    "blackElo": 2662,
+    "event": "German Bundesliga 2026/27 (Schachbundesliga)",
+    "date": "2026-10-11",
+    "moveNo": 35,
+    "url": "https://lichess.org/broadcast/german-bundesliga-202627-schachbundesliga/round-3/Fj6C4C8U/ffUauxc0"
+   }
+  }
+ ],
+ "blockade": [
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-mbceo1",
+   "fen": "1k1r3r/pp4b1/4Pp2/1Nqp1Ppp/2n5/3Q2P1/PP4P1/1K1R1N1R w - - 1 27",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b5d4"
+    ],
+    "san": [
+     "Nd4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd4: a knight on d4, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Ftacnik, Lubomir",
+    "black": "Kostolansky, Sebastian Lukas",
+    "whiteElo": 2423,
+    "blackElo": 2427,
+    "event": "Majstrovstv\u00e1 Slovenska 2026 | Open",
+    "date": "2026-06-13",
+    "moveNo": 27,
+    "url": "https://lichess.org/broadcast/majstrovstva-slovenska-2026-open/round-2/znRp9q47/t3yHygab"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-bojc05",
+   "fen": "r1q3k1/pb3pp1/7p/R2pP3/4n3/2r2N1P/1Q3PP1/1B2R1K1 w - - 1 24",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f3d4"
+    ],
+    "san": [
+     "Nd4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd4: a knight on d4, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Williams, Simon K",
+    "black": "Czopor, Maciej",
+    "whiteElo": 2438,
+    "blackElo": 2455,
+    "event": "2026 British Chess Championships: Championship",
+    "date": "2026-08-07",
+    "moveNo": 24,
+    "url": "https://lichess.org/broadcast/2026-british-chess-championships-championship/round-7/gNsbH7XU/K5YKmhnl"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-qxhv59",
+   "fen": "r5k1/7p/3p2p1/3p1p2/1Pb2P1P/6P1/2PKN3/3R4 w - - 0 44",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "e2d4"
+    ],
+    "san": [
+     "Nd4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd4: a knight on d4, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Bogner, Sebastian",
+    "black": "Waldhausen Gordon, Frederick",
+    "whiteElo": 2547,
+    "blackElo": 2455,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Open | Matches 13-37",
+    "date": "2026-09-21",
+    "moveNo": 44,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-open-matches-13-37/round-5/05Y8xn7K/HTGiRw00"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-yd1obm",
+   "fen": "r1b2rk1/pp3ppp/2n2b2/q1Pp4/4n3/1PN1PN2/PB2BPPP/2RQK2R w K - 3 12",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f3d4"
+    ],
+    "san": [
+     "Nd4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd4: a knight on d4, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Dzagnidze, Nana",
+    "black": "Zhu, Jiner",
+    "whiteElo": 2478,
+    "blackElo": 2550,
+    "event": "46th FIDE Chess Olympiad Samarkand 2026 | Women | Matches 1-25",
+    "date": "2026-09-24",
+    "moveNo": 12,
+    "url": "https://lichess.org/broadcast/46th-fide-chess-olympiad-samarkand-2026-women-matches-1-25/round-8/aBkh1Bv5/E8zX7XCc"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-r1m3vg",
+   "fen": "1r1r1qk1/1b3pp1/4n1np/3pPN2/1b6/1B2BN1P/5PP1/2RQ2RK w - - 6 29",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f3d4"
+    ],
+    "san": [
+     "N3d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "N3d4: a knight on d4, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Rapport, Richard",
+    "black": "Dai, Changren",
+    "whiteElo": 2729,
+    "blackElo": 2539,
+    "event": "2026 Chinese Chess League Division A | Round-Robin R1-6",
+    "date": "2026-06-22",
+    "moveNo": 29,
+    "url": "https://lichess.org/broadcast/2026-chinese-chess-league-division-a-round-robin-r1-6/round-6/CMr4QWFN/Z3Crwao8"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-vdr7eq",
+   "fen": "r3r1k1/5ppp/5n2/p1Rp4/q7/B1P2N2/4bPPP/R1Q3K1 w - - 0 24",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "f3d4"
+    ],
+    "san": [
+     "Nd4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd4: a knight on d4, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Mamedov, Rauf",
+    "black": "Inarkiev, Ernesto",
+    "whiteElo": 2639,
+    "blackElo": 2641,
+    "event": "2026 T\u00fcrkiye Satran\u00e7 Ligi (Turkish League) | S\u00fcper Lig",
+    "date": "2026-08-10",
+    "moveNo": 24,
+    "url": "https://lichess.org/broadcast/2026-turkiye-satranc-ligi-turkish-league-super-lig/round-9/UTfOATVd/MlAUpHay"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-85cs78",
+   "fen": "2R5/5pkp/4pnp1/8/1q1P4/2pQ2P1/5P1P/6K1 b - - 7 35",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "f6d5"
+    ],
+    "san": [
+     "Nd5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd5: a knight on d5, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Maghsoodloo, Parham",
+    "black": "Bortnyk, Olexandr",
+    "whiteElo": 2705,
+    "blackElo": 2604,
+    "event": "Esports World Cup 2026 | Play-in",
+    "date": "2026-08-11",
+    "moveNo": 35,
+    "url": "https://lichess.org/broadcast/esports-world-cup-2026-play-in/lower-round-2/lo4AooUY/GGaSHv5a"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-blockade-byobam",
+   "fen": "r1bq1rk1/pp2bpnp/2p1pnpB/4N3/P2P2P1/2NQ4/1PB2P1P/R3R1K1 b - - 4 16",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "f6d5"
+    ],
+    "san": [
+     "Nd5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-blockade",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Stop the isolated pawn in its tracks. Which piece blockades best?",
+   "explanation": "Nd5: a knight on d5, directly in front of the isolated pawn, is the ideal blockader: no pawn can drive it away and it eyes key squares in both camps.",
+   "game": {
+    "white": "Mamedyarov, Shakhriyar",
+    "black": "Aronian, Levon",
+    "whiteElo": 2612,
+    "blackElo": 2714,
+    "event": "Total Chess World Championship Tour Pilot 2026 | Semifinals",
+    "date": "2026-11-17",
+    "moveNo": 16,
+    "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-semifinals/game-4-blitz/MlzaWZ8A/wmRMqHxB"
+   }
+  }
+ ],
+ "isolated-pawns": [
+  {
+   "type": "master",
+   "id": "m-iqp-break-m4ig9k",
+   "fen": "r1bq1rk1/pp3ppp/3b1n2/3p4/8/1PN1PB2/PBQ2PPP/R3K2R b KQ - 0 12",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d5d4"
+    ],
+    "san": [
+     "d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d4: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Peyrer, Konstantin",
+    "black": "Korneev, Oleg",
+    "whiteElo": 2498,
+    "blackElo": 2423,
+    "event": "Dutch Meesterklasse 2026-2027",
+    "date": "2026-10-31",
+    "moveNo": 12,
+    "url": "https://lichess.org/broadcast/dutch-meesterklasse-2026-2027/round-3/WXqRYeQ6/oLE54qd7"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-8yaqs5",
+   "fen": "1rr3k1/p4q1p/3QNppb/8/2pP4/5N2/PPb2PPP/R3R1K1 w - - 8 23",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d5: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Szpar, Milosz",
+    "black": "Admiraal, Miguoel",
+    "whiteElo": 2507,
+    "blackElo": 2474,
+    "event": "Amagers 100\u00e5rs jubil\u00e6umsturnering - GM & IM",
+    "date": "2026-10-14",
+    "moveNo": 23,
+    "url": "https://lichess.org/broadcast/amagers-100ars-jubilumsturnering-gm-im/round-5/9eklORMM/XtdxK6Jj"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-j706rn",
+   "fen": "r3rnk1/p2n1ppp/2bq4/1p3BPP/2pPp3/2N2N2/PPQ2P2/1K1R3R w - - 0 21",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d5: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Braun, Arik",
+    "black": "Sawlin, Leonid",
+    "whiteElo": 2587,
+    "blackElo": 2410,
+    "event": "German Bundesliga 2026/27 (Schachbundesliga)",
+    "date": "2026-11-14",
+    "moveNo": 21,
+    "url": "https://lichess.org/broadcast/german-bundesliga-202627-schachbundesliga/round-5/ZoRDAS90/VsOXwj0N"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-u8uxsd",
+   "fen": "8/p7/5p1k/2R4P/3PK3/6N1/5r2/3n4 w - - 2 53",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d5: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Amar, Elham",
+    "black": "Nemec, Jachym",
+    "whiteElo": 2581,
+    "blackElo": 2477,
+    "event": "DOLE Open Aix-en-Provence 2026",
+    "date": "2026-07-21",
+    "moveNo": 53,
+    "url": "https://lichess.org/broadcast/dole-open-aix-en-provence-2026/round-4/ldXbtbuN/nUhobFNE"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-23ciib",
+   "fen": "1nr3k1/q1r1bppp/pp2p3/8/Pn1P4/1PN3P1/3BQPBP/R1R3K1 w - - 5 23",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d5: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "L'Ami, Erwin",
+    "black": "Tiviakov, Sergei",
+    "whiteElo": 2592,
+    "blackElo": 2530,
+    "event": "Dutch Championship 2026 Open",
+    "date": "2026-07-06",
+    "moveNo": 23,
+    "url": "https://lichess.org/broadcast/dutch-championship-2026-open/round-21/HiuGvi6s/8BoCj9yJ"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-kjoxvf",
+   "fen": "2rr2k1/p1R2pp1/Np3bnp/3p4/1P4P1/6BP/P3PPK1/3R4 b - - 0 27",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d5d4"
+    ],
+    "san": [
+     "d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d4: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Makhnev, Denis",
+    "black": "Kovalenko, Igor",
+    "whiteElo": 2562,
+    "blackElo": 2672,
+    "event": "KazChess Masters Almaty 2026",
+    "date": "2026-07-03",
+    "moveNo": 27,
+    "url": "https://lichess.org/broadcast/kazchess-masters-almaty-2026/round-4/vWSFYIaf/XA11L5SQ"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-13e3dk",
+   "fen": "rn1r2k1/pp3ppp/4b3/3p4/2B5/2N1PP2/PP3P1P/3RK2R b K - 1 14",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d5d4"
+    ],
+    "san": [
+     "d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d4: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Martirosyan, Haik M.",
+    "black": "Gumularz, Szymon",
+    "whiteElo": 2662,
+    "blackElo": 2625,
+    "event": "Rubinstein Chess Festival 2026 - ALREH GM Round-Robin",
+    "date": "2026-08-21",
+    "moveNo": 14,
+    "url": "https://lichess.org/broadcast/rubinstein-chess-festival-2026-alreh-gm-round-robin/round-7/teDbZOJD/arHv6wkk"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-iqp-break-xjkvhn",
+   "fen": "r1bq1rk1/1pp1bpp1/2n4p/8/p2P4/P3NN1P/1P1BRPP1/R2Q2K1 w - - 2 19",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "iqp-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "The isolated pawn gives its owner space and activity; sometimes the pawn itself is the lever.",
+   "explanation": "d5: the owner of the isolani breaks with d5 at the right moment, opening lines for the active pieces before the pawn can become a static weakness.",
+   "game": {
+    "white": "Martirosyan, Haik M.",
+    "black": "Harikrishna, Pentala",
+    "whiteElo": 2661,
+    "blackElo": 2648,
+    "event": "41st European Chess Club Cup 2026 | Open",
+    "date": "2026-10-22",
+    "moveNo": 19,
+    "url": "https://lichess.org/broadcast/41st-european-chess-club-cup-2026-open/round-6/ODwnQra2/IPUchmiu"
+   }
+  }
+ ],
+ "minority-attack": [
+  {
+   "type": "master",
+   "id": "m-minority-attack-cgbwzv",
+   "fen": "4r1k1/pp3p1p/1qpr2p1/3p4/1P1Pn3/3BP2P/P1Q2PP1/1R3RK1 w - - 0 22",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b4b5"
+    ],
+    "san": [
+     "b5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b5: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Ibrahimli, Murad",
+    "black": "Guliyev, Namig",
+    "whiteElo": 2441,
+    "blackElo": 2444,
+    "event": "Shirvan Open 2026 | Group A",
+    "date": "2026-10-20",
+    "moveNo": 22,
+    "url": "https://lichess.org/broadcast/shirvan-open-2026-group-a/round-5/HVKVmY5E/VVTr6P3L"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-6klsdf",
+   "fen": "2r1r1k1/pp2qpp1/n1p2n1p/Q2p4/1P1P1B2/P5P1/4PPBP/1R3RK1 w - - 2 20",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b4b5"
+    ],
+    "san": [
+     "b5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b5: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Hausrath, Daniel",
+    "black": "Kuipers, Stefan",
+    "whiteElo": 2516,
+    "blackElo": 2454,
+    "event": "Jan Timman Schaal 2026 | Jan Timman Schaal",
+    "date": "2026-09-13",
+    "moveNo": 20,
+    "url": "https://lichess.org/broadcast/jan-timman-schaal-2026-jan-timman-schaal/halve-finale-partij-2/eLvkBw9O/yEoDRImd"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-pf96i8",
+   "fen": "r2qr1k1/1bpn1ppp/1p1b1n2/p2p4/1P1P4/PQNBPN2/1B3PPP/R4RK1 w - - 2 14",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b4b5"
+    ],
+    "san": [
+     "b5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b5: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Swinkels, Robin",
+    "black": "Shengelia, David",
+    "whiteElo": 2473,
+    "blackElo": 2503,
+    "event": "German Bundesliga 2026/27 (Schachbundesliga)",
+    "date": "2026-11-13",
+    "moveNo": 14,
+    "url": "https://lichess.org/broadcast/german-bundesliga-202627-schachbundesliga/round-4/LHHlsufz/nyFD0XkI"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-pcjke6",
+   "fen": "r2n2k1/1bp1rpp1/1p1q3p/p2p4/3Pn3/PP2P1P1/2RN1PBP/R2QB1K1 w - - 6 21",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b3b4"
+    ],
+    "san": [
+     "b4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b4: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Banusz, Tamas",
+    "black": "Stankovic, Milos",
+    "whiteElo": 2572,
+    "blackElo": 2408,
+    "event": "35. ekipno prvenstvo Hrvatske 2026 (Croatian Team Championship) - 1. B H\u0160L",
+    "date": "2026-11-26",
+    "moveNo": 21,
+    "url": "https://lichess.org/broadcast/35-ekipno-prvenstvo-hrvatske-2026-croatian-team-championship-1-b-hsl/round-6/fCb6OUXn/U6yuTIs5"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-qwdhc0",
+   "fen": "r2qr1k1/1bp2ppp/1pnb4/p2p4/1P1P4/P4NP1/1BR1PPBP/3Q1RK1 w - - 0 16",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b4b5"
+    ],
+    "san": [
+     "b5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b5: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Kourkoulos-Arditis, Stamatis",
+    "black": "Tilicheev, Viacheslav",
+    "whiteElo": 2570,
+    "blackElo": 2430,
+    "event": "35th Kavala Open Chess Tournament \"Vasilis Theodoridis\" | Group A",
+    "date": "2026-08-02",
+    "moveNo": 16,
+    "url": "https://lichess.org/broadcast/35th-kavala-open-chess-tournament-vasilis-theodoridis-group-a/round-7/IxebtI6q/pSiYiUVx"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-ftdhxt",
+   "fen": "r1bq1rk1/pp3ppp/2p3n1/b2pP3/3P1n2/5N2/PPBN1PPP/1RBQR1K1 w - - 3 15",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b2b4"
+    ],
+    "san": [
+     "b4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b4: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Alexakis, Dimitris",
+    "black": "Samant Aditya S",
+    "whiteElo": 2534,
+    "blackElo": 2535,
+    "event": "FIDE World University Team Chess Championship 2026 (Finals) | Pool C",
+    "date": "2026-08-03",
+    "moveNo": 15,
+    "url": "https://lichess.org/broadcast/fide-world-university-team-chess-championship-2026-finals-pool-c/round-2-game-1/aZD35Kx7/WzxbjmnK"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-aubbhn",
+   "fen": "2b4r/3rkppp/1q6/1p1p4/2pP4/2N3P1/1P2PP1P/R2Q1RK1 w - - 0 18",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b2b4"
+    ],
+    "san": [
+     "b4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b4: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Korobov, Anton",
+    "black": "Solodovnichenko, Yuri",
+    "whiteElo": 2608,
+    "blackElo": 2510,
+    "event": "Championnat de France des Clubs 2026 | Elimination | Groupe B",
+    "date": "2026-06-05",
+    "moveNo": 18,
+    "url": "https://lichess.org/broadcast/championnat-de-france-des-clubs-2026-elimination-groupe-b/round-2/J9a397s7/z1BeEXWB"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-minority-attack-mwownr",
+   "fen": "r3kb1r/pp1n1ppp/2p2n2/3p4/3P1N2/1PN1PP2/1PbB2PP/R3KB1R w KQkq - 0 12",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "b3b4"
+    ],
+    "san": [
+     "b4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "minority-attack",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Two queenside pawns against three: use them as a battering ram against the enemy c-pawn.",
+   "explanation": "b4: the minority attack. The b-pawn advances to exchange on the c-file, leaving the opponent with a weak pawn on a half-open file, a long-term target for the rooks.",
+   "game": {
+    "white": "Sargsyan, Shant",
+    "black": "Saric, Ivan",
+    "whiteElo": 2648,
+    "blackElo": 2630,
+    "event": "35. ekipno prvenstvo Hrvatske 2026 (Croatian Team Championship) - 1. A H\u0160L",
+    "date": "2026-11-26",
+    "moveNo": 12,
+    "url": "https://lichess.org/broadcast/35-ekipno-prvenstvo-hrvatske-2026-croatian-team-championship-1-a-hsl/round-6/Z7694HAY/gHoLKDld"
+   }
+  }
+ ],
+ "hanging-pawns": [
+  {
+   "type": "master",
+   "id": "m-hanging-break-l419z4",
+   "fen": "7r/3nk3/1p1rp1p1/pR3p2/P1PPR2p/7P/2B2PP1/6K1 w - - 0 32",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "c4c5"
+    ],
+    "san": [
+     "c5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "c5: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Wang, Shixu B",
+    "black": "Psyk, Radoslaw",
+    "whiteElo": 2457,
+    "blackElo": 2470,
+    "event": "FISU World University Championship Mind Sports 2026 | Classical | Men",
+    "date": "2026-10-13",
+    "moveNo": 32,
+    "url": "https://lichess.org/broadcast/fisu-world-university-championship-mind-sports-2026-classical-men/round-6/o1vT6sHT/svz3PFC8"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-jvh2rt",
+   "fen": "2rr2k1/pb2bp1p/3qnnp1/2pp4/N7/1P2PN1Q/PB3PPP/1BRR2K1 b - - 3 19",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d5d4"
+    ],
+    "san": [
+     "d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d4: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Kornienko, Konstantin",
+    "black": "Bocharov, Dmitry",
+    "whiteElo": 2401,
+    "blackElo": 2534,
+    "event": "Oskemen Open 2026 | Masters",
+    "date": "2026-07-21",
+    "moveNo": 19,
+    "url": "https://lichess.org/broadcast/oskemen-open-2026-masters/round-1/k8pZDtK5/EcmIxLvR"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-h9n7z5",
+   "fen": "r4rk1/ppqnbppp/2n1p3/8/2PPN3/1Q3N2/PB3PPP/R4RK1 w - - 5 16",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d5: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Marendole - Lumachi Gabriele",
+    "black": "Ca Oddo - Martinovici Ilia",
+    "whiteElo": 2404,
+    "blackElo": 2537,
+    "event": "La Giostra della Rocca - Monselice 2026",
+    "date": "2026-08-28",
+    "moveNo": 16,
+    "url": "https://lichess.org/broadcast/la-giostra-della-rocca-monselice-2026/round-2/I3hODlQc/KmRQ2SsM"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-iwaifi",
+   "fen": "rn3rk1/pb1qbppp/5n2/2pp2B1/7N/2N3P1/PP2PPBP/R2QR1K1 b - - 3 12",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d5d4"
+    ],
+    "san": [
+     "d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d4: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Pultinevicius, Paulius",
+    "black": "Ben Ari, Yannay",
+    "whiteElo": 2554,
+    "blackElo": 2470,
+    "event": "Kanizsa Open 2026 | Group A | Top boards",
+    "date": "2026-08-21",
+    "moveNo": 12,
+    "url": "https://lichess.org/broadcast/kanizsa-open-2026-group-a-top-boards/round-7/fGq2KEB8/9thdrGIz"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-oyx9yx",
+   "fen": "2rqr1k1/p4ppp/bpn2n2/4p3/2PP4/P1BB1P2/4N1PP/2RQK2R w K - 0 20",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d5: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Markus, Robert",
+    "black": "Vaibhav, Suri",
+    "whiteElo": 2531,
+    "blackElo": 2569,
+    "event": "1. Bundesliga Austria 2026/2027",
+    "date": "2026-11-28",
+    "moveNo": 20,
+    "url": "https://lichess.org/broadcast/1-bundesliga-austria-20262027/round-4/LO6J7HvU/pMHoqYWb"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-of5vhj",
+   "fen": "2rr2k1/pb3ppp/1p2pnn1/P4q2/2PP4/1Q3N1P/1B2BPP1/2RR2K1 w - - 1 21",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d5: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Suleymanli, Aydin",
+    "black": "Aroshidze, Levan",
+    "whiteElo": 2679,
+    "blackElo": 2521,
+    "event": "41st European Chess Club Cup 2026 | Open",
+    "date": "2026-10-18",
+    "moveNo": 21,
+    "url": "https://lichess.org/broadcast/41st-european-chess-club-cup-2026-open/round-2/ETE9LeyG/JRreUCQ4"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-t40q8f",
+   "fen": "2rr2k1/5ppn/1p2p3/p5P1/q1PP1Q1p/5P2/6KP/B1RR4 w - - 1 31",
+   "orientation": "white",
+   "line": {
+    "uci": [
+     "d4d5"
+    ],
+    "san": [
+     "d5"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "White to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d5: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Krzyzanowski, Marcin",
+    "black": "Duda, Jan-Krzysztof",
+    "whiteElo": 2493,
+    "blackElo": 2743,
+    "event": "Szachy w Ustroniu \u0141\u0105cz\u0105 Pokolenia | Mokate",
+    "date": "2026-08-02",
+    "moveNo": 31,
+    "url": "https://lichess.org/broadcast/szachy-w-ustroniu-acza-pokolenia-mokate/round-8/nQD79wwy/p7Frvnqo"
+   }
+  },
+  {
+   "type": "master",
+   "id": "m-hanging-break-3n8vl3",
+   "fen": "1n1q1rk1/r4ppp/b2b1n2/p1ppN3/5B2/2N3P1/PPQ1PPBP/3RR1K1 b - - 5 15",
+   "orientation": "black",
+   "line": {
+    "uci": [
+     "d5d4"
+    ],
+    "san": [
+     "d4"
+    ],
+    "nags": [
+     "!"
+    ]
+   },
+   "theme": "hanging-break",
+   "prompt": "Black to play. Find the move the master chose.",
+   "hint": "Hanging pawns are dynamic: use them before they become targets.",
+   "explanation": "d4: the hanging pawns advance at the right moment, opening lines and gaining space instead of waiting to be attacked.",
+   "game": {
+    "white": "Assaubayeva, Bibisara",
+    "black": "Carlsen, Magnus",
+    "whiteElo": 2424,
+    "blackElo": 2860,
+    "event": "Total Chess World Championship Tour Pilot 2026 | Semifinals",
+    "date": "2026-11-17",
+    "moveNo": 15,
+    "url": "https://lichess.org/broadcast/total-chess-world-championship-tour-pilot-2026-semifinals/game-8-blitz/m2m1nxI1/UHCGzX5i"
+   }
+  }
+ ]
+}

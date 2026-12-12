@@ -168,7 +168,7 @@ function onGame(game: Game<PgnNodeData>) {
   let ply = 0;
   const meta: MasterStep['game'] = {
     white: h.get('White') ?? '?', black: h.get('Black') ?? '?', whiteElo: we, blackElo: be,
-    event: h.get('Event') ?? h.get('BroadcastName') ?? '', date: (h.get('Date') ?? '').replace(/\./g, '-'), moveNo: 0,
+    event: h.get('BroadcastName') ?? h.get('Event') ?? '', date: (h.get('Date') ?? '').replace(/\./g, '-'), moveNo: 0,
     url: h.get('GameURL') ?? undefined,
   };
   const key = h.get('GameURL') ?? `${meta.white}-${meta.black}-${meta.date}`;

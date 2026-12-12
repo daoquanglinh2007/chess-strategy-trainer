@@ -34,7 +34,7 @@ export function CoursePage({ id }: { id: string }) {
           <ol class="lessons">
             {u.lessons.map((l) => {
               const steps = p.steps[l.id] ?? {};
-              const total = l.counts.puzzles + l.counts.concepts + l.counts.openings + l.counts.lichess + (l.counts.questions ?? 0);
+              const total = l.counts.puzzles + l.counts.concepts + l.counts.openings + l.counts.lichess + (l.counts.questions ?? 0) + (l.counts.masters ?? 0);
               const doneN = Object.values(steps).filter((s) => s.done).length;
               const complete = !!p.lessonsDone[l.id];
               return (
@@ -46,6 +46,7 @@ export function CoursePage({ id }: { id: string }) {
                       {l.counts.openings > 0 && <span class="tag opening">{l.counts.openings} lines</span>}
                       {l.counts.puzzles > 0 && <span class="tag puzzle">{l.counts.puzzles} puzzles</span>}
                       {l.counts.concepts > 0 && <span class="tag concept">{l.counts.concepts} checks</span>}
+                      {(l.counts.masters ?? 0) > 0 && <span class="tag master">{l.counts.masters} master games</span>}
                       {(l.counts.questions ?? 0) > 0 && <span class="tag question">{l.counts.questions} {l.counts.questions === 1 ? 'question' : 'questions'}</span>}
                       {l.counts.lichess > 0 && <span class="tag lichess">{l.counts.lichess} practice</span>}
                       {total === 0 && <span class="tag">reading</span>}

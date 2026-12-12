@@ -45,7 +45,7 @@ export function Home() {
       <section class="courses">
         {index.courses.map((c) => {
           const r = courseProgress(c, p);
-          const puzzles = c.units.reduce((n, u) => n + u.lessons.reduce((m, l) => m + l.counts.puzzles + l.counts.lichess + l.counts.concepts + l.counts.openings + (l.counts.questions ?? 0), 0), 0);
+          const puzzles = c.units.reduce((n, u) => n + u.lessons.reduce((m, l) => m + l.counts.puzzles + l.counts.lichess + l.counts.concepts + l.counts.openings + (l.counts.questions ?? 0) + (l.counts.masters ?? 0), 0), 0);
           return (
             <a class="card course-card" href={href.course(c.id)} key={c.id}>
               <div class="icon">{ICON[c.id] ?? '♟'}</div>
