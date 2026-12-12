@@ -4,7 +4,7 @@ import type { DrawShape } from 'chessground/draw';
 import { Board } from './Board';
 import { MoveTrainer } from './MoveTrainer';
 import { position, fenOf, playUci, lastMoveKeys, checkColor, numberedSans, START_FEN } from '../lib/chess';
-import type { AnalysisCache, ConceptCheck, ConceptStep, LichessStep, OpeningStep, PuzzleStep, QuestionStep, Step } from '../lib/types';
+import type { AnalysisCache, ConceptCheck, ConceptStep, LichessStep, MasterStep, OpeningStep, PuzzleStep, QuestionStep, Step } from '../lib/types';
 import type { Chess } from 'chessops/chess';
 import type { Move } from 'chessops';
 
@@ -12,8 +12,9 @@ export interface StepProps<S extends Step> {
   step: S;
   analysis: AnalysisCache;
   done: boolean;
-  onSolved: (firstTry: boolean) => void;
+  onSolved: (firstTry: boolean, hinted?: boolean) => void;
   onExplore: (fen: string, orientation: 'white' | 'black') => void;
+  onPlay?: (fen: string) => void;      // play the position out against Stockfish
 }
 
 const side = (c: 'white' | 'black') => (c === 'white' ? 'White' : 'Black');
@@ -100,7 +101,7 @@ function Notes({ step }: { step: ConceptStep | PuzzleStep }) {
 }
 
 // ---------- concept step ----------
-export function ConceptView({ step, onSolved, onExplore, done }: StepProps<ConceptStep>) {
+export function ConceptView({ step, onSolved, onExplore, onPlay, done }: StepProps<ConceptStep>) {
   const check = step.check;
   const [answered, setAnswered] = useState(done);
   const [clicks, setClicks] = useState<string[]>([]);
@@ -160,7 +161,10 @@ export function ConceptView({ step, onSolved, onExplore, done }: StepProps<Conce
                 <LineStepper fen={step.fen} sans={step.demo.san} nags={step.demo.nags} i={line.i} setI={line.setI} max={line.states.length - 1} />
               </>
             )}
-            {!step.setup && <div class="actions"><button class="btn ghost" onClick={() => onExplore(showFen, step.orientation)}>Analyse with Stockfish</button></div>}
+            {!step.setup && <div class="actions">
+              {onPlay && <button class="btn primary" onClick={() => onPlay(step.fen)}>▶ Play it out vs Stockfish</button>}
+              <button class="btn ghost" onClick={() => onExplore(showFen, step.orientation)}>Analyse with Stockfish</button>
+            </div>}
           </div>
         )}
       </div>
@@ -169,7 +173,7 @@ export function ConceptView({ step, onSolved, onExplore, done }: StepProps<Conce
 }
 
 // ---------- puzzle step (book diagram with a move to find) ----------
-export function PuzzleView({ step, analysis, onSolved, onExplore }: StepProps<PuzzleStep>) {
+export function PuzzleView({ step, analysis, onSolved, onExplore, onPlay }: StepProps<PuzzleStep>) {
   const color = step.fen.split(' ')[1] === 'b' ? 'black' : 'white';
   const [followDone, setFollowDone] = useState(false);
   useEffect(() => setFollowDone(false), [step.id]);
@@ -186,6 +190,7 @@ export function PuzzleView({ step, analysis, onSolved, onExplore }: StepProps<Pu
       wrongMoveNotes={step.wrongMoveNotes}
       onSolved={onSolved}
       onExplore={(f) => onExplore(f, color)}
+      onPlay={onPlay && (() => onPlay(step.fen))}
       prompt={<>
         <span class="diag">Diagram {step.diagram}</span>
         {step.caption && <span class="caption">{step.caption}</span>}
@@ -202,7 +207,13 @@ export function PuzzleView({ step, analysis, onSolved, onExplore }: StepProps<Pu
 }
 
 // ---------- opening drill ----------
-export function OpeningView({ step, analysis, onSolved, onExplore }: StepProps<OpeningStep>) {
+export function OpeningView({ step, analysis, onSolved, onExplore, onPlay }: StepProps<OpeningStep>) {
+  const finalFen = useMemo(() => {
+    let pos = position(START_FEN);
+    for (const u of step.line.uci) { const r = playUci(pos, u); if (!r) break; pos = r.pos; }
+    return fenOf(pos);
+  }, [step.id]);
+  const playable = position(finalFen).turn === step.studentSide;
   return (
     <MoveTrainer
       stepKey={step.id + step.line.uci.join('')}
@@ -213,6 +224,7 @@ export function OpeningView({ step, analysis, onSolved, onExplore }: StepProps<O
       analysis={analysis}
       onSolved={onSolved}
       onExplore={(f) => onExplore(f, step.studentSide)}
+      onPlay={onPlay && playable ? () => onPlay(finalFen) : undefined}
       prompt={<>
         <span class="diag">Opening line</span> <b>{step.name}</b>
         <div class="task">Play {side(step.studentSide)}'s moves from the book; your opponent's replies are played for you.</div>
@@ -224,7 +236,7 @@ export function OpeningView({ step, analysis, onSolved, onExplore }: StepProps<O
 }
 
 // ---------- Lichess practice puzzle ----------
-export function LichessView({ step, analysis, onSolved, onExplore }: StepProps<LichessStep>) {
+export function LichessView({ step, analysis, onSolved, onExplore, onPlay }: StepProps<LichessStep>) {
   const p = step.puzzle;
   const color = position(p.fen).turn === 'white' ? 'black' : 'white'; // solver moves after the opponent's first move
   return (
@@ -239,12 +251,43 @@ export function LichessView({ step, analysis, onSolved, onExplore }: StepProps<L
       solutionName="the solution"
       onSolved={onSolved}
       onExplore={(f) => onExplore(f, color)}
+      onPlay={onPlay && (() => { const r = playUci(position(p.fen), p.moves[0]); if (r) onPlay(fenOf(r.pos)); })}
       prompt={<>
         <span class="diag">Practice</span> <span class="caption">Apply the lesson in a real game position.</span>
         <div class="task">{side(color)} to play: find the best move.</div>
       </>}
       after={<div class="after">
         <p class="source">Lichess puzzle <a href={`https://lichess.org/training/${p.id}`} target="_blank" rel="noopener noreferrer">#{p.id}</a> · rated {p.rating} · {p.themes.filter((t) => !/^(short|long|veryLong|oneMove|middlegame|endgame|opening|advantage|crushing|mate|master|masterVsMaster|superGM|equality)$/.test(t)).join(', ')}</p>
+      </div>}
+    />
+  );
+}
+
+// ---------- position from a real master game ----------
+export function MasterView({ step, analysis, onSolved, onExplore, onPlay }: StepProps<MasterStep>) {
+  const color = step.fen.split(' ')[1] === 'b' ? 'black' : 'white';
+  const g = step.game;
+  return (
+    <MoveTrainer
+      stepKey={step.id}
+      startFen={step.fen}
+      line={step.line.uci}
+      studentColor={color}
+      orientation={color}
+      analysis={analysis}
+      hint={step.hint}
+      onSolved={onSolved}
+      onExplore={(f) => onExplore(f, color)}
+      onPlay={onPlay && (() => onPlay(step.fen))}
+      solutionName="the master's move"
+      prompt={<>
+        <span class="diag">Master game</span>
+        <span class="caption">{g.white}{g.whiteElo ? ` (${g.whiteElo})` : ''} – {g.black}{g.blackElo ? ` (${g.blackElo})` : ''}, {g.event} {g.date.slice(0, 4)}</span>
+        <div class="task">{step.prompt}</div>
+      </>}
+      after={<div class="after">
+        <p class="explain">{step.explanation}</p>
+        <p class="source">Played at move {g.moveNo} · confirmed as Stockfish 19's choice{g.url ? <> · <a href={g.url} target="_blank" rel="noopener noreferrer">game</a></> : null}</p>
       </div>}
     />
   );

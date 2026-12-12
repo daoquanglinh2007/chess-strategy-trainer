@@ -6,12 +6,12 @@ import { LessonPage } from './pages/LessonPage';
 import { QuizPage } from './pages/QuizPage';
 import { ReviewPage } from './pages/ReviewPage';
 import { About } from './pages/About';
-import { useProgress } from './lib/progress';
+import { useProgress, dueCards } from './lib/progress';
 
 export function App() {
   const r = useRoute();
   const p = useProgress();
-  const missed = Object.keys(p.missed).length;
+  const missed = dueCards(p).due.length;
   useEffect(() => {
     document.title = r.name === 'home' ? 'Chess Strategy Trainer' : `Chess Strategy Trainer · ${r.name[0].toUpperCase()}${r.name.slice(1)}`;
   }, [r.name]);

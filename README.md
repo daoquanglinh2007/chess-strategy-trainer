@@ -10,9 +10,13 @@ Interactive lessons built on Jeremy Silman's *The Complete Book of Chess Strateg
 - **Stockfish 19** at two levels:
   - *Pre-computed*: native Stockfish 19 scored **every legal move** in every position where you have to move, so a wrong move is explained instantly (your move's evaluation, the book move's evaluation, and the refutation line) with zero engine wait.
   - *Live*: Stockfish 19 (WASM, lite network) runs in your browser for the analysis board and as a fallback. It uses the multi-threaded build when the page is cross-origin isolated.
-- A **review queue** of positions you missed, progress saved in the browser (export/import on the settings page), light/dark themes, works on phones.
+- **Imbalance checklist** (Silman's core method): before each middlegame diagram you mark who holds the six imbalances the book names (material, space, pawn structure, minor pieces, development, initiative). You are graded against a reading grounded in the book, with a one-line reason for each and the resulting plan.
+- **Play it out vs Stockfish**: after a puzzle, concept, opening line or practice puzzle, continue the position against Stockfish 19 (1500–2500 or full strength) with a concrete goal: convert, hold, defend or keep the balance. Positions with 7 pieces or fewer use the Lichess tablebase for perfect defence, and any move that throws away the result is flagged immediately, with take-back.
+- **Master-game positions**: strategic exercises mined from real over-the-board games between 2400+ players (Lichess broadcast database, CC0): minority attacks, IQP breaks and blockades, knight outposts, open files, doubled rooks, rooks on the 7th, pawn-chain breaks and hanging-pawn breaks. Each is kept only if Stockfish 19 independently picks the master's move as clearly best.
+- **Spaced repetition (FSRS)**: opening lines and book or master puzzles join your review deck when you complete them; anything you miss joins too. Each card is rescheduled from how cleanly you solve it (clean = Good, hint = Hard, mistake = Again).
+- Progress saved in the browser (export/import on the settings page), light/dark themes, works on phones.
 
-Grading is **book move only**: alternatives are explained with the engine but not accepted. In the Lichess practice puzzles, any checkmate on the final move counts.
+Grading is **book move only** (the master's move for master-game positions): alternatives are explained with the engine but not accepted. In the Lichess practice puzzles, any checkmate on the final move counts.
 
 ## Quick start
 
@@ -74,9 +78,11 @@ content-src/              source of truth for the lesson content
   line-fixes.json         corrections for book misprints
   curriculum.json         learning-path order + Lichess themes per lesson
   lichess.json            selected Lichess puzzles
+  imbalances.json         Silman-imbalance tags for 185 middlegame diagrams (checklist answers)
+  masters.json            verified positions from master games
   analysis.json           Stockfish 19 analysis cache
   validation-report.md    result of the last content build
-scripts/                  content pipeline (build-content, select-lichess, precompute, get-stockfish)
+scripts/                  content pipeline (build-content, select-lichess, mine-masters, precompute, get-stockfish, test-content)
 tools/recognizer/         Python/OpenCV scanned-diagram recogniser and review-sheet generator
 docs/CONTENT_PIPELINE.md  how the content was produced and verified
 ```
@@ -95,6 +101,12 @@ To refresh the engine analysis (downloads native Stockfish 19, then analyses onl
 npm run stockfish:native && npm run content:analyze && npm run content:build
 ```
 
+To mine master-game positions (download any months of `lichess_db_broadcast_YYYY-MM.pgn.zst` from https://database.lichess.org/#broadcasts into `.cache/broadcast/` first; then analyse the new positions):
+
+```bash
+npm run content:masters && npm run content:build && npm run content:analyze && npm run content:build
+```
+
 To re-pick the Lichess puzzles (download `lichess_db_puzzle.csv.zst` into `.cache/` first):
 
 ```bash
@@ -105,4 +117,5 @@ npm run content:lichess && npm run content:build
 
 - **Book content.** The book is © 1998 Jeremy Silman. All explanations, captions, hints and quiz texts in this repository are paraphrased, not copied. Diagram positions and the book's move sequences are included so the lessons can be practised. Keep this repository **private** and use it alongside your own copy of the book. The PDF and its scans are never part of the repository.
 - **Code**: GPL-3.0-or-later, because it bundles Stockfish (GPL-3.0) and uses chessground and chessops (GPL-3.0). See [LICENSE](LICENSE).
-- **Lichess puzzles**: CC0 (public domain), from https://database.lichess.org/.
+- **Lichess puzzles and broadcast games**: CC0 (public domain), from https://database.lichess.org/.
+- **Tablebase**: endgame positions with 7 pieces or fewer are sent (position only) to the public Lichess tablebase API during play-out.

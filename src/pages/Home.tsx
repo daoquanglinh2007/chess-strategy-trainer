@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'preact/hooks';
 import { loadIndex, flatLessons, type Index } from '../lib/data';
-import { useProgress, type Progress } from '../lib/progress';
+import { useProgress, dueCards, type Progress } from '../lib/progress';
 import { href } from '../lib/router';
 import type { Course } from '../lib/types';
 
@@ -27,7 +27,7 @@ export function Home() {
   const flat = flatLessons(index);
   const last = p.last && flat.find((l) => l.id === p.last!.lesson);
   const firstNew = flat.find((l) => !p.lessonsDone[l.id]);
-  const missed = Object.keys(p.missed).length;
+  const missed = dueCards(p).due.length;
   const totals = index.courses.reduce((a, c) => { const r = courseProgress(c, p); return { done: a.done + r.done, total: a.total + r.total }; }, { done: 0, total: 0 });
 
   return (
@@ -38,7 +38,7 @@ export function Home() {
         <div class="hero-actions">
           {last ? <a class="btn primary big" href={href.lesson(last.id, p.last!.step)}>Continue: {last.title} →</a>
             : firstNew && <a class="btn primary big" href={href.lesson(firstNew.id)}>Start with {firstNew.title} →</a>}
-          {missed > 0 && <a class="btn ghost" href={href.review()}>Review {missed} missed {missed === 1 ? 'position' : 'positions'}</a>}
+          {missed > 0 && <a class="btn ghost" href={href.review()}>Review {missed} due {missed === 1 ? 'card' : 'cards'}</a>}
         </div>
         <div class="overall"><div class="bar"><div style={{ width: `${(100 * totals.done) / Math.max(1, totals.total)}%` }} /></div><span>{totals.done} / {totals.total} lessons</span></div>
       </section>

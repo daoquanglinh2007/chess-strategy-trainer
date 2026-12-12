@@ -26,7 +26,8 @@ export interface TrainerProps {
   wrongMoveNotes?: { san: string; note: string }[];
   acceptMateAlternatives?: boolean;   // Lichess rule: any mate on the final move is fine
   prompt: ComponentChildren;
-  onSolved: (firstTry: boolean) => void;
+  onSolved: (firstTry: boolean, hinted?: boolean) => void;
+  onPlay?: () => void;                 // "Play it out vs Stockfish" after solving
   after?: ComponentChildren;          // shown once solved
   onExplore?: (fen: string) => void;
   solutionName?: string;              // "the book's move" (default) or "the solution"
@@ -82,7 +83,7 @@ export function MoveTrainer(p: TrainerProps) {
 
   function finish() {
     setSolved(true);
-    if (!reported.current) { reported.current = true; p.onSolved(mistakes === 0 && hintLevel < 2); }
+    if (!reported.current) { reported.current = true; p.onSolved(mistakes === 0 && hintLevel < 2, hintLevel >= 1); }
   }
 
   function onMove(orig: Key, dest: Key) {
@@ -200,6 +201,7 @@ export function MoveTrainer(p: TrainerProps) {
           {!solved && !wrong && studentToMove && hintLevel < 3 && (
             <button class="btn ghost" onClick={showHint} title="Hint (h)">{hintLevel === 0 ? 'Hint' : hintLevel === 1 ? 'Show piece' : 'Show move'}</button>
           )}
+          {p.onPlay && solved && <button class="btn primary" onClick={p.onPlay}>▶ Play it out vs Stockfish</button>}
           {p.onExplore && (solved || wrong) && (
             <button class="btn ghost" onClick={() => p.onExplore!(fenOf(pos))}>Analyse with Stockfish</button>
           )}

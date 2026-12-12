@@ -3,17 +3,13 @@ import { loadIndex, loadLesson, prefetchLesson, flatLessons, type Index } from '
 import { progress, useProgress } from '../lib/progress';
 import { href, go } from '../lib/router';
 import type { Lesson, Step } from '../lib/types';
-import { ConceptView, LichessView, OpeningView, PuzzleView, QuestionView } from '../components/Steps';
-import { Explorer } from '../components/Explorer';
+import { StepView, KIND } from '../components/StepView';
 import { prefetchEngine } from '../lib/engine';
-
-const KIND: Record<Step['type'], string> = { puzzle: 'Puzzle', concept: 'Concept', opening: 'Opening line', lichess: 'Practice', question: 'Question' };
 
 export function LessonPage({ id, step }: { id: string; step: number }) {
   const [lesson, setLesson] = useState<Lesson | null>(null);
   const [index, setIndex] = useState<Index | null>(null);
   const [err, setErr] = useState<string | null>(null);
-  const [explore, setExplore] = useState<{ fen: string; orientation: 'white' | 'black' } | null>(null);
   const prog = useProgress();
 
   useEffect(() => {
@@ -21,7 +17,7 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
     loadLesson(id).then(setLesson).catch((e) => setErr(String(e)));
     loadIndex().then(setIndex).catch(() => undefined);
   }, [id]);
-  useEffect(() => { setExplore(null); if (lesson) progress.setLast(id, step); window.scrollTo(0, 0); }, [id, step, !!lesson]);
+  useEffect(() => { if (lesson) progress.setLast(id, step); window.scrollTo(0, 0); }, [id, step, !!lesson]);
 
   const flat = index ? flatLessons(index) : [];
   const at = flat.findIndex((l) => l.id === id);
@@ -39,8 +35,8 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
   const allDone = steps.every((s) => done[s.id]?.done);
   const course = flat[at]?.course;
 
-  const solved = (s: Step) => (firstTry: boolean) => {
-    progress.recordStep(lesson.id, s.id, firstTry);
+  const solved = (s: Step) => (firstTry: boolean, hinted: boolean) => {
+    progress.recordStep(lesson.id, s.id, s.type, { firstTry, hinted });
     const p = progress.get().steps[lesson.id] ?? {};
     if (steps.every((x) => p[x.id]?.done)) progress.completeLesson(lesson.id);
   };
@@ -77,6 +73,7 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
             {count(steps, 'puzzle') > 0 && <span class="tag puzzle">{count(steps, 'puzzle')} book puzzles</span>}
             {count(steps, 'concept') > 0 && <span class="tag concept">{count(steps, 'concept')} concept checks</span>}
             {count(steps, 'question') > 0 && <span class="tag question">{count(steps, 'question')} questions</span>}
+            {count(steps, 'master') > 0 && <span class="tag master">{count(steps, 'master')} master-game positions</span>}
             {count(steps, 'lichess') > 0 && <span class="tag lichess">{count(steps, 'lichess')} practice puzzles</span>}
           </div>
           <div class="actions">
@@ -87,17 +84,7 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
         </section>
       )}
 
-      {cur && !explore && (
-        <section class="stepview" key={cur.id}>
-          <div class="stephead"><span class={`tag ${cur.type}`}>{KIND[cur.type]}</span> <span class="count">{step} / {steps.length}</span></div>
-          {cur.type === 'puzzle' && <PuzzleView step={cur} analysis={lesson.analysis} done={!!done[cur.id]?.done} onSolved={solved(cur)} onExplore={(fen, o) => setExplore({ fen, orientation: o })} />}
-          {cur.type === 'concept' && <ConceptView step={cur} analysis={lesson.analysis} done={!!done[cur.id]?.done} onSolved={solved(cur)} onExplore={(fen, o) => setExplore({ fen, orientation: o })} />}
-          {cur.type === 'opening' && <OpeningView step={cur} analysis={lesson.analysis} done={!!done[cur.id]?.done} onSolved={solved(cur)} onExplore={(fen, o) => setExplore({ fen, orientation: o })} />}
-          {cur.type === 'question' && <QuestionView step={cur} analysis={lesson.analysis} done={!!done[cur.id]?.done} onSolved={solved(cur)} onExplore={() => undefined} />}
-          {cur.type === 'lichess' && <LichessView step={cur} analysis={lesson.analysis} done={!!done[cur.id]?.done} onSolved={solved(cur)} onExplore={(fen, o) => setExplore({ fen, orientation: o })} />}
-        </section>
-      )}
-      {cur && explore && <Explorer fen={explore.fen} orientation={explore.orientation} onClose={() => setExplore(null)} />}
+      {cur && <StepView key={cur.id} lesson={lesson} step={cur} onSolved={solved(cur)} header={<span class="count">{step} / {steps.length}</span>} />}
 
       <footer class="lesson-nav">
         {step > 0

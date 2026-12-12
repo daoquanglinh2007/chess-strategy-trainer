@@ -50,6 +50,11 @@ for (const id of ids) {
     if (s.type === 'concept') { checkCheck(s.check, tag); if (s.demo && !s.setup) replays(s.fen, s.demo.uci, tag); }
     if (s.type === 'opening') replays(START_FEN, s.line.uci, tag);
     if (s.type === 'lichess') replays(s.puzzle.fen, s.puzzle.moves, tag);
+    if (s.type === 'master') { replays(s.fen, s.line.uci, tag); if (!s.line.uci.length) errors.push(`${tag}: empty master line`); }
+    if ((s.type === 'puzzle' || s.type === 'concept') && s.imbalance) {
+      const vals = Object.values(s.imbalance.values);
+      if (vals.length !== 6 || !vals.every((v) => ['w', 'b', 'equal', 'none'].includes(v))) errors.push(`${tag}: malformed imbalance tag`);
+    }
     if (s.type === 'question') {
       const q = s.quiz;
       if (q.type === 'true-false' && typeof q.answer !== 'boolean') errors.push(`${tag}: true/false answer is not boolean`);

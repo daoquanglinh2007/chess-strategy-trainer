@@ -17,7 +17,7 @@ import { join } from 'node:path';
 import { tokenize, replay, setupFromPlacement, tryPosition, boardOf, START_FEN } from './lib/chess.ts';
 import { studentPositions } from './lib/positions.ts';
 import { epd } from '../src/lib/epd.ts';
-import type { AnalysisCache, ConceptCheck, Course, Lesson, LessonMeta, Step, Quiz, LichessPuzzle } from '../src/lib/types.ts';
+import type { AnalysisCache, ConceptCheck, Course, Lesson, LessonMeta, Step, Quiz, LichessPuzzle, ImbalanceTag, MasterStep } from '../src/lib/types.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const SRC = join(ROOT, 'content-src');
@@ -44,6 +44,23 @@ const lineFixes: Record<string, { bookLine: string; note?: string }> = readJson(
 const curriculum = readJson(join(SRC, 'curriculum.json'));
 const lichess: Record<string, LichessPuzzle[]> = readJson(join(SRC, 'lichess.json'), {});
 const analysis: AnalysisCache = readJson(join(SRC, 'analysis.json'), {});
+const imbalanceList: Raw[] = readJson(join(SRC, 'imbalances.json'), []);
+const masters: Record<string, MasterStep[]> = readJson(join(SRC, 'masters.json'), {});
+const IMB_KEYS = ['material', 'space', 'pawnStructure', 'minorPieces', 'development', 'initiative'] as const;
+const imbalances = new Map<number, ImbalanceTag>();
+for (const t of imbalanceList) {
+  const vals = t.imbalances ?? {};
+  const ok = IMB_KEYS.every((k) => ['w', 'b', 'equal', 'none'].includes(vals[k])) && IMB_KEYS.includes(t.key);
+  if (!ok) { console.warn(`imbalance tag #${t.num} malformed; skipped`); continue; }
+  if (t.confidence === 'low') continue;   // never grade students against a doubtful reading
+  imbalances.set(t.num, { values: vals, notes: t.notes ?? {}, key: t.key, plan: t.plan ?? '' });
+}
+const POINTS: Record<string, number> = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 };
+function materialSide(fen: string): 'w' | 'b' | 'equal' {
+  let w = 0, b = 0;
+  for (const ch of fen.split(' ')[0]) if (/[a-z]/i.test(ch)) { if (ch === ch.toUpperCase()) w += POINTS[ch.toLowerCase()]; else b += POINTS[ch]; }
+  return w > b ? 'w' : b > w ? 'b' : 'equal';
+}
 
 const recByPage = new Map<string, (typeof recognised)[number]>();
 for (const r of recognised) {
@@ -74,7 +91,7 @@ function boardDiff(a: string, b: string): string[] {
 const issues: string[] = [];
 const warn = (msg: string) => issues.push(msg);
 const diagramIndex: { num: number; pdfPage: number; index: number; fen: string; section: string; source: string }[] = [];
-const stats = { diagrams: 0, puzzles: 0, concepts: 0, lines: 0, lineErrors: 0, excluded: 0, lichess: 0 };
+const stats = { imbalanceMaterialFixed: 0, masters: 0, diagrams: 0, puzzles: 0, concepts: 0, lines: 0, lineErrors: 0, excluded: 0, lichess: 0 };
 
 function kingSquare(placement: string, k: 'K' | 'k'): string | null {
   const rows = placement.split('/');
@@ -147,6 +164,14 @@ function trimAnalysis(a: AnalysisCache[string]): AnalysisCache[string] {
   return { ...a, moves };
 }
 
+function imbalanceFor(num: number, fen: string): ImbalanceTag | undefined {
+  const t = imbalances.get(num);
+  if (!t) return undefined;
+  const material = materialSide(fen);   // computed from the board, never trusted from the tag
+  if (t.values.material !== material) stats.imbalanceMaterialFixed++;
+  return { ...t, values: { ...t.values, material } };
+}
+
 function normCheck(c: Raw): ConceptCheck | undefined {
   if (!c) return undefined;
   if (c.type === 'multiple-choice' && Array.isArray(c.options) && typeof c.answer === 'number')
@@ -193,6 +218,7 @@ function buildDiagramSteps(sec: Raw): Step[] {
       wrongMoveNotes: d.wrongMoveNotes ?? [],
       marks: res.marks,
       setup: res.setup || undefined,
+      imbalance: imbalanceFor(d.num, res.fen),
     };
     const check = normCheck(d.conceptCheck);
     // A puzzle needs a legal book line whose first move is not marked as bad.
@@ -277,6 +303,7 @@ for (const c of curriculum.courses) {
       const sec = sections.get(l.section);
       if (!sec) { warn(`curriculum: unknown section ${l.section}`); continue; }
       const steps: Step[] = [...buildOpeningSteps(sec), ...buildDiagramSteps(sec)];
+      for (const m of masters[sec.id] ?? []) { steps.push(m); stats.masters++; }
       for (const q of quizzesFor(sec.title)) steps.push({ type: 'question', id: `q-${q.id}`, quiz: q });
       const lp = lichess[l.section] ?? [];
       for (const p of lp) {
@@ -302,6 +329,7 @@ for (const c of curriculum.courses) {
           openings: steps.filter((s) => s.type === 'opening').length,
           lichess: steps.filter((s) => s.type === 'lichess').length,
           questions: steps.filter((s) => s.type === 'question').length,
+          masters: steps.filter((s) => s.type === 'master').length,
         },
       });
     }
@@ -325,6 +353,7 @@ const report = [
   '# Content validation report', '',
   `Diagrams: ${stats.diagrams} · puzzles: ${stats.puzzles} · concept checks: ${stats.concepts} · excluded: ${stats.excluded}`,
   `Book lines replayed: ${stats.lines} · failing: ${stats.lineErrors} · Lichess puzzles: ${stats.lichess}`,
+  `Imbalance tags: ${imbalances.size} (material corrected from the board: ${stats.imbalanceMaterialFixed}) · master-game positions: ${stats.masters}`,
   `Analysis cache entries: ${Object.keys(analysis).length} · student positions without analysis: ${missingAnalysis}`, '',
   '## Issues', '', ...issues.map((i) => `- ${i}`), '',
 ].join('\n');

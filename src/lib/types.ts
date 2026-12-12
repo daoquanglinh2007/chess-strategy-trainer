@@ -19,6 +19,16 @@ export type ConceptCheck =
   | { type: 'multiple-choice'; prompt: string; options: string[]; answer: number; explanation: string }
   | { type: 'click-square'; prompt: string; squares: string[]; explanation: string };
 
+/** Silman's six imbalances ("Candidate Moves and Imbalances"). */
+export type ImbalanceKey = 'material' | 'space' | 'pawnStructure' | 'minorPieces' | 'development' | 'initiative';
+export type ImbalanceValue = 'w' | 'b' | 'equal' | 'none';
+export interface ImbalanceTag {
+  values: Record<ImbalanceKey, ImbalanceValue>;
+  notes: Partial<Record<ImbalanceKey, string>>;
+  key: ImbalanceKey;      // the imbalance this position is mainly about
+  plan: string;           // the plan the imbalances suggest
+}
+
 interface DiagramBase {
   id: string;
   diagram: number;          // book diagram number
@@ -32,6 +42,7 @@ interface DiagramBase {
   wrongMoveNotes: { san: string; note: string }[];
   marks: string[];          // squares marked with an X in the book's diagram
   setup?: boolean;          // one-sided set-up diagram: display only (no moves, no engine)
+  imbalance?: ImbalanceTag; // imbalance checklist shown before the task (middlegame diagrams)
 }
 
 export interface PuzzleStep extends DiagramBase {
@@ -69,7 +80,21 @@ export interface LichessStep { type: 'lichess'; id: string; puzzle: LichessPuzzl
 
 export interface QuestionStep { type: 'question'; id: string; quiz: Quiz }
 
-export type Step = PuzzleStep | ConceptStep | OpeningStep | LichessStep | QuestionStep;
+/** A position from a real over-the-board master game where the master's move applies the lesson's idea. */
+export interface MasterStep {
+  type: 'master';
+  id: string;
+  fen: string;
+  orientation: Side;
+  line: Line;               // the master's move (verified as Stockfish's best)
+  theme: string;            // detector id, e.g. 'minority-attack'
+  prompt: string;
+  hint: string;
+  explanation: string;
+  game: { white: string; black: string; whiteElo?: number; blackElo?: number; event: string; date: string; moveNo: number; url?: string };
+}
+
+export type Step = PuzzleStep | ConceptStep | OpeningStep | LichessStep | QuestionStep | MasterStep;
 
 export interface Lesson {
   id: string;
@@ -88,7 +113,7 @@ export interface LessonMeta {
   id: string;
   title: string;
   bookPages: [number, number];
-  counts: { puzzles: number; concepts: number; openings: number; lichess: number; questions: number };
+  counts: { puzzles: number; concepts: number; openings: number; lichess: number; questions: number; masters?: number };
 }
 
 export interface Course {

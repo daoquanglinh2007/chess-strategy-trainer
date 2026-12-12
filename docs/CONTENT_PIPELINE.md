@@ -58,3 +58,27 @@ It picks 8 per lesson, spread from easiest to hardest.
 - at most 8 s per position.
 
 The cache is keyed by position, so re-runs only analyse new positions.
+
+## 7. Imbalance tags → `content-src/imbalances.json`
+
+For each of the 185 middlegame diagrams, the six imbalances the book names were tagged as White, Black, or equal. Each tag
+was grounded in the position and in what the book says about it, following
+[`tools/IMBALANCE_GUIDE.md`](../tools/IMBALANCE_GUIDE.md). Borderline cases were tagged "equal", because students are graded
+against them.
+
+- Material is always recomputed from the board by the build.
+- Tags marked low-confidence (6 of 185) are not used, so those diagrams skip the checklist.
+
+## 8. Master-game positions → `content-src/masters.json`
+
+`scripts/mine-masters.ts` streams the Lichess broadcast database (real over-the-board events, CC0).
+
+- **Games used**: both players rated 2400+ and holding a FIDE id, which excludes engine events. Rapid, blitz and 960 events
+  are skipped.
+- **Detectors**: nine theme detectors run on every master move from move 12 to move 60. They cover the minority attack,
+  IQP break, IQP blockade, knight outpost, open file, doubled rooks, rook to the 7th in endgames, pawn-chain base attack,
+  and hanging-pawn break.
+- **Verification**: native Stockfish 19 (depth 18, MultiPV 2) must choose the master's move, at least 0.40 pawns ahead of
+  the second-best move, in a position that is not yet decided (between −0.6 and +3.0).
+- **Selection**: at most 8 positions per theme, one per game. The positions then go through the normal precompute, so
+  every wrong move is explained.

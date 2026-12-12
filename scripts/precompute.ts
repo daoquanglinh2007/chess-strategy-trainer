@@ -9,13 +9,11 @@
  *        DEPTH_BOOK (14), DEPTH_LICHESS (12), MOVETIME_MS (cap per position, 8000)
  * Cache: content-src/analysis.json (keyed by EPD = first four FEN fields). Re-runs only analyse new or shallower positions.
  */
-import { spawn, type ChildProcessWithoutNullStreams } from 'node:child_process';
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { cpus } from 'node:os';
-import { Chess } from 'chessops/chess';
-import { parseFen } from 'chessops/fen';
-import type { AnalysisCache, Lesson, PositionAnalysis } from '../src/lib/types.ts';
+import type { AnalysisCache, Lesson } from '../src/lib/types.ts';
+import { Engine } from './lib/uci-engine.ts';
 import { epd } from '../src/lib/epd.ts';
 import { studentPositions } from './lib/positions.ts';
 
@@ -55,71 +53,16 @@ for (const f of readdirSync(lessonDir)) {
 const todo = [...jobs.entries()].filter(([k, j]) => !cache[k] || cache[k].depth < j.depth);
 console.log(`${jobs.size} positions, ${todo.length} to analyse (${PROCS} engines x ${THREADS} threads, depth ${DEPTH_BOOK}/${DEPTH_LICHESS})`);
 
-// ---- one UCI engine process ----
-class Engine {
-  private p: ChildProcessWithoutNullStreams;
-  private buf = '';
-  private onLine: ((l: string) => void) | null = null;
-  constructor() {
-    this.p = spawn(SF, [], { stdio: ['pipe', 'pipe', 'pipe'] });
-    this.p.stdout.on('data', (d) => {
-      this.buf += d.toString();
-      let i;
-      while ((i = this.buf.indexOf('\n')) >= 0) { const l = this.buf.slice(0, i).trim(); this.buf = this.buf.slice(i + 1); this.onLine?.(l); }
-    });
-  }
-  send(c: string) { this.p.stdin.write(c + '\n'); }
-  waitFor(pred: (l: string) => boolean, each?: (l: string) => void) {
-    return new Promise<string>((res) => { this.onLine = (l) => { each?.(l); if (pred(l)) { this.onLine = null; res(l); } }; });
-  }
-  async init() {
-    this.send('uci'); await this.waitFor((l) => l === 'uciok');
-    this.send(`setoption name Threads value ${THREADS}`);
-    this.send(`setoption name Hash value ${HASH}`);
-    this.send('isready'); await this.waitFor((l) => l === 'readyok');
-  }
-  async analyse(fen: string, depth: number): Promise<PositionAnalysis | null> {
-    const pos = Chess.fromSetup(parseFen(fen).unwrap()).unwrap();
-    let legal = 0;
-    for (const [, dests] of pos.allDests()) legal += dests.size();
-    if (legal === 0) return null;
-    this.send(`setoption name MultiPV value ${legal}`);
-    this.send('ucinewgame');
-    this.send(`position fen ${fen}`);
-    this.send('isready'); await this.waitFor((l) => l === 'readyok');
-    const lines = new Map<number, { depth: number; cp?: number; mate?: number; pv: string[] }>();
-    this.send(`go depth ${depth} movetime ${MOVETIME}`);
-    const best = await this.waitFor((l) => l.startsWith('bestmove'), (l) => {
-      if (!l.startsWith('info') || !l.includes(' pv ') || / (lower|upper)bound/.test(l)) return;
-      const d = Number(l.match(/ depth (\d+)/)?.[1]);
-      const mpv = Number(l.match(/ multipv (\d+)/)?.[1] ?? 1);
-      const cp = l.match(/ score cp (-?\d+)/); const mate = l.match(/ score mate (-?\d+)/);
-      const pv = l.split(' pv ')[1].split(' ').slice(0, PV_PLIES);
-      const prev = lines.get(mpv);
-      if (!prev || d >= prev.depth) lines.set(mpv, { depth: d, cp: cp ? Number(cp[1]) : undefined, mate: mate ? Number(mate[1]) : undefined, pv });
-    });
-    const moves: PositionAnalysis['moves'] = {};
-    let reached = depth;
-    for (const v of lines.values()) {
-      const uci = v.pv[0];
-      if (!moves[uci]) moves[uci] = { cp: v.cp, mate: v.mate, pv: v.pv };
-      reached = Math.min(reached, v.depth);
-    }
-    return { depth: reached, best: best.split(' ')[1], moves };
-  }
-  quit() { this.send('quit'); }
-}
-
 (async () => {
   const t0 = Date.now();
   let next = 0, done = 0;
   const save = () => writeFileSync(CACHE, JSON.stringify(cache));
   const worker = async () => {
-    const e = new Engine();
+    const e = new Engine(SF, THREADS, HASH);
     await e.init();
     while (next < todo.length) {
       const [key, job] = todo[next++];
-      const a = await e.analyse(job.fen, job.depth);
+      const a = await e.analyseAll(job.fen, job.depth, MOVETIME, PV_PLIES);
       if (a) cache[key] = { ...a, depth: job.depth }; // record the target depth so a time-capped search is not redone
       done++;
       if (done % 50 === 0 || done === todo.length) {

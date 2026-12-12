@@ -1,23 +1,52 @@
-// Progress lives in localStorage (per browser). Export/import lets you move it between devices.
+// Progress and the spaced-repetition deck live in localStorage (per browser).
+// Export/import on the settings page moves them between devices.
 import { useEffect, useState } from 'preact/hooks';
+import { fsrs, createEmptyCard, Rating, type Card, type Grade } from 'ts-fsrs';
+import type { Step } from './types';
 
 export interface StepResult { done: boolean; firstTry: boolean; at: number }
+export interface SolveResult { firstTry: boolean; hinted: boolean }
+
+/** A review card: one lesson step scheduled with FSRS. */
+export interface SrsCard { lesson: string; step: string; type: Step['type']; card: Card; added: number; lastGrade?: number }
+
 export interface Progress {
-  v: 1;
+  v: 2;
   steps: Record<string, Record<string, StepResult>>;   // lessonId -> stepId -> result
   lessonsDone: Record<string, number>;                 // lessonId -> timestamp
   quizzes: Record<string, { best: number; total: number }>;
-  missed: Record<string, { lesson: string; step: string; at: number }>; // review queue: key `${lesson}/${step}`
+  srs: Record<string, SrsCard>;                        // `${lesson}/${step}` -> card
+  imbalance: Record<string, { right: number; total: number; at: number }>; // `${lesson}/${step}` -> checklist score
   last?: { lesson: string; step: number };
+  settings: { imbalanceChecklist: boolean; playElo: number };
 }
 
 const KEY = 'cst-progress-v1';
-const empty = (): Progress => ({ v: 1, steps: {}, lessonsDone: {}, quizzes: {}, missed: {} });
+const empty = (): Progress => ({
+  v: 2, steps: {}, lessonsDone: {}, quizzes: {}, srs: {}, imbalance: {},
+  settings: { imbalanceChecklist: true, playElo: 2000 },
+});
+
+const scheduler = fsrs({ enable_fuzz: true, enable_short_term: false, request_retention: 0.9 });
+
+/** Step types that always join the review deck once completed; the rest join only when missed. */
+const ALWAYS_REVIEW = new Set<Step['type']>(['opening', 'puzzle', 'master']);
+
+function revive(c: Card): Card {
+  return { ...c, due: new Date(c.due), last_review: c.last_review ? new Date(c.last_review) : undefined };
+}
 
 function read(): Progress {
   try {
     const raw = localStorage.getItem(KEY);
-    if (raw) return { ...empty(), ...JSON.parse(raw) };
+    if (raw) {
+      const p = { ...empty(), ...JSON.parse(raw) } as Progress & { missed?: Record<string, { lesson: string; step: string }> };
+      p.settings = { ...empty().settings, ...(p.settings ?? {}) };
+      for (const k of Object.keys(p.srs)) p.srs[k].card = revive(p.srs[k].card);
+      delete p.missed; // v1 review list is superseded by the SRS deck
+      p.v = 2;
+      return p;
+    }
   } catch { /* private mode or corrupt data */ }
   return empty();
 }
@@ -29,16 +58,39 @@ function commit() {
   subs.forEach((f) => f());
 }
 
+export function gradeOf(r: SolveResult): Grade {
+  if (!r.firstTry) return Rating.Again as Grade;
+  if (r.hinted) return Rating.Hard as Grade;
+  return Rating.Good as Grade;
+}
+
+function review(key: string, grade: Grade, now = new Date()) {
+  const c = state.srs[key];
+  const next = scheduler.next(c.card, now, grade);
+  c.card = next.card; c.lastGrade = grade;
+}
+
 export const progress = {
   get: () => state,
-  recordStep(lesson: string, step: string, firstTry: boolean) {
+  /** Records a solved step and updates the review deck. */
+  recordStep(lesson: string, step: string, type: Step['type'], r: SolveResult) {
     const ls = (state.steps[lesson] ??= {});
     const prev = ls[step];
-    ls[step] = { done: true, firstTry: prev ? prev.firstTry : firstTry, at: Date.now() };
+    ls[step] = { done: true, firstTry: prev ? prev.firstTry : r.firstTry, at: Date.now() };
     const key = `${lesson}/${step}`;
-    if (!firstTry) state.missed[key] = { lesson, step, at: Date.now() };
-    else if (state.missed[key] && prev) delete state.missed[key]; // solved cleanly on review
+    if (!state.srs[key] && (ALWAYS_REVIEW.has(type) || !r.firstTry)) {
+      state.srs[key] = { lesson, step, type, card: createEmptyCard(new Date()), added: Date.now() };
+    }
+    if (state.srs[key]) review(key, gradeOf(r));
     commit();
+  },
+  addToReview(lesson: string, step: string, type: Step['type']) {
+    const key = `${lesson}/${step}`;
+    if (!state.srs[key]) { state.srs[key] = { lesson, step, type, card: createEmptyCard(new Date()), added: Date.now() }; commit(); }
+  },
+  removeFromReview(key: string) { delete state.srs[key]; commit(); },
+  recordImbalance(lesson: string, step: string, right: number, total: number) {
+    state.imbalance[`${lesson}/${step}`] = { right, total, at: Date.now() }; commit();
   },
   completeLesson(lesson: string) { state.lessonsDone[lesson] = Date.now(); commit(); },
   setLast(lesson: string, step: number) { state.last = { lesson, step }; commit(); },
@@ -47,20 +99,22 @@ export const progress = {
     if (!prev || score > prev.best) state.quizzes[course] = { best: score, total };
     commit();
   },
-  clearMissed(key: string) { delete state.missed[key]; commit(); },
+  setSetting<K extends keyof Progress['settings']>(k: K, v: Progress['settings'][K]) { state.settings[k] = v; commit(); },
   export: () => JSON.stringify(state),
-  import(json: string) { state = { ...empty(), ...JSON.parse(json) }; commit(); },
+  import(json: string) { localStorage.setItem(KEY, json); state = read(); commit(); },
   reset() { state = empty(); commit(); },
 };
+
+/** Cards due now (oldest first), and when the next one falls due. */
+export function dueCards(p: Progress, now = new Date()) {
+  const all = Object.entries(p.srs).map(([key, c]) => ({ key, ...c }));
+  const due = all.filter((c) => c.card.due <= now).sort((a, b) => +a.card.due - +b.card.due);
+  const upcoming = all.filter((c) => c.card.due > now).sort((a, b) => +a.card.due - +b.card.due);
+  return { due, total: all.length, next: upcoming[0]?.card.due };
+}
 
 export function useProgress(): Progress {
   const [, set] = useState(0);
   useEffect(() => { const f = () => set((n) => n + 1); subs.add(f); return () => { subs.delete(f); }; }, []);
   return state;
-}
-
-export function lessonStats(p: Progress, lessonId: string, stepIds: string[]) {
-  const s = p.steps[lessonId] ?? {};
-  const done = stepIds.filter((id) => s[id]?.done).length;
-  return { done, total: stepIds.length, complete: !!p.lessonsDone[lessonId] };
 }

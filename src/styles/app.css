@@ -224,3 +224,35 @@ cg-board square.selected { background: rgba(47, 111, 98, .45); }
   .lessons .counts, .lessons .pages { grid-column: 2; justify-content: flex-start; text-align: left; }
 }
 @media (max-width: 420px) { .brand-text { display: none; } }
+
+/* ---- added: play-out, imbalance checklist, spaced repetition, master games ---- */
+:root { --master: #9a5b13; }
+.tag.master { color: var(--master); }
+.sdot.master { border-color: color-mix(in srgb, var(--master) 55%, var(--line)); border-style: dashed; }
+.stephead .spacer { flex: 1; }
+.review-toggle.on { color: #c99400; border-color: #c99400; }
+.muted { color: var(--muted); }
+.goal { background: var(--accent-soft); border-radius: 8px; padding: 8px 12px; margin: 8px 0; font-size: .93rem; }
+.strength { display: inline-flex; align-items: center; gap: 6px; font-size: .88rem; color: var(--muted); margin: 4px 0; }
+.strength select { font: inherit; padding: 3px 6px; border-radius: 6px; border: 1px solid var(--line); background: var(--surface); color: var(--text); }
+.imb-table { width: 100%; border-collapse: collapse; margin: 6px 0 4px; }
+.imb-table th, .imb-table td { padding: 5px 4px; text-align: center; border-bottom: 1px solid var(--line); }
+.imb-table thead th { font-size: .78rem; color: var(--muted); font-weight: 600; }
+.imb-table tbody th { text-align: left; font-weight: 600; font-size: .93rem; cursor: help; }
+.imb-table tr.ok th { color: var(--good); }
+.imb-table tr.bad th { color: var(--bad); }
+.pick { width: 34px; height: 30px; border-radius: 7px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font-size: 1rem; cursor: pointer; }
+.pick:hover:not(:disabled) { border-color: var(--accent); }
+.pick.on { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.pick.truth { outline: 2px solid var(--good); outline-offset: 1px; }
+.pick:disabled { cursor: default; }
+.keymark { color: #c99400; margin-left: 4px; }
+.imb-notes { padding-left: 1.1em; font-size: .92rem; }
+.imb-notes li { margin: 4px 0; }
+.srs-stats { display: flex; gap: 14px; flex-wrap: wrap; margin: 14px 0; }
+.srs-stats > div { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 12px 18px; min-width: 130px; box-shadow: var(--shadow); }
+.srs-stats b { display: block; font-size: 1.5rem; color: var(--accent); }
+.srs-stats span { color: var(--muted); font-size: .85rem; }
+.grade { align-self: center; font-size: .88rem; padding: 4px 10px; border-radius: 12px; background: var(--surface-2); }
+.grade.g1 { color: var(--bad); } .grade.g2 { color: #c99400; } .grade.g3 { color: var(--good); }
+.setting { display: flex; align-items: center; gap: 8px; margin: 6px 0; cursor: pointer; }

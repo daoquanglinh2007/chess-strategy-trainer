@@ -26,5 +26,6 @@ export function studentPositions(s: Step): { fens: string[]; kind: 'book' | 'lic
     case 'opening': return { fens: walk(START_FEN, s.line.uci, s.studentSide === 'white' ? 0 : 1), kind: 'book' };
     case 'lichess': return { fens: walk(s.puzzle.fen, s.puzzle.moves, 1), kind: 'lichess' };
     case 'question': return { fens: [], kind: 'book' };
+    case 'master': return { fens: walk(s.fen, s.line.uci, 0), kind: 'book' };
   }
 }

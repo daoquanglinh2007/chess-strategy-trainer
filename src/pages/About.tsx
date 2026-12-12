@@ -1,9 +1,10 @@
 import { useState } from 'preact/hooks';
-import { progress } from '../lib/progress';
+import { progress, useProgress } from '../lib/progress';
 import { href } from '../lib/router';
 
 export function About() {
   const [msg, setMsg] = useState('');
+  const p = useProgress();
   const iso = typeof crossOriginIsolated !== 'undefined' && crossOriginIsolated;
   function download() {
     const blob = new Blob([progress.export()], { type: 'application/json' });
@@ -27,10 +28,16 @@ export function About() {
         <li><b>Wrong moves</b> are explained instantly with Stockfish 19 analysis computed ahead of time (every legal move in every position), so there is no waiting.</li>
         <li><b>Concept checks</b> ask you to apply the chapter's idea to the diagram (a question or a square to click).</li>
         <li><b>Practice puzzles</b> come from the Lichess puzzle database (CC0), filtered by theme and rated about 1500–2200.</li>
-        <li>Positions you miss or need a hint for go to <a href={href.review()}>Review</a>.</li>
+        <li><b>Imbalance checklist</b>: before middlegame diagrams you list Silman's six imbalances (material, space, pawn structure, minor pieces, development, initiative) and compare with the book's reading.</li>
+        <li><b>Play it out</b>: continue any position against Stockfish 19 at a strength you choose, with a goal (convert, hold, defend). Positions with 7 pieces or fewer use the Lichess tablebase for perfect play.</li>
+        <li><b>Master-game positions</b> come from real over-the-board games (Lichess broadcast database, CC0) where a 2400+ player applied the lesson's idea and Stockfish 19 confirms the move.</li>
+        <li><b>Spaced repetition</b>: opening lines, book and master puzzles, and anything you miss are scheduled for <a href={href.review()}>review</a> with the FSRS algorithm.</li>
       </ul>
+      <h2>Settings</h2>
+      <label class="setting"><input type="checkbox" checked={p.settings.imbalanceChecklist}
+        onChange={(e) => progress.setSetting('imbalanceChecklist', (e.target as HTMLInputElement).checked)} /> Show the imbalance checklist before middlegame diagrams</label>
       <h2>Engine</h2>
-      <p>The analysis board runs Stockfish 19 (lite network, WebAssembly) in your browser. {iso ? 'This page is cross-origin isolated, so the multi-threaded build is used.' : 'This page is not cross-origin isolated, so the single-threaded build is used (deploy with the included _headers / vercel.json to enable threads).'}</p>
+      <p>Endgame positions with 7 pieces or fewer are checked against the public Lichess tablebase (only the position is sent). The analysis board runs Stockfish 19 (lite network, WebAssembly) in your browser. {iso ? 'This page is cross-origin isolated, so the multi-threaded build is used.' : 'This page is not cross-origin isolated, so the single-threaded build is used (deploy with the included _headers / vercel.json to enable threads).'}</p>
       <h2>Your progress</h2>
       <p>Progress is stored in this browser only. Move it to another device with export/import.</p>
       <div class="actions">

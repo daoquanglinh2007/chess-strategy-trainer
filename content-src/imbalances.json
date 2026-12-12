@@ -1,0 +1,3204 @@
+[
+ {
+  "num": 87,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Kings on opposite wings mean a pawn race: White storms with h4-h5 to pry open files on the kingside, Black with ...b7-b5 on the queenside; whoever opens lines first (even at the cost of a pawn) seizes the initiative.",
+  "confidence": "medium"
+ },
+ {
+  "num": 88,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "White's pawns on e4, f4, g5 and h4 have advanced far on the kingside, while Black sits behind his d6/e6 pawns.",
+   "initiative": "Both sides are racing, but White is to move and can open lines at Black's king before ...b5-b4 lands."
+  },
+  "key": "initiative",
+  "plan": "Strike first with the pawn offer 1.g6! hxg6 2.h5, prying open the g- and h-files and turning Black into the defender before his queenside attack gets going.",
+  "confidence": "medium"
+ },
+ {
+  "num": 89,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's f3/g4 pawns leave lasting dark-square holes on f4 and h4 and loosen the cover around his own king."
+  },
+  "key": "pawnStructure",
+  "plan": "Black should aim his pieces at the holes near White's king (for instance a knight heading for f4) and can consider ...h5 to open lines, since White's g-pawn advance can never be taken back.",
+  "confidence": "medium"
+ },
+ {
+  "num": 90,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "The central pawns (d4/e4 against d6/e5) are still in contact and the center may open at any moment, so neither side should start a flank pawn storm; both should mass their pieces on the central squares and fight there.",
+  "confidence": "medium"
+ },
+ {
+  "num": 91,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "Because the d5/e4 versus d6/e5 chains lock the center, Black has no central counterblow, so White can begin a kingside pawn advance with 1.g4 (backed by pieces such as Ng3) even though it is in front of his own king.",
+  "confidence": "medium"
+ },
+ {
+  "num": 92,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "The e5-pawn, supported by d4, gives White extra room on the kingside and keeps Black's pieces off f6.",
+   "initiative": "Every ingredient for the Greek-gift sacrifice is present, so White can force matters against Black's king."
+  },
+  "key": "initiative",
+  "plan": "Play the classic bishop sacrifice 1.Bxh7+! Kxh7 2.Ng5+ Kg8 3.Qh5: knight, queen and the c1-bishop (covering g5) combine with the e5-pawn's grip on f6, and Black cannot avoid mate or heavy loss.",
+  "confidence": "medium"
+ },
+ {
+  "num": 93,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "White should not sacrifice: after 1.Bxh7+? Kxh7 2.Ng5+ Kg8 3.Qh5 the d7-knight jumps to f6 and guards h7, so White would simply be a piece down; normal development is called for instead.",
+  "confidence": "medium"
+ },
+ {
+  "num": 94,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Again 1.Bxh7+ is wrong: after 2.Ng5+ Kg8 3.Qh5 Black covers h7 with ...Bf5 or ...Qd3. The sacrifice only works when the defender cannot bring a piece to guard h7, so White must look for other play.",
+  "confidence": "medium"
+ },
+ {
+  "num": 95,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Black's g4-bishop is unprotected and his king is still on e8, giving White targets for a forcing double attack."
+  },
+  "key": "initiative",
+  "plan": "Exploit the loose g4-bishop and the uncastled king: 1.Bxf7+! Kxf7 2.Ng5+ (check plus an attack on g4) Kg8 3.Qxg4 wins a clean pawn; 1.Nxe5! is a second way to profit.",
+  "confidence": "medium"
+ },
+ {
+  "num": 96,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Although Black is hitting White's queen and the f5-knight, White is to move and has a forced mate."
+  },
+  "key": "initiative",
+  "plan": "Clear g7 for the queen with check: 1.Rh7+! Kxh7 2.Qg7 mate, the f5-knight guarding g7.",
+  "confidence": "high"
+ },
+ {
+  "num": 97,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Black has to keep his queen off squares the d5-knight can fork from c7: 1...Qb5?? loses to 2.Nc7+. Sensible is to castle or to challenge the knight with ...e6.",
+  "confidence": "low"
+ },
+ {
+  "num": 98,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White can force the black queen onto the fatal forking square with a pinning sacrifice."
+  },
+  "key": "initiative",
+  "plan": "1.Bb5! pins the queen to its king and compels 1...Qxb5, after which 2.Nc7+ forks king and queen and wins.",
+  "confidence": "high"
+ },
+ {
+  "num": 99,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black has two knights against White's single bishop, a whole piece more.",
+   "initiative": "Black's queen is overloaded (guarding d6, d8 and g7), so White's queen-and-bishop pressure on g7 decides."
+  },
+  "key": "initiative",
+  "plan": "Decoy the overworked queen with 1.Rxd6!: 1...Qxd6 2.Qxg7 is mate, and 1...Qe7 2.Rxd8+ Qxd8 3.Qxg7 is mate as well.",
+  "confidence": "high"
+ },
+ {
+  "num": 100,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Black's d8-rook has two jobs (back rank and protecting the queen), and White can overload it with a check."
+  },
+  "key": "initiative",
+  "plan": "Deflect the rook with 1.Re8+! Rxe8 2.Qxd6, winning the queen for a rook; 1...Kg7 2.Rxd8 also wins thanks to the queen behind the rook.",
+  "confidence": "high"
+ },
+ {
+  "num": 101,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "With both rooks on the e-file, White only needs to lure one of e8's two guards away to mate on the back rank."
+  },
+  "key": "initiative",
+  "plan": "Keep offering the queen on squares where taking it abandons e8: 1.Qg4! Qb5 2.Qc4!! Qd7 3.Qc7!! Qb5 4.a4! Qxa4 5.Re4! Qb5 6.Qxb7!, and Black's defence of e8 breaks.",
+  "confidence": "high"
+ },
+ {
+  "num": 102,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "A pawn advance can unmask the b2-bishop with check while also attacking the queen."
+  },
+  "key": "initiative",
+  "plan": "1.c4+ uncovers check from the b2-bishop and hits the b5-queen with the pawn, so Black loses the queen.",
+  "confidence": "high"
+ },
+ {
+  "num": 103,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White's king can create a quiet double attack: it hits the c4-knight while unblocking the e-file for the rook against e8."
+  },
+  "key": "initiative",
+  "plan": "1.Kd3! attacks the knight with the king and opens the e1-rook's path to the e8-bishop; Black cannot save both and drops a piece.",
+  "confidence": "high"
+ },
+ {
+  "num": 104,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "The c7-knight checks the king while also attacking the a8-queen and both rooks."
+  },
+  "key": "initiative",
+  "plan": "Black must move his king, after which White collects the queen with Nxa8 and stays decisively ahead in material.",
+  "confidence": "high"
+ },
+ {
+  "num": 105,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White has two extra pawns (seven against five)."
+  },
+  "key": "initiative",
+  "plan": "Both sides have a fork on the board (b4-pawn on a5/c5, e6-bishop on a2/h3); White, being on move, should cash in first with 1.bxa5, and after ...Bxa2 he keeps his two-pawn plus.",
+  "confidence": "low"
+ },
+ {
+  "num": 106,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "minorPieces",
+  "plan": "Black's g4-bishop pins the f3-knight to the d1-rook, so White should defuse it (for example with h3, or by moving the rook off the h5-d1 diagonal), while Black uses the pin to keep the knight tied down.",
+  "confidence": "low"
+ },
+ {
+  "num": 107,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "development": "White has Nc3 and Bb5 in play, while Black's only developed piece is his early queen.",
+   "initiative": "The b5-bishop pins the c6-queen to the black king, so the queen cannot escape."
+  },
+  "key": "initiative",
+  "plan": "White simply wins the pinned queen for the bishop on the next move; Black can only choose how to give it up.",
+  "confidence": "high"
+ },
+ {
+  "num": 108,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "Black's d5-pawn is isolated and cannot be supported by another pawn.",
+   "initiative": "The d2-rook pins the d5-pawn to the d8-rook, so even with the move Black cannot save the pawn."
+  },
+  "key": "initiative",
+  "plan": "Keep the d-file pin: 1...dxe4 runs into 2.Rxd8, and otherwise White picks up the d5-pawn (e.g. with Bxd5).",
+  "confidence": "medium"
+ },
+ {
+  "num": 109,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White's g5-bishop skewers the f6-rook against the d8-bishop behind it."
+  },
+  "key": "initiative",
+  "plan": "The rook cannot step aside without exposing the d8-bishop to Bxd8, so Black has to allow Bxf6 and White wins the exchange.",
+  "confidence": "high"
+ },
+ {
+  "num": 110,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is two minor pieces ahead (rook, bishop and two knights against rook and bishop).",
+   "initiative": "The g7-rook and the d5-bishop combine for a windmill of discovered checks against the cornered king."
+  },
+  "key": "initiative",
+  "plan": "Run the windmill: 1.Rb7+ Ka8 2.Rxb4+ Ka7 3.Rb7+ Ka8 4.Rxb3+ Ka7 5.Rb7+ Ka8 6.Rxb2+ Ka7 7.Rb7+ Ka8 8.Rb1+ Ka7 9.Rxa1, ending a rook and a pawn up.",
+  "confidence": "high"
+ },
+ {
+  "num": 111,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a pawn up (the a5-pawn).",
+   "initiative": "Black's back rank has no luft and the d5-rook relies only on the d8-rook, so White can knock that support away by force."
+  },
+  "key": "initiative",
+  "plan": "Remove the d5-rook's only protector with 1.Qxd8+! Qxd8 2.Rxd5; after 2...Qf8 3.Rd8 the weak back rank leaves White a rook ahead.",
+  "confidence": "high"
+ },
+ {
+  "num": 112,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "The f3-bishop stands behind Black's d5-bishop on the long diagonal and x-rays the b7-pawn."
+  },
+  "key": "initiative",
+  "plan": "Play 1.Nxb7!: if the d5-bishop captures on b7, White's f3-bishop recaptures, and ...Bxf3 Kxf3 leaves the knight safe, so White nets a clean pawn.",
+  "confidence": "high"
+ },
+ {
+  "num": 113,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "Black is a pawn ahead.",
+   "pawnStructure": "Black's passed b-pawn is far advanced and White's pieces cannot stop it."
+  },
+  "key": "pawnStructure",
+  "plan": "Black should just push the passer with 1...b3 and win; the 'simplifying' 1...Nxh5?? lets White throw in 2.Qe8+! and draw by perpetual check.",
+  "confidence": "medium"
+ },
+ {
+  "num": 114,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is temporarily a piece up, having just captured the f3-knight.",
+   "initiative": "Instead of recapturing at once, White has a forcing in-between capture that hits both a8 and f3."
+  },
+  "key": "initiative",
+  "plan": "Throw in 1.Qxb7! before recapturing: the queen attacks the a8-rook and the f3-bishop, and after 1...Nbd7 2.gxf3 White has his piece back, an extra pawn and control of the game.",
+  "confidence": "high"
+ },
+ {
+  "num": 115,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's d5-pawn, flanked by c4 and e4, wedges into Black's camp and keeps Black's pieces on the back two ranks."
+  },
+  "key": "pawnStructure",
+  "plan": "The interlocked chains (c4/d5/e4 against c5/d6/e5) keep the center shut, so White has no quick way to open lines at e8; Black can postpone castling and keep regrouping, and play will revolve around wing pawn breaks rather than a central assault.",
+  "confidence": "medium"
+ },
+ {
+  "num": 116,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "development",
+  "plan": "Black should castle at once; only once the king is safe do active ideas such as ...Nc7 followed by ...b7-b5, or ...Bg4 to loosen White's grip on e5, make sense.",
+  "confidence": "medium"
+ },
+ {
+  "num": 117,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "White's d4/e4/f4 center controls far more territory than Black's pawns on the sixth rank.",
+   "development": "White is castled with all his pieces out and rooks connected, while Black's king is still on e8 with the rooks disconnected.",
+   "initiative": "White can blast open the center immediately against the uncastled king."
+  },
+  "key": "development",
+  "plan": "Punish the king in the center at once with 1.f5! exf5 2.exf5 gxf5 3.Bg5, opening lines and hitting the e7-knight so that Black's king finds no safe shelter.",
+  "confidence": "medium"
+ },
+ {
+  "num": 118,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "development": "White is castled with Qe2 and Re1 already on the e-file, whereas Black has two minor pieces at home and cannot castle.",
+   "initiative": "Qe2 attacks the e7-bishop, which only the king defends, so castling would hang a piece."
+  },
+  "key": "development",
+  "plan": "Keep Black's king stuck in the center (1...O-O? 2.Qxe7), then finish developing and open lines in the middle to attack it.",
+  "confidence": "medium"
+ },
+ {
+  "num": 119,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's d3-bishop is trained on h7 and the e5-knight sits on a strong central post, while Black's e8-bishop is shut in by its own pawns."
+  },
+  "key": "minorPieces",
+  "plan": "Advance g2-g4-g5 to drive away the f6-knight, h7's main defender, so that the d3-bishop's pressure on h7 starts to tell.",
+  "confidence": "medium"
+ },
+ {
+  "num": 120,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "Black's d5-pawn is isolated, and it is exactly the point where White's combination begins.",
+   "initiative": "The c2-queen and g5-knight both hit h7, which only the f6-knight guards."
+  },
+  "key": "initiative",
+  "plan": "1.Nxd5!! opens the b2-bishop's diagonal with tempo; after 1...Qxd5 (1...Nxd5 2.Qxh7 mate) 2.Bxf6 removes h7's guardian and threatens both Bxe7 and Qxh7 mate.",
+  "confidence": "medium"
+ },
+ {
+  "num": 121,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "White's d4-pawn is an isolani, a long-term weakness even though it gives his pieces active posts.",
+   "initiative": "The queen on d3 in front of the c2-bishop threatens Qh7 mate, so Black must make a concession."
+  },
+  "key": "initiative",
+  "plan": "Use the b1-h7 battery to threaten Qh7 mate: Black must weaken himself, and after 1...g6 2.Bxh6 or 1...f5 2.Rxe6 White wins a pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 122,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Qh5 adds a second attacker to the d3-bishop's pressure on h7, creating a threat Black must answer immediately."
+  },
+  "key": "initiative",
+  "plan": "White has lined up queen and bishop against h7; Black has to spend his move covering h7, which leaves White dictating the play on the kingside.",
+  "confidence": "medium"
+ },
+ {
+  "num": 123,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Black should leave the h4-pawn alone: 1...Bxh4?? opens the h-file for the h1-rook, and 2.Qh5 hits the bishop so that any retreat allows Qxh7+. Keeping the file closed and seeking play elsewhere is the sensible course.",
+  "confidence": "medium"
+ },
+ {
+  "num": 124,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Bh6 and the g3-queen both bear down on g7, and Black cannot neutralise the threat without material loss."
+  },
+  "key": "initiative",
+  "plan": "White cashes in the pressure on g7: Black has no adequate way to keep g7 covered and must give up the exchange (for instance ...g6 allows Bxf8).",
+  "confidence": "high"
+ },
+ {
+  "num": 125,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "Black's d6-pawn is isolated on the half-open d-file.",
+   "minorPieces": "White's two bishops rake the board (b2 down the long diagonal at g7, c4 pinning f7), while Black's d7-bishop and b6-knight are passive.",
+   "initiative": "The c3-queen backed by the b2-bishop threatens Qxg7 mate and Black has no defence."
+  },
+  "key": "initiative",
+  "plan": "Mate on g7 with the queen supported by the b2-bishop; ...f6 is impossible because the c4-bishop pins the f7-pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 126,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Qg4 down the g-file and the b2-bishop on the long diagonal both hit g7, which only the king defends."
+  },
+  "key": "initiative",
+  "plan": "Exploit the double pressure on g7: Black must block or cover it at once (e.g. ...Nf6, ...f6 or ...g6), handing White a free hand to continue the attack.",
+  "confidence": "medium"
+ },
+ {
+  "num": 127,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White is a pawn up (the extra h-pawn)."
+  },
+  "key": "initiative",
+  "plan": "Black answers Qh7+ with ...Kf8, where the king is safe (the f6-bishop covers g7 and h8); the check leads nowhere and Black's active e2-queen then gives him counterplay.",
+  "confidence": "medium"
+ },
+ {
+  "num": 128,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Black steps out of the check with ...Kh8; the f7-check has no follow-up, and Black keeps his active pieces (Bc5 and Qb6 aimed at f2, rooks on the e-file).",
+  "confidence": "medium"
+ },
+ {
+  "num": 129,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White is a pawn up.",
+   "initiative": "Qg7, protected by the f5-knight, gives check while covering both f8 and h8."
+  },
+  "key": "initiative",
+  "plan": "This is the payoff of aiming at g7: with the queen planted there under knight protection, both flight squares are covered and Black is mated.",
+  "confidence": "high"
+ },
+ {
+  "num": 130,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "development",
+  "plan": "White develops with pieces that eye f7 (Bc4, later perhaps Ng5 or the queen to b3/h5); Black should develop and castle promptly so that f7 is no longer guarded only by the king.",
+  "confidence": "medium"
+ },
+ {
+  "num": 131,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "development": "White has Nf3, Bc4 and the queen in play, against only Black's g4-bishop.",
+   "initiative": "Qb3 creates a double threat against b7 and f7 that Black cannot parry."
+  },
+  "key": "initiative",
+  "plan": "Cash in the twin threats Qxb7 and Bxf7+: Black cannot cover both b7 and f7 and loses a pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 132,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "After f2-f4, White threatens to open the f-file and bring his rooks, queen and the b3-bishop against f7."
+  },
+  "key": "initiative",
+  "plan": "Open the f-file with fxe5, then add Qh5 and/or doubled rooks so that, together with the b3-bishop on the a2-g8 diagonal, the pressure on f7 keeps mounting.",
+  "confidence": "medium"
+ },
+ {
+  "num": 133,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "Ng5 together with Qh5 and Bc4 creates simultaneous threats against h7 and f7."
+  },
+  "key": "initiative",
+  "plan": "Black cannot cover both h7 and f7 against knight, queen and bishop; for example 1...h6 2.Nxf7 and Black suffers heavy material losses.",
+  "confidence": "high"
+ },
+ {
+  "num": 134,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "With ...h6 played and the f-pawn gone, no black pawn can ever cover g6, so it is a permanent hole beside Black's king.",
+   "initiative": "White's queen on h5, the f4-knight and the c2-bishop are all trained on g6 and the black king, so White sets the agenda."
+  },
+  "key": "pawnStructure",
+  "plan": "Bring the pieces into the g6 hole (Ng6, Bg6 or Qg6) and build a kingside attack against the exposed king.",
+  "confidence": "medium"
+ },
+ {
+  "num": 135,
+  "imbalances": {
+   "material": "equal",
+   "space": "b",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "Black's pawns on c5, d5 and e5 give him a broad central front against White's lone d4-pawn.",
+   "initiative": "Despite Black's central thrust, White has a forced mate by eliminating the h7-pawn that guards g6."
+  },
+  "key": "initiative",
+  "plan": "Sacrifice the queen on h7 to strip away g6's last defender: 2.Qxh7+!! Nxh7 3.Bxh7+ Kh8 4.Ng6 mate.",
+  "confidence": "medium"
+ },
+ {
+  "num": 136,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White's 1.Bh6 forces a trade of Black's fianchettoed bishop, because ...Bh8 would drop the exchange on f8."
+  },
+  "key": "initiative",
+  "plan": "Exchange Black's g7-bishop, the guardian of f6 and h6, and then use the weakened dark squares around Black's king for an attack.",
+  "confidence": "medium"
+ },
+ {
+  "num": 137,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "With the dark-squared bishops gone and the pawns on e6 and g6, f6 and h6 are holes that no black pawn can cover.",
+   "initiative": "White's queen already sits on h6 and White has a forced mate."
+  },
+  "key": "pawnStructure",
+  "plan": "Push 1.f6 to take control of the last dark square near the king, after which Qg7 mate cannot be stopped.",
+  "confidence": "medium"
+ },
+ {
+  "num": 138,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "Black has no dark-squared bishop and no pawn that can cover f6, so f6 is a hole next to his king.",
+   "minorPieces": "The knight checking from f6 has the a1-queen behind it on the long diagonal, while Black's c5-knight is about to be lost.",
+   "initiative": "The check forces the king onto the a1-h8 diagonal, so every knight move will be a discovered check."
+  },
+  "key": "pawnStructure",
+  "plan": "After 1...Kh8, move the knight with discovered check: 2.Nd7+ f6 3.Nxc5 picks up Black's knight.",
+  "confidence": "medium"
+ },
+ {
+  "num": 139,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black has rook, queen and two bishops against White's queen, rook and knight, so he is ahead on material.",
+   "initiative": "White's queen on h6 and the g5-knight are attacking Black's thinly covered king."
+  },
+  "key": "initiative",
+  "plan": "Do not chase the king with checks; first cut off its escape across the f-file with the quiet 1.Rf1!, completing the mating net.",
+  "confidence": "high"
+ },
+ {
+  "num": 140,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White has a rook and knight against a rook and two pawns.",
+   "initiative": "White has a forced mate in two."
+  },
+  "key": "initiative",
+  "plan": "Check from e7 with the knight to drive the king to h7, then swing the rook to the h-file: 1.Ne7+ Kh7 2.Rh5 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 141,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White is a pawn up (the c4-pawn).",
+   "initiative": "White has a forced mate in three."
+  },
+  "key": "initiative",
+  "plan": "1.Ne7+ Kh8, then give up the queen on h7 to lure the king and clear h5: 2.Qxh7+! Kxh7 3.Rh5 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 142,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White's rook has invaded the eighth rank and mated a king that has no luft."
+  },
+  "key": "initiative",
+  "plan": "The game is over: the d8-rook mates because Black's own f-, g- and h-pawns box the king in; the lesson is to target a back rank without luft and to give your own king air.",
+  "confidence": "high"
+ },
+ {
+  "num": 143,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White to move has a forced back-rank mate in two."
+  },
+  "key": "initiative",
+  "plan": "Sacrifice the queen to deflect the b8-rook: 1.Qd8+! Rxd8 2.Rxd8 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 144,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White threatens Rc8 mate, so Black must spend his move dealing with the back rank."
+  },
+  "key": "initiative",
+  "plan": "Make luft with 1...g6! rather than ...h6 (the d3-bishop controls h7), so that 2.Rc8+ can be answered by 2...Kg7.",
+  "confidence": "medium"
+ },
+ {
+  "num": 145,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black has a pawn more than White.",
+   "initiative": "White's two bishops and g5-knight have mated Black's king."
+  },
+  "key": "initiative",
+  "plan": "Final position of Blackburne's Mate: Bh7 checks under the g5-knight's protection while the b2-bishop rakes the long diagonal; aim for this setup against a king castled short.",
+  "confidence": "high"
+ },
+ {
+  "num": 146,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is two pawns up.",
+   "initiative": "White's bishops on b1 and b2 plus the g5-knight are aimed at Black's king, and White has a crushing blow."
+  },
+  "key": "initiative",
+  "plan": "1.Qxh5! dislodges the g6-pawn: 1...gxh5 2.Bh7 mate, or 1...f6 2.Qxg6+ Qg7 3.Qh7+! Qxh7 4.Bxh7+ Kh8 5.Nxe6 Re8 6.Bf5 winning a piece.",
+  "confidence": "medium"
+ },
+ {
+  "num": 147,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "material": "White has a rook and knight against Black's two bishops.",
+   "minorPieces": "Black's two bishops sweep the open board, while White's knight only blocks its own king.",
+   "initiative": "Black's bishops have mated White's king."
+  },
+  "key": "initiative",
+  "plan": "Final position of Boden's Mate: one bishop covers b1 and c2, the other mates on the a3-c1 diagonal; look for this against a king castled long and hemmed in by its own pieces.",
+  "confidence": "medium"
+ },
+ {
+  "num": 148,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "material": "White is a rook ahead.",
+   "initiative": "Black has a forced mate in two."
+  },
+  "key": "initiative",
+  "plan": "Sacrifice the queen to pull the b2-pawn off a3: 1...Qxc3+! 2.bxc3 Ba3 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 149,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White threatens Qh7 mate and Black, even with the move, cannot prevent it."
+  },
+  "key": "initiative",
+  "plan": "Mate on h7 with the queen, supported by the g6-pawn, which also takes f7 from the king.",
+  "confidence": "high"
+ },
+ {
+  "num": 150,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White is a whole rook up.",
+   "initiative": "White has a forced mate in five."
+  },
+  "key": "initiative",
+  "plan": "Use both rooks as clearance sacrifices on h8 to bring the queen to the h-file with tempo: 1.Rh8+! Kxh8 2.Rh1+ Kg8 3.Rh8+! Kxh8 4.Qh1+ Kg8 5.Qh7 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 151,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a pawn up.",
+   "initiative": "White has a forced mate in two."
+  },
+  "key": "initiative",
+  "plan": "Give discovered check with the bishop to g6 (not f5), so that f7 is covered as well: 1.Bg6+ Kg8 2.Qh7 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 152,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is two pawns up.",
+   "initiative": "White threatens Qxh7 mate and Black has no adequate defence."
+  },
+  "key": "initiative",
+  "plan": "After 1...h6, 2.Bxf7+ Kh8 3.Qg6! forces 3...hxg5, which opens the h-file for 4.Qh5 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 153,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "development": "White has three minor pieces out, while Black has developed only his g4-bishop and spent a tempo on ...a6.",
+   "initiative": "The undefended bishop on g4 lets White strike at once with a knight sacrifice in the centre."
+  },
+  "key": "initiative",
+  "plan": "Play 5.Nxe5!, which wins at least a pawn; if Black grabs the queen with 5...Bxd1??, then 6.Bxf7+ Ke7 7.Nd5 is mate.",
+  "confidence": "medium"
+ },
+ {
+  "num": 154,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is far ahead in material.",
+   "initiative": "White's rook and bishop have mated Black's king."
+  },
+  "key": "initiative",
+  "plan": "Final position of Morphy's Mate: the bishop checks on the long diagonal while the g1-rook seals the g-file; material does not matter once this pattern is on.",
+  "confidence": "high"
+ },
+ {
+  "num": 155,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a knight up.",
+   "initiative": "White has a forced mate in three."
+  },
+  "key": "initiative",
+  "plan": "Remove the f6-bishop and open the g-file: 1.Qxf6! gxf6 2.Rg1+ Kh8 3.Bxf6 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 156,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a knight and a pawn up.",
+   "initiative": "White has a forced mate in five."
+  },
+  "key": "initiative",
+  "plan": "Use the rook on the seventh to remove the f7-pawn (so ...f6 can no longer block) before mating: 1.Rxg7+ Kh8 2.Rxf7+ Kg8 3.Rg7+ Kh8 4.Rg1+ Rf6 5.Bxf6 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 157,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is far ahead in material.",
+   "initiative": "White's rook and bishop have mated Black's king."
+  },
+  "key": "initiative",
+  "plan": "Final position of Pillsbury's Mate: the rook mates on the open g-file while the b2-bishop covers g7 and h8.",
+  "confidence": "high"
+ },
+ {
+  "num": 158,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black has queen and knight against a bishop, plus an extra pawn.",
+   "initiative": "White has a forced mate in three."
+  },
+  "key": "initiative",
+  "plan": "1.Rxg7+ Kh8 2.Rg8+! (a clearance sacrifice) Kxg8 3.Rg1 mate, with the b2-bishop covering the long diagonal.",
+  "confidence": "high"
+ },
+ {
+  "num": 159,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "development": "White has castled with a rook on the open d-file and active pieces, while every black piece still sits on the back rank.",
+   "initiative": "White's bishop and rook have mated Black's king."
+  },
+  "key": "initiative",
+  "plan": "Final position of Reti's Mate: the d8-bishop, backed by the d1-rook, mates a king whose escape squares are blocked by its own undeveloped pieces.",
+  "confidence": "medium"
+ },
+ {
+  "num": 160,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a knight up.",
+   "development": "White has castled long with a rook on the open d-file, while Black's king is uncastled and his queenside pieces are still at home.",
+   "initiative": "White has a forced mate in three."
+  },
+  "key": "initiative",
+  "plan": "Sacrifice the queen to draw the king to d8, then double check: 1.Qd8+!! Kxd8 2.Bg5+ Kc7 3.Bd8 mate.",
+  "confidence": "medium"
+ },
+ {
+  "num": 161,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black's queen outweighs White's rook and knight by a point.",
+   "initiative": "White has a forced mate in two."
+  },
+  "key": "initiative",
+  "plan": "1.Rd8+ and mate on the eighth rank next move: 1...Kf7 2.Rf8 mate or 1...Kh7 2.Rh8 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 162,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White has a knight for a pawn.",
+   "initiative": "White has a mate that cannot be stopped."
+  },
+  "key": "initiative",
+  "plan": "Plant the knight on g6 under the h5-pawn's protection with 1.Ng6, after which Rh8 mate is unstoppable.",
+  "confidence": "high"
+ },
+ {
+  "num": 163,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is far ahead in material.",
+   "initiative": "White's knight has given a smothered mate."
+  },
+  "key": "initiative",
+  "plan": "Final position of a smothered mate: the f7-knight checks a king surrounded by its own rook and pawns.",
+  "confidence": "high"
+ },
+ {
+  "num": 164,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black has queen and two rooks against White's queen and knight.",
+   "initiative": "White has a forced mate in five."
+  },
+  "key": "initiative",
+  "plan": "Drive the king between g8 and h8 with queen and knight checks, then sacrifice the queen on g8: 1.Qe6+ Kh8 2.Nf7+ Kg8 3.Nh6+ Kh8 4.Qg8+!! Rxg8 5.Nf7 mate.",
+  "confidence": "high"
+ },
+ {
+  "num": 165,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White is two knights up against a bare king."
+  },
+  "key": "material",
+  "plan": "No forced win exists: king and two knights cannot drive the lone king onto a mating square without allowing stalemate, so the material edge is useless here.",
+  "confidence": "medium"
+ },
+ {
+  "num": 166,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a pawn up (bishop, knight and two pawns against two bishops and a pawn).",
+   "minorPieces": "White's two bishops cooperate to build a mating net, while Black's knight and bishop are far from the action.",
+   "initiative": "White forces mate."
+  },
+  "key": "minorPieces",
+  "plan": "1.Be6! takes g8 from the king; after 1...Nb5 (covering d4), 2.Bh2 aims at e5 and 3.Be5 mate cannot be prevented.",
+  "confidence": "medium"
+ },
+ {
+  "num": 167,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White has two bishops against a bare king.",
+   "minorPieces": "The two bishops work as a team and, with the king's help, can force mate.",
+   "initiative": "White forces mate in five."
+  },
+  "key": "minorPieces",
+  "plan": "Use the king to take g7 and g8 while the bishops cut off h6 and give the checks: 1.Kf6 Kh7 2.Bf4 Kh8 3.Kf7 Kh7 4.Bf5+ Kh8 5.Be5 mate.",
+  "confidence": "medium"
+ },
+ {
+  "num": 168,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black's rook and two pawns are worth a bit more than White's knight and bishop.",
+   "minorPieces": "White's knight and b2-bishop coordinate against the king, while Black has no minor pieces to defend.",
+   "initiative": "White has a forced mate in two."
+  },
+  "key": "minorPieces",
+  "plan": "Unmask the long-diagonal bishop with the knight: 1.Ng6+ Kg8 2.Ne7 mate (or 1.Nxf7+ Kg8 2.Nh6 mate).",
+  "confidence": "medium"
+ },
+ {
+  "num": 169,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "White has bishop and knight against a bare king.",
+   "minorPieces": "Bishop and knight can force mate because the king is in a corner of the bishop's colour.",
+   "initiative": "White forces mate in four."
+  },
+  "key": "minorPieces",
+  "plan": "Bring the knight toward f6 while the bishop waits without stalemating: 1.Nd5 Kh7 2.Bf8 Kh8 3.Bg7+ Kh7 4.Nf6 mate.",
+  "confidence": "medium"
+ },
+ {
+  "num": 170,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "minorPieces": "White's bishops on c4 and g5 are active (the f6-knight is pinned), while Black's c8-bishop and d8-knight are passive; after d6 the bishop stays buried and White's knights get d5 and f5.",
+   "initiative": "White to move can strike first with a positional pawn sacrifice and keep Black tied up."
+  },
+  "key": "minorPieces",
+  "plan": "Give up the d-pawn with 1.d6! cxd6 to bury the c8-bishop and take d5, then reroute the knights (Na3-c2, Nh4-f5) toward d5 and f5 and press the backward d6-pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 171,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "Black's knight on d6 blockades the passed d5-pawn while hitting c4 and e4, whereas White's d3-bishop is hemmed in by its own light-square pawns."
+  },
+  "key": "minorPieces",
+  "plan": "Black keeps the knight firmly on d6 to stop the passed pawn and to tie White's c4- and e4-pawns down; White's passer is neutralized.",
+  "confidence": "high"
+ },
+ {
+  "num": 172,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "b",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's c5-pawn gives him more room on the queenside.",
+   "pawnStructure": "Black has doubled c-pawns and an isolated, passive a7-pawn.",
+   "development": "Black has castled and brought out all his pieces, while White's b1-knight and f1-bishop are still at home and his king is uncastled."
+  },
+  "key": "pawnStructure",
+  "plan": "Play 1.Ba6! to blockade the a7-pawn, keeping it a fixed target and denying Black queenside space with ...a5.",
+  "confidence": "medium"
+ },
+ {
+  "num": 173,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "White's advanced pawns on d6, e5 and g5 cramp Black's whole position.",
+   "pawnStructure": "White has a protected passed pawn on d6, and c5 is a hole that no black pawn can cover.",
+   "initiative": "White can break the blockade at once while Black can only wait."
+  },
+  "key": "pawnStructure",
+  "plan": "Challenge the blockading knight with 1.Nd3 Kg7 2.Nc5: if the knight leaves d7 the pawn advances (2...Nb6 3.d7), and 2...Nxc5 3.Kxc5 lets White's king invade.",
+  "confidence": "medium"
+ },
+ {
+  "num": 174,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "w",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's pawns on b4, c5 and the a5-rook give him extra room on the queenside.",
+   "pawnStructure": "Black's a6-pawn is a fixed weakness that White can pile up on.",
+   "minorPieces": "Black's bishops on b7 and g7 are hemmed in by the locked pawns, while White's knight has good squares like b6."
+  },
+  "key": "pawnStructure",
+  "plan": "Concentrate on the queenside: double on the a-file with 1.Rfa1 to hit a6, or consider 1.Na4 heading for b6; compare the two and choose.",
+  "confidence": "high"
+ },
+ {
+  "num": 175,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "minorPieces": "White's e3-bishop is bad (his pawns stand on dark squares) and his light squares are weak, while Black's g7-bishop is good and his knight can reach f5 or d5.",
+   "initiative": "Black's queen and knight can be centralized with threats against a2 and a pin on the f3-knight."
+  },
+  "key": "initiative",
+  "plan": "Centralize: 1...Qd5! hits a2 and pins the f3-knight, and after 2.a3 the knight comes to f5, leaving White uncomfortable.",
+  "confidence": "medium"
+ },
+ {
+  "num": 176,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "development",
+  "plan": "With the centre wide open, both sides should develop fast, use every tempo and castle early; pieces, not pawns, drive the play.",
+  "confidence": "medium"
+ },
+ {
+  "num": 177,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "space",
+  "plan": "With the centre locked, neither side needs to hurry; both should turn to the wings and gain space with pawn advances.",
+  "confidence": "medium"
+ },
+ {
+  "num": 178,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a pawn up.",
+   "development": "White has castled with rooks ready, while Black's king is in the centre and his f8-bishop and rooks are undeveloped.",
+   "initiative": "White can attack the uncastled king immediately in the open position."
+  },
+  "key": "development",
+  "plan": "Strike at once with 1.Ng5 against f7 and bring a rook to the e-file: 1...Ne5 2.Re1 Qxd1+ 3.Raxd1 Nfd7 4.Nxf7.",
+  "confidence": "high"
+ },
+ {
+  "num": 179,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "space",
+  "plan": "Each side expands where its pawn chain points: Black with ...Nd7 and ...f5 on the kingside, White with b4 and c5 on the queenside.",
+  "confidence": "medium"
+ },
+ {
+  "num": 180,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "material": "White has an exchange for a pawn.",
+   "pawnStructure": "Black's queenside pawns are mobile and ready to roll, while White's b2-pawn is backward and his d4-pawn isolated.",
+   "minorPieces": "Black's e4-knight is an unassailable superpiece in the closed position, while White's rooks have no open files.",
+   "initiative": "Only Black has active play, mainly through his queenside pawn advance."
+  },
+  "key": "minorPieces",
+  "plan": "Black keeps the knight anchored on e4 and pushes his queenside pawns; the closed position leaves White's rooks idle, so Black's compensation more than covers the exchange.",
+  "confidence": "high"
+ },
+ {
+  "num": 181,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's c4/e4 pawns form a Maroczy-type clamp on d5 and leave Black short of room."
+  },
+  "key": "space",
+  "plan": "Black must break the clamp before he is squeezed: 1...a6 prepares ...b5 against c4, and after 2.O-O b5 3.Nd5 Qxd2 4.Bxd2 Nxd5 the queens come off with equal chances.",
+  "confidence": "high"
+ },
+ {
+  "num": 182,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "White's b4-c4-d4 pawn front gives him far more room than Black, whose pieces are packed behind c6/e6.",
+   "minorPieces": "Black's c8-bishop is locked in by its own c6/e6 pawns, while White's fianchettoed bishops and knights are actively placed.",
+   "initiative": "White has all the play; Black is reduced to looking for a way to free himself."
+  },
+  "key": "space",
+  "plan": "Black seeks counterplay with 1...b6, ...Bb7 and ...c5; White, as the side with the trumps, answers 2.c5! to kill the ...c5 break and gain more space, accepting the loss of d5.",
+  "confidence": "medium"
+ },
+ {
+  "num": 183,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "On paper Black is ahead: rook and two pawns against bishop and three pawns.",
+   "pawnStructure": "White's b7-pawn is a far-advanced passer that cages the rook and his g-pawn is also passed; Black has no passed pawn."
+  },
+  "key": "material",
+  "plan": "Ignore the point count: the b8-rook can never move without being lost, so White is effectively a piece up and wins with king and passed g-pawn, since Black's king cannot both guard the rook and stop the g-pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 184,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White has two knights and three pawns against bishop and four pawns, a piece for a pawn ahead on paper.",
+   "pawnStructure": "Black's c6-pawn is an outside passed pawn with no white pawn on that wing to oppose it; White has no passer.",
+   "minorPieces": "The h2-knight is boxed in by pawns and the b1-knight is paralysed because the b4-bishop covers a3, c3 and d2, so Black's lone bishop outperforms both knights."
+  },
+  "key": "minorPieces",
+  "plan": "Black keeps the bishop on b4 to freeze the b1-knight and leaves the h2-knight buried, then plays with king and c-pawn; White's extra piece counts for little while both knights stay entombed.",
+  "confidence": "medium"
+ },
+ {
+  "num": 185,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "On paper White is ahead: bishop and five pawns against six pawns.",
+   "pawnStructure": "Black has a 2-vs-1 queenside majority that can make a passed pawn, while White's f-pawns are doubled and immobile."
+  },
+  "key": "material",
+  "plan": "The h2-bishop is walled in by pawns and can only escape by giving itself up, so White's paper advantage is fictitious; Black wins with his active king and queenside pawns.",
+  "confidence": "low"
+ },
+ {
+  "num": 186,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "pawnStructure": "Black's a3/b3/b2 pawns are far-advanced passers right next to White's king, ready to promote with check.",
+   "initiative": "Black holds the decisive threats: White's king has no moves, so ...Bc3 followed by ...a2 is mate, and the forcing line works for Black whoever moves first."
+  },
+  "key": "initiative",
+  "plan": "Black exploits the stalemated white king: with Black to move ...Bc3 and ...a2 is mate; with White to move 1.Nc5 a2+! 2.Kxb2 Bc3+! 3.Kxc3 a1=Q+ still wins.",
+  "confidence": "medium"
+ },
+ {
+  "num": 187,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black has two extra pawns.",
+   "development": "White's minor pieces and rooks are all in play, while Black still has most pieces on the back rank and his king uncastled.",
+   "initiative": "White is dictating play; Black must spend his moves reacting to White's threats."
+  },
+  "key": "initiative",
+  "plan": "White must cash in quickly, creating threats against the uncastled king (checks, knight jumps such as Nb5, pressure down the e-file) before Black can develop and keep the extra pawns.",
+  "confidence": "high"
+ },
+ {
+  "num": 188,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White is a clean pawn up, with three kingside pawns against two."
+  },
+  "key": "material",
+  "plan": "White should welcome every exchange, since each trade brings him closer to a won endgame like diagram 189; Black must keep pieces on and look for activity to make the win hard.",
+  "confidence": "high"
+ },
+ {
+  "num": 189,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White has an extra pawn in a pure pawn ending."
+  },
+  "key": "material",
+  "plan": "With only pawns left, White activates his king and turns his 3-vs-2 kingside majority into a passed pawn; Black is lost.",
+  "confidence": "high"
+ },
+ {
+  "num": 190,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White has a knight for two pawns."
+  },
+  "key": "material",
+  "plan": "Put the extra piece to work: the idle knight travels b1-d2-f1-e3-d5, and once it lands on the d5 outpost the game is practically decided.",
+  "confidence": "medium"
+ },
+ {
+  "num": 191,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White is a pawn up, with four queenside pawns against two."
+  },
+  "key": "material",
+  "plan": "No need to force matters: White plays normal, healthy moves, knowing that trades and any endgame will favour him because of the extra pawn.",
+  "confidence": "high"
+ },
+ {
+  "num": 192,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "Black is a pawn up, White's c-pawns being doubled.",
+   "development": "White is castled with his pieces out, while Black's king is still in the centre and his c8-bishop and rooks are idle."
+  },
+  "key": "material",
+  "plan": "Black must consolidate before anything ambitious: ...f6 to cover the dark squares, finish development, find the queen a safer post and get the king to safety; only then can he try to exploit the extra pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 193,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "b",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White is a pawn up.",
+   "pawnStructure": "With no white e-pawn and the c-pawn already on c4, d4 is a permanent hole and d3 a backward pawn on the half-open d-file.",
+   "development": "Black has both knights and the c5-bishop out and is ready to castle, while White has developed only the c3-knight."
+  },
+  "key": "development",
+  "plan": "Black should use his lead at once: castle, plant a piece on d4 and press against d3 and White's undeveloped kingside, which gives him full compensation for the pawn.",
+  "confidence": "high"
+ },
+ {
+  "num": 194,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "White starts the minority attack: Rab1, b4, a4 and b5 to trade on c6 and leave Black with a weak c-pawn, a hole on c5 and an open b-file; Black should reply with a kingside counterattack (...Ng6, ...Bg4, ...Nh4) rather than passive defence.",
+  "confidence": "medium"
+ },
+ {
+  "num": 195,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "The pawns send the two sides to opposite wings: White builds up on the kingside, while Black completes development (...Nf6, ...Be7, ...O-O) and then runs a minority attack with ...Rb8, ...b5 and ...b4.",
+  "confidence": "high"
+ },
+ {
+  "num": 196,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "pawnStructure": "White's minority attack is well advanced: b5 hits c6, so Black will be left with a weak c-pawn or an isolated d-pawn.",
+   "initiative": "With 1...Nh4 Black seizes the initiative on the kingside, and White is forced to parry threats against g2."
+  },
+  "key": "initiative",
+  "plan": "Black ignores the queenside and goes straight for g2 with ...Nh4, ...Bh3 (or ...Bf3) and ...Qg5; after 2.Rfe1? Bh3 3.Bf1 Qg5 4.f4 Nf3+ he wins material.",
+  "confidence": "medium"
+ },
+ {
+  "num": 197,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "minorPieces",
+  "plan": "White reroutes the passive d2-knight via f1 to g3, where it guards e4 and eyes f5, which also unblocks the c1-bishop; spending tempi to bring a knight to its best square is worth it.",
+  "confidence": "medium"
+ },
+ {
+  "num": 198,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's e4-knight is planted in the centre where no black pawn can ever hit it, while the f8-bishop is smothered by its own pawns on dark squares (c5, d4, e5, g5)."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps the knight anchored on e4 and the position closed so the black bishop stays a spectator, then improves slowly and looks to open a kingside file.",
+  "confidence": "high"
+ },
+ {
+  "num": 199,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White has the two bishops in an open position, against Black's bishop and knight."
+  },
+  "key": "minorPieces",
+  "plan": "Keep the bishops and keep lines open: White must not trade the b2-bishop for the f6-knight, and should let his long-range bishops work in the open position.",
+  "confidence": "high"
+ },
+ {
+  "num": 200,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "Black's e7-bishop is bad behind c5/e5 and d5 is an outpost no black pawn can reach; once the f6-knight goes, a white knight on d5 dominates."
+  },
+  "key": "minorPieces",
+  "plan": "1.Bxf6! removes the only defender of d5; after 1...Bxf6 2.Nd5 White has a dominant knight against Black's passive dark-squared bishop.",
+  "confidence": "high"
+ },
+ {
+  "num": 201,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's d3-bishop is good since his central pawns (d4, e5, f4) are on dark squares, while Black's b7-bishop is blocked by its own d5/e6 pawns."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps his centre fixed on dark squares so the d3-bishop stays free, and uses it on the b1-h7 diagonal for kingside pressure while Black's light-squared bishop remains shut in.",
+  "confidence": "medium"
+ },
+ {
+  "num": 202,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's g2-bishop is blocked by his own c4/d3/e4 pawns on light squares and is nearly useless, while Black's d6-knight is well posted."
+  },
+  "key": "minorPieces",
+  "plan": "Black plays against the dead bishop, for example preparing queenside play (...bxc4 to open the b-file) where it cannot help; White would like to trade or reroute it but has little prospect.",
+  "confidence": "high"
+ },
+ {
+  "num": 203,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "minorPieces",
+  "plan": "Although its pawns stand on light squares, White's bishop is posted in front of them on d5, where no black pawn can challenge it and it stays active; White should keep it there.",
+  "confidence": "medium"
+ },
+ {
+  "num": 204,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "Black has three pawns against one (knight versus bishop).",
+   "minorPieces": "From b7 the bishop covers f3, g2 and h1, stopping all three black pawns at long range while also guarding a8 for the a-pawn; the g7-knight is far from the action."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps the bishop on the long diagonal to stop the f-, g- and h-pawns on its own, while the a7-pawn ties Black's knight and king to the queenside.",
+  "confidence": "medium"
+ },
+ {
+  "num": 205,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "Black is a pawn up.",
+   "minorPieces": "Black's c7-bishop is bad, blocked by his d4/e5 pawns on dark squares, while White's d2-bishop is good because White's d3/e4 pawns are on light squares."
+  },
+  "key": "minorPieces",
+  "plan": "Black offers to swap his bad bishop with 1...Ba5!, trading it for White's good dark-squared bishop.",
+  "confidence": "high"
+ },
+ {
+  "num": 206,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's c4-d4-e4 centre controls the whole fifth rank, while Black's pawns stay on the sixth and seventh ranks."
+  },
+  "key": "minorPieces",
+  "plan": "1.e5 moves a pawn off the bishop's colour, opening the b1-h7 diagonal so the d3-bishop becomes a strong attacking piece, and gains further space.",
+  "confidence": "medium"
+ },
+ {
+  "num": 207,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's e3-bishop is bad, buried behind his own c3/d4/e5/f4 pawns on dark squares."
+  },
+  "key": "minorPieces",
+  "plan": "1.Bc1! followed by 2.Ba3 reroutes the bishop to the other side of its pawns, where on the a3-f8 diagonal it turns into a very active piece.",
+  "confidence": "medium"
+ },
+ {
+  "num": 208,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "The e6-knight sits on a sixth-rank outpost protected by d5 that no black pawn can attack, while Black's e7-bishop is passive."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps the knight on e6 and combines it with his rooks on the open e- and f-files to tie Black down and prepare an invasion.",
+  "confidence": "high"
+ },
+ {
+  "num": 209,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "In this blocked position the knight is far more flexible than Black's f8-bishop, hemmed in by its own pawns on dark squares (a5, b6, c5, d6, e5)."
+  },
+  "key": "minorPieces",
+  "plan": "White reroutes the knight Nd3-f2-e4, where it attacks d6, blockades the passed e-pawn and supports the kingside pawn advance; later Ng5-e6 is possible.",
+  "confidence": "high"
+ },
+ {
+  "num": 210,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "minorPieces": "Black's d6-knight blockades the d5-passer and also hits c4 and e4, while White's b3-bishop is a passive blocker with almost no scope.",
+   "initiative": "White is reduced to guarding c4 and e4, which lets Black's queen invade (1.Bc2 Qf4)."
+  },
+  "key": "minorPieces",
+  "plan": "Black keeps the knight on its blockade square to pressure c4 and e4; when White ties himself down with 1.Bc2, the queen penetrates with 1...Qf4.",
+  "confidence": "medium"
+ },
+ {
+  "num": 211,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's h5-pawn is a protected passed pawn, while Black's passed d4-pawn is isolated and vulnerable.",
+   "minorPieces": "White's king, knight and pawns all stand on light squares out of the dark-squared bishop's reach, whereas the knight can attack squares of either colour, including d4."
+  },
+  "key": "minorPieces",
+  "plan": "White's knight goes after the d4-pawn (via c7 to b5 or e6, then Nxd4), while Black's bishop can do nothing against White's light-square setup.",
+  "confidence": "medium"
+ },
+ {
+  "num": 212,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "Black owns the bishop pair, both bishops on long diagonals, against White's bishop and two knights."
+  },
+  "key": "minorPieces",
+  "plan": "White should break up the bishop pair with 1.Be4!, offering to trade off the b7-bishop; with Black to move, ...f5 would stop that idea.",
+  "confidence": "high"
+ },
+ {
+  "num": 213,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "Black has the bishop pair, and White's knights only look well posted: ...a6/...b5 can drive off the c4-knight and ...f5 the e4-knight."
+  },
+  "key": "minorPieces",
+  "plan": "Black chases the knights from their fourth-rank posts with ...a6 and ...b5 (against c4) and ...f5 (against e4), after which his two bishops dominate.",
+  "confidence": "high"
+ },
+ {
+  "num": 214,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's d4/e4 centre gives him more room, and Black needs the freeing break ...c5 to untangle."
+  },
+  "key": "space",
+  "plan": "White plays the prophylactic 1.Rad1 so that if Black frees himself with ...c5, the opening of the d-file activates White's rook, making the break much less attractive.",
+  "confidence": "medium"
+ },
+ {
+  "num": 215,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's c4/e4 pawns give him a spatial bind, while Black's hedgehog pawns sit back on the sixth rank."
+  },
+  "key": "space",
+  "plan": "Black prepares his freeing breaks: 1...Rfe8 protects e7, frees f8 for a knight or bishop, and strengthens a later ...d5, since captures on d5 would open the e-file for the rook; ...b5 is the other lever.",
+  "confidence": "high"
+ },
+ {
+  "num": 216,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "minorPieces": "White's c5-bishop is active and adds pressure on e7, whereas Black's e7-knight is pinned and cannot move.",
+   "initiative": "White's rooks and queen tripled on the e-file (Alekhine's Gun) pin the knight and tie down the e8-rook; Black can only wait."
+  },
+  "key": "initiative",
+  "plan": "White keeps the e-file grip and the pin on e7, then increases the pressure at leisure while Black remains passive and helpless.",
+  "confidence": "medium"
+ },
+ {
+  "num": 217,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White's rooks doubled on the open d-file threaten to invade on d5, d6, d7 or d8, so Black must react."
+  },
+  "key": "initiative",
+  "plan": "White uses the doubled rooks to break in on the d-file (e.g. Rd6 or Rd7) with the queen in support, while Black has to cover every entry square.",
+  "confidence": "medium"
+ },
+ {
+  "num": 218,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Black's control of the a-file brings him no real activity because White covers every entry square (a4, a3, a2, a1); Black must find another front for his pieces instead of piling up on a file with no way in.",
+  "confidence": "low"
+ },
+ {
+  "num": 219,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "White opens a file for his rooks with 1.d4: after 1...exd4 2.Nxd4 both rooks gain scope on the d- and e-files, and otherwise dxe5 opens the d-file.",
+  "confidence": "low"
+ },
+ {
+  "num": 220,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "initiative",
+  "plan": "Neither side can use the e-file, so it simply gets traded off: after 1...Rxe1+ 2.Rxe1 Re8 all the rooks disappear and the file stops mattering.",
+  "confidence": "medium"
+ },
+ {
+  "num": 221,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "initiative": "Black seizes the open c-file by force with 1...Rc3, backed by the a5-queen, and White has to respond."
+  },
+  "key": "initiative",
+  "plan": "Black plants a rook on c3 with queen support and doubles with ...Rac8 (eyeing ...b4); after 3.Rxc3 Qxc3 4.Qxc3 Rxc3 his remaining rook owns the c-file and Black is better.",
+  "confidence": "medium"
+ },
+ {
+  "num": 222,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's e5-pawn cuts the board in two and cramps Black's kingside, making it hard for Black's pieces to help their king."
+  },
+  "key": "space",
+  "plan": "White has overprotected e5 so that the natural challenge ...f6 backfires: exf6 would open the e-file and the f4-b8 diagonal for White's pieces; Black should look for play elsewhere.",
+  "confidence": "medium"
+ },
+ {
+  "num": 223,
+  "imbalances": {
+   "material": "w",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White is a pawn up.",
+   "space": "The d4-e4-f4 centre, solidly backed by pieces, gives White a big space plus and restricts Black's forces."
+  },
+  "key": "space",
+  "plan": "White's first duty is to keep the centre unbreakable; with no way to undermine it Black has no play and suffocates, while White prepares further expansion at his leisure.",
+  "confidence": "high"
+ },
+ {
+  "num": 224,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "space": "White's d4/e4 pawn centre gives him the bigger share of the board.",
+   "initiative": "Black's c5-pawn, c6-knight, g7-bishop and d8-rook all bear down on d4, so White is tied to its defence."
+  },
+  "key": "space",
+  "plan": "Black keeps up constant pressure on d4 with pawn and pieces so that White's centre turns from an asset into a target; White must hold it together while he finishes development and castles.",
+  "confidence": "medium"
+ },
+ {
+  "num": 225,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "initiative": "White is already hitting the base of Black's b6-c5 chain with the b5-rook and a-pawn, while Black has no comparable pressure."
+  },
+  "key": "pawnStructure",
+  "plan": "Attack the chain at its base: 1.a5! removes b6, and after 1...bxa5 2.R2xa5 Rxb5 3.Rxb5 the c5-pawn is left unsupported and is hit by the queen, e3-bishop, rook and knight.",
+  "confidence": "medium"
+ },
+ {
+  "num": 226,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "Black's d6-pawn is backward on the half-open d-file, where White's rooks can pile up, and d5 in front of it is a hole; b6 in front of the backward b7-pawn is already occupied by a white bishop.",
+   "minorPieces": "White's bishops are excellently placed (one planted on b6, the other on the a2-g8 diagonal aiming at d5 and f7), while Black's e7-bishop is passive behind d6/e5."
+  },
+  "key": "pawnStructure",
+  "plan": "White doubles rooks on the d-file against d6 and uses d5 as a post for a piece (e.g. Nd5), keeping the b6-bishop to tie down Black's queenside.",
+  "confidence": "high"
+ },
+ {
+  "num": 227,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "Black's d6 is backward but solidly defended and d5 is no real hole: ...d5 is threatened, and if Nd5 Black takes with the bishop so that White must recapture with a pawn. White cannot treat d6/d5 as targets.",
+  "confidence": "high"
+ },
+ {
+  "num": 228,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "With e5 propped up by d6, White's b2-bishop bites on granite and the f1-bishop is boxed in by its own light-square pawns, while Black's e6-bishop and c6-knight (eyeing d4) stand well."
+  },
+  "key": "pawnStructure",
+  "plan": "Black's 'backward' d-pawn is no liability: it anchors e5 and can be liquidated at once with 1...d5, hitting e4 and freeing Black's game.",
+  "confidence": "medium"
+ },
+ {
+  "num": 229,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's doubled e3/e4 pawns between them cover d4, f4, d5 and f5, and the doubling has given White the half-open f-file."
+  },
+  "key": "pawnStructure",
+  "plan": "White treats the doubled pawns as an asset: the e-pawns keep Black's pieces off the central squares while the rooks and queen use the half-open f-file against f6/f7.",
+  "confidence": "medium"
+ },
+ {
+  "num": 230,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's pawn wall on c4, d4 and e4 (backed by c3 and f3) claims much more central ground than Black's pawns on the sixth and seventh ranks.",
+   "pawnStructure": "White's c-pawns are doubled and the front one on c4 can never be guarded by a pawn, so it is a fixed target."
+  },
+  "key": "pawnStructure",
+  "plan": "Black piles up on c4 with ...Ba6 and the knight trek ...Nb8-c6-a5, so White must either defend it passively or lose it.",
+  "confidence": "medium"
+ },
+ {
+  "num": 231,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's isolated d6-pawn is a far-advanced passed pawn, backed by the queen, the f4-bishop and the rooks on the d-file."
+  },
+  "key": "pawnStructure",
+  "plan": "White keeps the d-pawn solidly supported and threatens to push it further, so Black's pieces are tied to blockading it.",
+  "confidence": "medium"
+ },
+ {
+  "num": 232,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "Both White knights are planted on c5 and e5, squares the d4-pawn supports, while Black's a8-bishop is blocked by its own d5-knight."
+  },
+  "key": "minorPieces",
+  "plan": "White uses the d4-pawn as a prop for his knights on c5 and e5 and brings his rooks to the half-open c- and e-files to press Black.",
+  "confidence": "medium"
+ },
+ {
+  "num": 233,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "Black plays 1...a4 and, after ...axb3 axb3, has swapped off his own isolated a-pawn while White is left with an isolated b-pawn on the half-open b-file for the b6-queen and b8-rook to attack.",
+  "confidence": "medium"
+ },
+ {
+  "num": 234,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "Black's d5-pawn is isolated and White controls d4 in front of it, so the pawn is frozen and d4 is a permanent outpost for White's knight."
+  },
+  "key": "pawnStructure",
+  "plan": "White blockades with Nf3-d4, trades off minor pieces and lines up rooks and queen against the immobile d5-pawn.",
+  "confidence": "high"
+ },
+ {
+  "num": 235,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "Black's d5-pawn is isolated, fixed by the rook on d4 and attacked by White's doubled heavy pieces.",
+   "initiative": "White's rook and queen call the tune; Black's queen and rook are reduced to guarding d5."
+  },
+  "key": "pawnStructure",
+  "plan": "With the blockade set, the minor pieces gone and his heavy pieces doubled, White adds a third attacker with 1.e4; the d5-pawn is pinned against the d8-rook and falls.",
+  "confidence": "high"
+ },
+ {
+  "num": 236,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "The hanging pawns on c4 and d4 give White more central room and keep Black's pieces off b5, c5, d5 and e5."
+  },
+  "key": "space",
+  "plan": "White backs up the c4/d4 pair with pieces and then chooses an active plan: a knight on e5 plus f4 for a kingside attack, a d5 or c5 break, or a2-a4-a5 to provoke a queenside weakness.",
+  "confidence": "high"
+ },
+ {
+  "num": 237,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "With a knight on e5 and pawns on c4, d4 and f4, White controls far more territory than Black.",
+   "initiative": "White's pieces (Ne5, Bd3, Bb2, Qe2) are massed for a kingside attack that Black has to respond to."
+  },
+  "key": "space",
+  "plan": "White keeps the e5-knight anchored with f4 and uses his extra room to swing pieces toward Black's king for an attack.",
+  "confidence": "medium"
+ },
+ {
+  "num": 238,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "The c4/d4 hanging pawns give White the larger share of the centre.",
+   "initiative": "White's pieces (Ne5, Nc3, both bishops) are poised to strike, while Black's f8-knight and b7-bishop are passive."
+  },
+  "key": "initiative",
+  "plan": "1.d5! turns the hanging pawns into a passed d-pawn and opens lines for White's pieces, notably the b2-bishop; the price is that c5 is no longer guarded by a pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 239,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's c4/d4 pawns give him more central space.",
+   "pawnStructure": "The a5-pawn hits b6; however Black resolves it (...bxa5, or axb6 axb6) he is left with an isolated queenside pawn for White to target."
+  },
+  "key": "pawnStructure",
+  "plan": "White uses the a-pawn as a lever (a2-a4-a5) to manufacture a queenside weakness, then turns the a1-rook and his pieces against it while the hanging pawns keep Black cramped.",
+  "confidence": "medium"
+ },
+ {
+  "num": 240,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "space": "White's c4/d4 pawns still give him more central room.",
+   "pawnStructure": "White's hanging c4/d4 pawns cannot be guarded by other pawns and have become fixed targets.",
+   "initiative": "The a6-bishop and a5-knight hit c4 while the g7-bishop and d8-rook hit d4, so White is pushed onto the defensive."
+  },
+  "key": "pawnStructure",
+  "plan": "Black keeps aiming his pieces at the hanging pawns (c4 and d4) so that White either drops one or is tied to passive defence.",
+  "confidence": "medium"
+ },
+ {
+  "num": 241,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "...b5 attacks c4: cxb5 axb5 leaves White an isolated d-pawn, while c5 makes d4 backward and hands Black the d5-square."
+  },
+  "key": "pawnStructure",
+  "plan": "Black uses the ...b5 break to make White commit his hanging pawns, then targets whatever weakness results (isolated d4 after cxb5, or backward d4 with d5 for Black after c5).",
+  "confidence": "medium"
+ },
+ {
+  "num": 242,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "...e5 strikes at d4: dxe5 Nxe5 leaves White poorly placed, while d5 gives a Black knight c5 and leaves c4 backward and weak."
+  },
+  "key": "pawnStructure",
+  "plan": "Black's ...e5 break forces White's hand; Black then plants a knight on e5 or c5 and goes after the weak pawn that remains.",
+  "confidence": "medium"
+ },
+ {
+  "num": 243,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's c3/d4 pair is blockaded on c4 and d5: the pawns cannot move and give White no dynamic play.",
+   "minorPieces": "Black's d5-knight is an unassailable blockader in the centre, far superior to White's passive e2-knight."
+  },
+  "key": "pawnStructure",
+  "plan": "Black keeps the blockade on c4 and d5 and builds pressure against the frozen pawns; White has no pawn break and can only wait.",
+  "confidence": "high"
+ },
+ {
+  "num": 244,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "space": "The d4-pawn gives White extra central space, which he uses to post a knight on e5.",
+   "initiative": "Ne5, Nf3, Bd3 and Qe2 all point at Black's kingside, so White sets the agenda."
+  },
+  "key": "initiative",
+  "plan": "Instead of waiting to be blockaded on c4/d5, White uses the space behind d4 for a kingside attack built on the e5-knight and the d3-bishop, much as with an isolated d4-pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 245,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's c4-pawn is passed and protected by b3, a lasting trump for any endgame."
+  },
+  "key": "pawnStructure",
+  "plan": "White plays on elsewhere and welcomes simplification, since every trade makes the protected passed c-pawn more dangerous.",
+  "confidence": "high"
+ },
+ {
+  "num": 246,
+  "imbalances": {
+   "material": "w",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "White has eight pawns to Black's seven.",
+   "minorPieces": "Black's d6-knight is an ideal blockader in front of the passed pawn, hitting c4 and e4, while White's e3-knight is denied d5."
+  },
+  "key": "minorPieces",
+  "plan": "Black anchors the knight on d6 for good; the blockaded pawn shuts White's doubled rooks out of the d-file, so White's passed pawn is more a burden than an asset.",
+  "confidence": "medium"
+ },
+ {
+  "num": 247,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "White's passed pawn has already reached d7, cannot be blockaded and is backed by the d6-rook and d5-queen.",
+   "initiative": "Every Black piece is tied to stopping the d7-pawn, so White dictates play."
+  },
+  "key": "pawnStructure",
+  "plan": "White keeps the d7-pawn firmly supported and uses Black's paralysis to create new threats (f7, the back rank) until the defence cracks.",
+  "confidence": "high"
+ },
+ {
+  "num": 248,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's pawns are split into three islands (a4/b2, d5/e4, g2/h2) with e4, g2 and h2 needing care, while Black's pawns form one connected chain."
+  },
+  "key": "pawnStructure",
+  "plan": "Black hits targets on two different islands at once, e.g. ...Qg6 and ...Rag8 against g2 while the knights keep e4 under fire.",
+  "confidence": "medium"
+ },
+ {
+  "num": 249,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "material": "Black is the exchange up (two rooks against rook and bishop) for one pawn.",
+   "pawnStructure": "White's tripled e-pawns on e3, e4 and e5 cannot protect each other and are fixed targets."
+  },
+  "key": "pawnStructure",
+  "plan": "Black trains his pieces (Nd7, Bg7, the rooks) on the stuck e-pawns, starting with e5, and White has nothing to compensate.",
+  "confidence": "high"
+ },
+ {
+  "num": 250,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "pawnStructure",
+  "plan": "Both sides should keep the c5/d4 tension: dxc5 would give Black the b-file and more central pawns, while ...cxd4 exd4 would open the e-file for White, so capture only when it gains something.",
+  "confidence": "high"
+ },
+ {
+  "num": 251,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is two pawns up.",
+   "initiative": "White has the move and a direct attack on Black's king (Qh5 with the f5-bishop) that Black must answer."
+  },
+  "key": "initiative",
+  "plan": "White uses his last bit of initiative to force a draw: 1.Qh5 g6 2.Bxg6! hxg6 3.Qxg6+ and the queen checks from g6 and h6; playing for more with 4.Bh6 backfires.",
+  "confidence": "medium"
+ },
+ {
+  "num": 252,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "b"
+  },
+  "notes": {
+   "material": "Black is a knight up; White has only one pawn for it.",
+   "minorPieces": "Black's f4-knight, his extra piece, sits right next to White's king, and White has no minor piece at all.",
+   "initiative": "Black's queen, rook and knight are swarming around White's king, so Black is the one making threats."
+  },
+  "key": "material",
+  "plan": "Black should convert his extra piece while never leaving White's king without a move; 1...Qxg3?? does exactly that, and 2.Qg8+! Kxg8 3.Rxg7+ forces stalemate or perpetual check.",
+  "confidence": "medium"
+ },
+ {
+  "num": 253,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "development",
+  "plan": "Before lashing out with d4 or g4, White finishes mobilising: 1.Nbd2 and Nf1-g3, where the knight frees the c1-bishop, covers h5 and e4, and eyes f5, preparing a later d3-d4.",
+  "confidence": "medium"
+ },
+ {
+  "num": 254,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "White's d4-pawn is isolated, a long-term target if Black can trade pieces and keep d5 under control.",
+   "initiative": "White's pieces (the e5-knight, Bc2, Qh3 and the rooks) are aimed at Black's king, giving White the attacking chances."
+  },
+  "key": "pawnStructure",
+  "plan": "White builds a kingside attack from the e5 outpost; Black swaps minor pieces to blunt it, keeps a firm hold on d5, and then turns on the isolated d4-pawn.",
+  "confidence": "medium"
+ },
+ {
+  "num": 255,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "space",
+  "plan": "White's first aim is control of d5: 2.Nc3, 3.g3 and 4.Bg2 develop pieces that all bear on that square, with later plans depending on Black's setup.",
+  "confidence": "medium"
+ },
+ {
+  "num": 256,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "Black's d6-pawn is isolated and under fire, and the dark squares around his king (f6, h6) are weak.",
+   "minorPieces": "White's f4-bishop rakes d6 and the dark squares, while Black's e8-knight is a passive defender.",
+   "initiative": "White is pressing d6 and the kingside dark squares, keeping Black permanently on the defensive."
+  },
+  "key": "pawnStructure",
+  "plan": "White keeps hammering d6 while exploiting the dark squares near Black's king; if that is not enough, a2-a4-a5 adds a third target in Black's queenside.",
+  "confidence": "medium"
+ },
+ {
+  "num": 257,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "pawnStructure": "White has a strong passed pawn on d6, supported by the d5-rook and d4-queen.",
+   "initiative": "Black is on the defensive, with his pieces tied to stopping the d-pawn."
+  },
+  "key": "pawnStructure",
+  "plan": "Since the passed d-pawn alone is not decisive, 1.h5! opens a second front: h5-h6 would bring mating threats on g7, overloading Black's defence.",
+  "confidence": "high"
+ },
+ {
+  "num": 258,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's pawns on b4, c4, d4 and h4 give him far more room; Black is cramped and ...e5 is already ruled out."
+  },
+  "key": "space",
+  "plan": "1.c5! stops the freeing ...c5 (which would have hit the centre and woken the b7-bishop) and grabs still more space; Black gets d5, but White can follow with Ne5 and a kingside attack.",
+  "confidence": "high"
+ },
+ {
+  "num": 259,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "none",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "White's two-against-one queenside majority yields an outside passed pawn far from Black's king, while Black's kingside majority only makes a passer near White's king."
+  },
+  "key": "pawnStructure",
+  "plan": "1.b5! creates an outside passed pawn Black's king cannot catch, while White's king stays on the kingside to stop Black's passer.",
+  "confidence": "high"
+ },
+ {
+  "num": 260,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "b",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "Black's central majority (e- and f-pawns against White's lone f-pawn) can advance with real effect, while White's queenside majority is idle while pieces remain."
+  },
+  "key": "pawnStructure",
+  "plan": "1...e5 followed by ...f5 sets Black's central pawns rolling, gaining space and creating threats, while White's queenside majority is too slow to matter.",
+  "confidence": "medium"
+ },
+ {
+  "num": 261,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {},
+  "key": "space",
+  "plan": "Black restrains White's planned g2-g4 (which would undermine e4 and win kingside space): 1...Nf6 eyes g4, 2.h3 is met by ...h5, and ...Qe8-g6 completes the clamp while Black seeks play on the g-file.",
+  "confidence": "medium"
+ },
+ {
+  "num": 262,
+  "imbalances": {
+   "material": "equal",
+   "space": "w",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "space": "White's pawns on a5, b4, c5, d6, e5 and f4 reach deep into Black's half, leaving Black's pieces crammed on the back ranks."
+  },
+  "key": "space",
+  "plan": "White keeps pieces on the board to exploit his extra room, since exchanges would ease Black's congestion; Black, conversely, should seek trades.",
+  "confidence": "high"
+ },
+ {
+  "num": 263,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "d5 is a hole in Black's camp (no c- or e-pawn can ever cover it), and the d6-pawn behind it is backward on the half-open d-file."
+  },
+  "key": "pawnStructure",
+  "plan": "White occupies d5 with a piece (Nc3-d5, backed by Bg2 and c4), where it will outclass its Black counterpart, and adds pressure on d6 along the d-file.",
+  "confidence": "medium"
+ },
+ {
+  "num": 264,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "w",
+   "minorPieces": "equal",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "pawnStructure": "Black's c6-pawn is backward on the half-open c-file, a lasting target for White's doubled rooks."
+  },
+  "key": "pawnStructure",
+  "plan": "White keeps the c6-pawn under fire with his rooks and queen throughout the middlegame and is happy to steer into an endgame where it remains a target.",
+  "confidence": "high"
+ },
+ {
+  "num": 265,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "w"
+  },
+  "notes": {
+   "minorPieces": "White's f6-knight sits on a square no Black pawn can attack, while Black's a6-knight is stranded and his e8-bishop hemmed in by its own pawns.",
+   "initiative": "White's queen, rook, knight and bishops are aggressively placed and threaten to break into Black's position, which is tangled up."
+  },
+  "key": "initiative",
+  "plan": "White must cash in quickly, invading with queen and rook (e.g. Qg7, Rh7) against f7 and e7, before Black untangles or trades off the active white pieces.",
+  "confidence": "medium"
+ },
+ {
+  "num": 266,
+  "imbalances": {
+   "material": "b",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "equal",
+   "development": "w",
+   "initiative": "w"
+  },
+  "notes": {
+   "material": "Black is a pawn up from the opening.",
+   "development": "White is castled with both knights, the c4-bishop, queen and d1-rook in play, while Black's king is still in the centre and the g8-knight is undeveloped.",
+   "initiative": "White's lead and active pieces let him dictate the play for now."
+  },
+  "key": "development",
+  "plan": "White must use his lead quickly (opening lines against d6 and the uncastled king) before Black catches up; Black aims to castle, consolidate and reach an endgame where the extra pawn counts.",
+  "confidence": "high"
+ },
+ {
+  "num": 267,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's knight on c6 sits on a protected advanced post (supported by b5, with no Black pawn able to chase it) and harasses Black's whole army."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps the c6-knight entrenched and combines it with the d-file rooks (e.g. Rd7) to tie Black down.",
+  "confidence": "high"
+ },
+ {
+  "num": 268,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's d6-bishop occupies a support point no Black pawn can ever attack, splitting Black's position and blocking the d-file."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps the bishop anchored on d6 permanently and uses it alongside the b-file rooks to press Black's queenside.",
+  "confidence": "high"
+ },
+ {
+  "num": 269,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's f5-knight is a strong piece hitting d6, e7 and h6, and Black's e7-bishop is hemmed in by its own dark-square pawns; evicting the knight with ...g6 would loosen h6 and the kingside."
+  },
+  "key": "minorPieces",
+  "plan": "White keeps the knight on f5 as a long-term thorn and aims his pieces at the kingside; if Black ever chases it with ...g6, the h6-pawn and his king's cover suffer.",
+  "confidence": "high"
+ },
+ {
+  "num": 270,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "w",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "White's h6-bishop is a good, active piece next to Black's king, whereas Black's e7-bishop is bad, blocked by its own pawns on c5, d6 and e5."
+  },
+  "key": "minorPieces",
+  "plan": "1...Bg5! offers to trade Black's bad bishop for White's good one, a bad-for-good swap that relieves Black's dark-square problems.",
+  "confidence": "high"
+ },
+ {
+  "num": 271,
+  "imbalances": {
+   "material": "equal",
+   "space": "equal",
+   "pawnStructure": "equal",
+   "minorPieces": "b",
+   "development": "equal",
+   "initiative": "equal"
+  },
+  "notes": {
+   "minorPieces": "Black's f6-bishop is a good piece pressing d4 while White's d2-bishop is hemmed in by its own dark-square pawns; White's a2-knight is stranded, and Black's knight is bound for the fine f5-square."
+  },
+  "key": "minorPieces",
+  "plan": "1...Ne6! (setting the trap 2.f5? Nxd4!) and, after 2.Kg2 or 2.Qe2, 2...Ng7! prepares ...Nf5 and ...Re8 with a clear edge.",
+  "confidence": "medium"
+ }
+]
