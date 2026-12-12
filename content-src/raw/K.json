@@ -1,0 +1,833 @@
+{
+  "chunk": "K",
+  "pdfPages": [332, 356],
+  "sections": [
+    {
+      "id": "using-the-king",
+      "title": "Using the King",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [306, 316],
+      "summary": "In the opening and middlegame the king must be tucked away for safety, but once most pieces are exchanged it becomes a strong fighting unit. In the endgame the king should hurry to the center and join the battle; leaving it idle throws away many games.",
+      "keyPoints": [
+        "While many pieces remain, keep the king sheltered on the side so it is not mated.",
+        "After the pieces are traded off, both kings can and should come out and take an active role.",
+        "As soon as an endgame arises, bring your king toward the center as quickly as possible.",
+        "The king is a genuinely powerful piece in the ending; failing to use it leads to needless losses.",
+        "The subsections cover the core king techniques: king and pawn versus king, the opposition, spare pawn moves, the square of the pawn and triangulation."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "king-and-pawn-versus-king",
+      "title": "King and Pawn versus King",
+      "part": "endgame",
+      "parent": "using-the-king",
+      "bookPages": [307, 308],
+      "summary": "King and pawn against a lone king is an ending every tournament player must master, and it rests on the opposition and triangulation. If the defending king gets in front of the pawn the game is drawn; if the attacking king stands in front of its own pawn, the result depends on who has the opposition.",
+      "keyPoints": [
+        "This ending is essential knowledge; studying the opposition and triangulation first helps.",
+        "King and pawn versus king is a draw when the defending king can get in front of the pawn.",
+        "The defender should occupy the square directly in front of the pawn whenever possible.",
+        "When the defending king is forced to give way, it should step straight back (not to the side), so it can face the enemy king again when that king advances, thereby taking the opposition.",
+        "Done correctly, the defense ends with the defending king stalemated in front of the pawn.",
+        "If the attacker's king gets in front of its own pawn, the winner is decided by who gains the opposition.",
+        "Attacker's rule: march the king as far up the board as you can and only worry about the pawn when it is in danger.",
+        "The attacker's aim is to seize control of the queening square with the king, after which the pawn walks in."
+      ],
+      "diagrams": [
+        {
+          "num": 285,
+          "pdfPage": 333,
+          "indexOnPage": 0,
+          "kings": { "w": "d4", "b": "d6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "An elementary drawn position.",
+          "kind": "illustration",
+          "bookLine": "1.Kc4 Kd7 2.Kc5 Kc7 3.d6+ Kd7 4.Kd5 Kd8! 5.Ke6 Ke8 6.d7+ Kd8 7.Kd6",
+          "sidelines": [
+            "1...Kc7 is less precise: after 2.Kc5 White has taken the opposition.",
+            "4...Kc8?? loses: 5.Kc6 Kd8 6.d7 Ke7 7.Kc7 and the pawn promotes."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Kc8", "note": "On move 4, 4...Kc8?? steps diagonally instead of straight back; 5.Kc6 Kd8 6.d7 Ke7 7.Kc7 queens the pawn." },
+            { "san": "Kc7", "note": "On move 1, 1...Kc7 is inferior because 2.Kc5 gives White the opposition." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black's king sits directly in front of the pawn. Whenever he has to move away, he retreats straight backward so that he can confront White's king again as it comes forward (taking the opposition). At the end the pawn reaches d7 with check, Black's king sits on d8, and 7.Kd6 leaves Black stalemated: a draw.",
+          "hint": "Where should the defending king stand relative to the pawn, and in which direction should it retreat when it must give way?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black is defending here. When his king is forced to give ground, which way should it go?",
+            "options": [
+              "Diagonally to the side of the pawn",
+              "Straight back along the pawn's file",
+              "Toward the nearest corner",
+              "Toward White's king to attack it"
+            ],
+            "answer": 1,
+            "explanation": "Retreating straight back keeps Black's king in the pawn's path, so it can face the advancing White king and take the opposition (4...Kd8! draws, while 4...Kc8?? loses)."
+          }
+        },
+        {
+          "num": 286,
+          "pdfPage": 334,
+          "indexOnPage": 0,
+          "kings": { "w": "d5", "b": "d7" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "With White to move it is a draw; with Black to move White wins.",
+          "kind": "illustration",
+          "bookLine": "1...Kc7 2.Ke6 Kd8 3.Kd6 Ke8 4.Kc7 Ke7 5.d5",
+          "sidelines": [
+            "White to move only draws: 1.Kc5 Kc7 2.d5 leaves Black with the opposition, reaching the drawn setup of diagram 285.",
+            "2...Kc6 3.d5+ Kc7 4.Ke7 followed by 5.d6, 6.d7 and 7.d8=Q.",
+            "3.d5 Ke8 4.d6 Kd8 5.d7 Kc7 6.Ke7 also wins.",
+            "After 5.d5 the pawn runs through with 6.d6, 7.d7 and 8.d8=Q."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's king is in front of its pawn, so everything hinges on the opposition. If Black must move, his king has to step aside; White's king pushes forward (as far as possible before moving the pawn), takes the opposition again with 3.Kd6, and then grabs the queening square with 4.Kc7, after which the pawn promotes.",
+          "hint": "The kings face each other with one square between them. Who suffers from having to move?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "With Black to move in this position, which side holds the opposition?",
+            "options": [
+              "White",
+              "Black",
+              "Neither side, since the kings are not facing each other",
+              "It depends on the color of the pawn's queening square"
+            ],
+            "answer": 0,
+            "explanation": "The kings face each other with one square between; the side that must move has to give way. With Black to move, White owns the opposition and wins. If White had the move, Black would own it and draw."
+          }
+        }
+      ]
+    },
+    {
+      "id": "opposition",
+      "title": "Opposition",
+      "part": "endgame",
+      "parent": "using-the-king",
+      "bookPages": [309, 312],
+      "summary": "The opposition is the main way one king dominates the other. When kings face each other, the side that must move has to give up key squares and let the enemy king advance. The book gives counting rules for kings on the same file, rank or diagonal, and a same-colored-rectangle rule for kings that are not lined up.",
+      "keyPoints": [
+        "The opposition is the chief tool for making one king stronger than the other.",
+        "Basic opposition: kings face each other with a single square between; both want to advance but block each other.",
+        "In that standoff, having the move is a disadvantage: the side to move must surrender control of one of the critical squares between the kings and let the enemy king in.",
+        "Distant opposition (same file or rank, farther apart): if it is your move and an odd number of squares separates the kings, you do not have the opposition.",
+        "Conversely, if it is your move and an even number of squares separates the kings, you have the opposition; move so that an odd number remains with the opponent to move.",
+        "If the kings keep walking toward each other, distant opposition turns into the basic opposition.",
+        "The same counting rules work when the kings are on a common diagonal.",
+        "When the kings are not on a common line, move your king so that the two kings sit at opposite corners of a square or rectangle whose four corners are all the same color.",
+        "Each move creates a new set of corner points; keep re-forming a same-colored rectangle and the opponent is eventually forced into a direct connection."
+      ],
+      "diagrams": [
+        {
+          "num": 287,
+          "pdfPage": 335,
+          "indexOnPage": 0,
+          "kings": { "w": "c3", "b": "c5" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The opposition in its simplest form.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "With White to move, 1.Kd3 lets Black's king forward with 1...Kb4.",
+            "With White to move, 1.Kb3 allows 1...Kd4."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Each king would like to advance, but each controls the squares in front of the other. Whoever has to move must give up one of the three critical squares between them, letting the enemy king make headway. So with White to move, Black has the opposition.",
+          "hint": "Which squares do both kings guard at the same time, and who is forced to release one of them?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the critical squares between the kings that neither king can currently step onto.",
+            "squares": ["b4", "c4", "d4"],
+            "explanation": "b4, c4 and d4 are covered by both kings. The side to move must abandon one of them (1.Kd3 Kb4 or 1.Kb3 Kd4), so with White to move Black has the opposition."
+          },
+          "uncertain": "The printed board shows X marks on b4, c4 and d4; these are annotations, not pieces."
+        },
+        {
+          "num": 288,
+          "pdfPage": 336,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "c8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Distant opposition on a file.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Six empty squares separate the kings on the c-file. By the book's rule, the side to move with an even number of squares between the kings has the opposition, while the side to move with an odd number does not. If the kings keep approaching each other, the basic opposition of diagram 287 appears.",
+          "hint": "Count the empty squares between the kings and take into account whose turn it is.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Suppose White is to move here, with six empty squares between the kings. Who has the opposition?",
+            "options": [
+              "White",
+              "Black",
+              "Nobody: the kings are too far apart for the opposition to matter"
+            ],
+            "answer": 0,
+            "explanation": "An even number of squares with you on the move means you have the opposition. White keeps it by stepping straight toward Black (to c2), leaving an odd number of squares with Black to move."
+          },
+          "uncertain": "The printed board shows the digits 1-6 on c7-c2 counting the squares between the kings; these are annotations, not pieces."
+        },
+        {
+          "num": 289,
+          "pdfPage": 336,
+          "indexOnPage": 1,
+          "kings": { "w": "a1", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Diagonal opposition.",
+          "kind": "puzzle",
+          "bookLine": "1.Kb2",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The counting rule also works on a diagonal. Six squares lie between the kings, an even number, so White to move has the opposition. 1.Kb2 keeps it by leaving Black to move with an odd number of squares between the kings.",
+          "hint": "Count the squares between the kings on the long diagonal. After your move, should that number be odd or even?",
+          "conceptCheck": null,
+          "uncertain": "The printed board shows the digits 1-6 on b2-g7 counting the squares between the kings; these are annotations, not pieces. The move 1.Kb2 is given in the text, not in bold."
+        },
+        {
+          "num": 290,
+          "pdfPage": 337,
+          "indexOnPage": 0,
+          "kings": { "w": "b1", "b": "f8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move: seize the opposition.",
+          "kind": "puzzle",
+          "bookLine": "1.Kb2",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The kings share no file, rank or diagonal. The rule for this case is to put your king on a corner of a square or rectangle, with the enemy king on the opposite corner, whose four corners are all the same color. After 1.Kb2 the corners b2, b8, f8 and f2 are all dark, so White has the opposition (see diagram 291).",
+          "hint": "Picture a rectangle with the two kings on opposite corners. What should be true of the colors of all four corners?",
+          "conceptCheck": null,
+          "uncertain": "The solution 1.Kb2 is stated in the text accompanying diagram 291 rather than directly under this diagram."
+        },
+        {
+          "num": 291,
+          "pdfPage": 338,
+          "indexOnPage": 0,
+          "kings": { "w": "b2", "b": "f8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "All four corners of the kings' rectangle are the same color.",
+          "kind": "illustration",
+          "bookLine": "1...Ke8 2.Kc2 Kf8 3.Kd2 Kg8 4.Ke2 Kh8 5.Kf2 Kh7 6.Kf3 Kh8 7.Kf4",
+          "sidelines": [
+            "1...Ke7 2.Ka3 or 1...Kg8 2.Ka2 both lead straight to a direct (diagonal) connection; the book prints these as 2...Ke7 3.Ka3 and 2...Kg8 3.Ka2.",
+            "After 7.Kf4 Black cannot avoid a direct connection: 7...Kh7 8.Kf5; 7...Kg7 8.Kg5; 7...Kg8 8.Kg4."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White has just played 1.Kb2, so the kings stand on opposite corners of the rectangle b2-b8-f8-f2, all dark squares, and White has the opposition. Every Black king move creates new corner points, and White answers each time by restoring a same-colored rectangle, until Black is forced into a direct opposition.",
+          "hint": "Look at the colors of the four corners of the rectangle formed by the two kings.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "The kings occupy two corners of a rectangle. Click the two empty corner squares of that rectangle.",
+            "squares": ["b8", "f2"],
+            "explanation": "The rectangle is b2-b8-f8-f2. All four corners are dark squares, which by the book's rule means White (who just moved) holds the opposition."
+          },
+          "uncertain": "The printed board shows circles on b8 and f2 joined by lines to the kings; these are annotations, not pieces. The book's side-variation move numbers (2...Ke7 3.Ka3 / 2...Kg8 3.Ka2) appear to be misprinted; they must be alternatives to 1...Ke8."
+        }
+      ]
+    },
+    {
+      "id": "saving-pawn-moves",
+      "title": "Saving Pawn Moves",
+      "part": "endgame",
+      "parent": "using-the-king",
+      "bookPages": [313, 313],
+      "summary": "In king and pawn endings it pays to keep one or two pawn moves in reserve. When the opponent holds the opposition and you are on move, a spare pawn move passes the turn back and flips the opposition in your favor.",
+      "keyPoints": [
+        "Keep a pawn move or two in reserve in king and pawn endgames.",
+        "A spare pawn tempo is a weapon in the fight for the opposition: if you must move while the opponent holds the opposition, a pawn move hands the move back and reverses the situation.",
+        "In diagram 292 the pawn on h3 (rather than h4) is exactly what turns a draw into a win.",
+        "Once the opposition is won, the stronger king forces its way into the enemy camp and eats pawns."
+      ],
+      "diagrams": [
+        {
+          "num": 292,
+          "pdfPage": 339,
+          "indexOnPage": 0,
+          "kings": { "w": "d4", "b": "d6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White wins by force.",
+          "kind": "puzzle",
+          "bookLine": "1.h4 Kc6 2.Ke5 Kb6 3.Kd6 Ka6 4.Kc6 Ka7 5.Kxb5",
+          "sidelines": [
+            "1...Ke6 2.Kc5 also loses for Black.",
+            "Instead of 3.Kd6, 3.Kf6 followed by 4.Kg7 and 5.Kxh7 wins easily too."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The kings face each other and White is on move, which would normally hand Black the opposition. Because White's h-pawn still has a spare step (h3-h4), 1.h4 passes the move to Black, whose king must give way. White's king then penetrates, takes the opposition again with 3.Kd6, and wins Black's pawns.",
+          "hint": "The kings face each other and it is your turn, which is bad news. Is there a way to give the obligation to move back to Black?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "According to the book, what would happen with White to move if White's h-pawn already stood on h4?",
+            "options": [
+              "White would still win easily",
+              "It would be a draw, because Black would have the opposition",
+              "Black would win"
+            ],
+            "answer": 1,
+            "explanation": "Without a spare pawn move, White would have to move his king and give up the opposition; his king could not break in and the game would be drawn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "square-of-the-pawn",
+      "title": "Square of the Pawn",
+      "part": "endgame",
+      "parent": "using-the-king",
+      "bookPages": [314, 314],
+      "summary": "A quick visual method tells whether a king can catch a passed pawn racing to promote. Draw a square from the pawn to its queening rank; if the defending king can step into that square, it stops the pawn.",
+      "keyPoints": [
+        "Use the square of the pawn to judge whether a distant king can catch a runaway passed pawn.",
+        "Build the square by drawing a diagonal from the pawn to its promotion rank, plus a line of the same length along the pawn's rank, then close the box.",
+        "If the defending king can step onto the square (its border counts) on its move, it catches the pawn.",
+        "If it cannot, the pawn promotes.",
+        "Every pawn advance shrinks the square, so who is on move is decisive."
+      ],
+      "diagrams": [
+        {
+          "num": 293,
+          "pdfPage": 340,
+          "indexOnPage": 0,
+          "kings": { "w": "h1", "b": "f7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's king has to be able to step into the square of the pawn.",
+          "kind": "puzzle",
+          "bookLine": "1.a5",
+          "sidelines": [
+            "With Black to move it is a draw: 1...Ke7 2.a5 Kd7 3.a6 Kc7 4.a7 Kb7.",
+            "After 1.a5 the new square has corners a5, a8, d8 and d5, and Black's king cannot reach it."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The square of the a4-pawn has corners a4, a8, e8 and e4. Black's king on f7 is just outside it, but could step onto its border in one move. With White to move, 1.a5 shrinks the square to a5-a8-d8-d5, which the king can no longer reach, so the pawn queens.",
+          "hint": "Draw the box from the pawn to its queening rank. After your move, can Black's king still get inside?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Imagine Black is to move. Click every square on the border of the a4-pawn's square that Black's king can reach in one move.",
+            "squares": ["e8", "e7", "e6"],
+            "explanation": "The square's right edge is the e-file from e4 to e8. From f7 the king can reach e8, e7 or e6, so with Black to move he catches the pawn (for example 1...Ke7)."
+          },
+          "uncertain": "The printed board shows X marks outlining the square (diagonal b5-d7-e8, rank b4-e4, file e5-e8); these are annotations, not pieces."
+        }
+      ]
+    },
+    {
+      "id": "triangulation",
+      "title": "Triangulation",
+      "part": "endgame",
+      "parent": "using-the-king",
+      "bookPages": [315, 316],
+      "summary": "Triangulation is a simple tempo-losing king maneuver used in the battle for the opposition. The king steps sideways before coming forward, walking a small triangle so that the same position arises with the opponent to move, which hands you the opposition.",
+      "keyPoints": [
+        "Triangulation sounds complicated but is a very simple idea for fighting for the opposition.",
+        "The king steps to the side before advancing, wasting a move on purpose.",
+        "The wasted tempo passes the move to the opponent and the opposition to you.",
+        "In diagram 294 White's king walks the triangle e2-f2-e3.",
+        "Charging straight ahead (1.Ke3??) can hand the opponent the opposition instead.",
+        "Taking the distant opposition (1.Kd2) is an alternative route to the same goal.",
+        "After winning the opposition, the follow-up is typical: win a pawn, create an outside passed pawn on one wing, then march the king to the other wing and eat the pawns there."
+      ],
+      "diagrams": [
+        {
+          "num": 294,
+          "pdfPage": 341,
+          "indexOnPage": 0,
+          "kings": { "w": "e2", "b": "d6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White wins whatever Black does.",
+          "kind": "puzzle",
+          "bookLine": "1.Kf2! Ke5 2.Ke3 Kd6 3.Kxe4 Kc6 4.Kd3 Kb6 5.Kc3 Ka5 6.b4+! cxb4+ 7.Kb3 Ka6 8.Kxb4 Kb6 9.c5+ Kc6 10.Kc4 Kc7 11.Kd5 Kd7 12.c6+ Kc7 13.Kc5 Kc8 14.Kd6 Kd8 15.Ke6 Kc7 16.Kxf6",
+          "sidelines": [
+            "If Black were to move: 1...Ke5 2.Ke3 and White has the opposition; Black must retreat and lose the e4-pawn.",
+            "1.Kd2, taking the distant opposition, is also good.",
+            "1...e3+ is met by 2.Kf3!; 2.Kxe3?? Ke5 would give Black the opposition.",
+            "4...Kd6 5.Kc3 Ke5 6.b4 and White promotes first.",
+            "15.Ke6 gives up the c-pawn to collect Black's f6- and g5-pawns."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Ke3", "note": "1.Ke3?? lets Black seize the opposition with 1...Ke5; after 2.Ke2 Kf4 Black wins all of White's kingside pawns." },
+            { "san": "Kxe3", "note": "After 1...e3+, recapturing with 2.Kxe3?? allows 2...Ke5 and Black has the opposition again; 2.Kf3! is correct." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "With Black to move White would win at once by taking the opposition. With White to move, the king loses a tempo by walking the triangle e2-f2-e3, recreating the position with Black to move. Black's king must then give way, White wins the e4-pawn, creates an outside passed pawn on the queenside with b4, and finally invades the kingside.",
+          "hint": "This position would be easy if Black had to move. How can your king spend a move without changing anything important?",
+          "conceptCheck": null,
+          "uncertain": "Piece ranks were fixed using the text (pawn on e4, White king on e2, Black king on d6); the image tool should confirm. The line continues on book p.316."
+        }
+      ]
+    },
+    {
+      "id": "using-the-rooks",
+      "title": "Using the Rooks",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [317, 330],
+      "summary": "Rook endings are the most common type of endgame, so knowing their basic rules matters enormously. Many well-played games are spoiled by poor rook technique. The subsections cover the Lucena and Philidor positions and other essential rook-ending principles that are easy to learn.",
+      "keyPoints": [
+        "Rook endgames arise more often than any other kind of endgame.",
+        "Good openings and middlegames are often wasted through weak rook-ending skills.",
+        "Every player needs to know the Lucena position, the Philidor position and the other basic rook-ending rules.",
+        "This knowledge is easy to acquire and lets you enter rook endings with confidence.",
+        "Topics covered: the active rook, the Lucena position, the Philidor position, rooks behind passed pawns, the short and long side of the board, and rooks on the seventh rank."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "active-rook",
+      "title": "Active Rook",
+      "part": "endgame",
+      "parent": "using-the-rooks",
+      "bookPages": [318, 318],
+      "summary": "Never let your rook become passive. Players often give up a pawn just to keep the rook active, because an active defending rook can harass the enemy king and save the game while a passive one usually loses.",
+      "keyPoints": [
+        "Never allow your rook to become passive.",
+        "Sacrificing a pawn to keep the rook actively placed is common.",
+        "An active defending rook can torment the enemy king with checks from long range and draw.",
+        "A passive defending rook lets the attacker switch his rook to the other side and cut the king off.",
+        "For the attacker: do not push the pawn unless it is immediately decisive, since the pawn shields your king from checks and advancing it removes that cover.",
+        "Once the defending king is cut off, the attacker reaches at worst an easily won Lucena position."
+      ],
+      "diagrams": [
+        {
+          "num": 295,
+          "pdfPage": 344,
+          "indexOnPage": 0,
+          "kings": { "w": "c5", "b": "c8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move.",
+          "kind": "illustration",
+          "bookLine": "1...Rg8?? 2.Kc6 Rf8 3.Ra7 Kb8 4.Rb7+ Ka8 5.Rb1",
+          "sidelines": [
+            "Correct is 1...Rg1, activating the rook; Black draws by checking White's king from long range.",
+            "After 5.Rb1 Black's king is trapped away from the action and White can at worst reach a winning Lucena position."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Rg8", "note": "1...Rg8?? makes the rook passive; White switches his rook to the other side (2.Kc6 Rf8 3.Ra7) and wins easily." },
+            { "san": "d7+", "note": "For White, 3.d7+?? Kd8 would be a mistake: the rook can no longer swing to the other side, and the pawn no longer shields the king." },
+            { "san": "Kc8", "note": "4...Kc8? also loses: 5.d7+ Kd8 6.Rb8+." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's rook on h7 is active while Black's rook on g6 is passive. Black must fix this at once with 1...Rg1, after which long-distance checks secure the draw. If Black instead retreats with 1...Rg8??, White brings his rook to the other side, drives the Black king into the corner and cuts it off.",
+          "hint": "Is Black's rook doing anything useful on g6? Where would it bother White's king the most?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black to move. What does the book recommend for Black's rook?",
+            "options": [
+              "Retreat it to g8 to guard the back rank",
+              "Send it to g1 so it can check White's king from far away",
+              "Keep it on g6 and wait"
+            ],
+            "answer": 1,
+            "explanation": "1...Rg1 makes the rook active, and its long-range checks draw. The passive 1...Rg8?? loses after 2.Kc6 Rf8 3.Ra7."
+          }
+        }
+      ]
+    },
+    {
+      "id": "lucena-position",
+      "title": "Lucena Position",
+      "part": "endgame",
+      "parent": "using-the-rooks",
+      "bookPages": [319, 320],
+      "summary": "The Lucena position, first published in 1634, is the key to rook endings: the winning setup the stronger side aims for and the defender tries to avoid. With the pawn on the seventh rank and the king in front of it, the attacker wins (except with a rook pawn) by cutting the enemy king off and then building a bridge with the rook to block checks.",
+      "keyPoints": [
+        "The Lucena position is fundamental to understanding every rook endgame; the stronger side strives for it and the defender tries to prevent it.",
+        "Pawn on the seventh rank with your king in front of it should win, unless it is an a- or h-pawn.",
+        "Step one: make room for your king by cutting the enemy king off a file or two from the pawn.",
+        "Step two: build a bridge, placing your rook on the fourth rank so it can later block checks.",
+        "General rule for all rook endings: trap the enemy king as far as possible from the scene of action.",
+        "Random checks from the side (1.Rc7+ etc.) achieve nothing.",
+        "Bringing the king out before the bridge is built just invites endless checks and forces it back to its hiding square."
+      ],
+      "diagrams": [
+        {
+          "num": 296,
+          "pdfPage": 345,
+          "indexOnPage": 0,
+          "kings": { "w": "b8", "b": "d7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White wins.",
+          "kind": "puzzle",
+          "bookLine": "1.Rd2+ Ke7 2.Rd4! Ke6 3.Kc7 Rc1+ 4.Kb6 Rb1+ 5.Kc6 Rc1+ 6.Kb5 Rb1+ 7.Rb4",
+          "sidelines": [
+            "1.Rc7+ Kd8 2.Rc8+ Kd7 3.Rh8 Ra2 4.Rh7+ Kd8 gets White nowhere.",
+            "1...Kc6?? loses immediately to 2.Kc8.",
+            "2.Kc7 is premature: 2...Rc1+ 3.Kb6 Rb1+ 4.Kc6 Rc1+ 5.Kd5 Rb1 and the king must return to b8."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Rc7+", "note": "1.Rc7+ just chases the king around; after 1...Kd8 2.Rc8+ Kd7 3.Rh8 Ra2 4.Rh7+ Kd8 White makes no progress." },
+            { "san": "Kc7", "note": "2.Kc7 before building the bridge runs into a series of checks (2...Rc1+ 3.Kb6 Rb1+ 4.Kc6 Rc1+ 5.Kd5 Rb1) and the king has to go back to b8." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's king is stuck on b8 in front of its pawn. First 1.Rd2+ pushes Black's king to the e-file (1...Kc6?? 2.Kc8 wins at once), cutting it off. Then 2.Rd4! builds the bridge: White's king walks out, and when the checks on the b-file run out the rook interposes on b4, after which the pawn queens.",
+          "hint": "First push the defending king farther away from the pawn. Then ask how your rook could later shield your king from checks.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "philidor-position",
+      "title": "Philidor Position",
+      "part": "endgame",
+      "parent": "using-the-rooks",
+      "bookPages": [321, 322],
+      "summary": "The Philidor position is the standard drawing method in rook and pawn versus rook when the defender's king stands in front of the pawn. The defending rook guards its third rank to keep the enemy king out. Once the pawn advances onto that rank, the rook drops to the far back rank and checks from behind, because the king no longer has a pawn to hide behind.",
+      "keyPoints": [
+        "Using the Philidor position you can usually draw a pawn down if your king is in front of the enemy pawn.",
+        "Rule 1: avoid a passive rook.",
+        "Rule 2: stop the enemy king from reaching your third rank (the sixth rank for Black) by placing the rook on it.",
+        "Rule 3: play to destroy the pawn cover that shelters the enemy king.",
+        "When checked, move the king straight back from the pawn, as in king and pawn endings.",
+        "If the attacker never pushes the pawn, simply shuttle the rook along the third rank for a draw.",
+        "Only after the pawn advances onto that rank should the rook go to the far back rank; the enemy king then has no shelter and faces perpetual check.",
+        "If the attacker blocks the checks by bringing his rook back, the defender can draw by returning the king or by trading rooks into a dead-drawn king and pawn ending."
+      ],
+      "diagrams": [
+        {
+          "num": 297,
+          "pdfPage": 347,
+          "indexOnPage": 0,
+          "kings": { "w": "d5", "b": "e7" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black draws.",
+          "kind": "puzzle",
+          "bookLine": "1...Rg6! 2.Rh7+ Ke8 3.e6 Rg1!",
+          "sidelines": [
+            "If White does not push 3.e6, Black just swings his rook along the sixth rank (...Rg6-a6-b6-g6) and draws.",
+            "After 3.e6 White threatened 4.Kd6; after 3...Rg1! perpetual check starts with 4...Rd1+.",
+            "If White avoids the checks with 4.Rh4, Black draws easily with 4...Ke7 or by trading rooks into a drawn king and pawn ending."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "1...Rg6! is the key move: it denies White's king access to the sixth rank. After the check Black's king steps straight back to e8. White can only make progress by pushing 3.e6, but that removes the king's shelter, so 3...Rg1! heads for the back of the board and checks White's king from behind with perpetual check.",
+          "hint": "Which rank does White's king need to reach to make progress? Can your rook take it away?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "rooks-behind-passed-pawns",
+      "title": "Rooks Behind Passed Pawns",
+      "part": "endgame",
+      "parent": "using-the-rooks",
+      "bookPages": [323, 324],
+      "summary": "Rooks belong behind passed pawns, both your own and your opponent's. Behind your own passer the rook pushes it forward and forces the enemy rook into passivity. Behind the enemy passer it ties the opposing rook down and stays active. A rook stuck in front of its own pawn can be so passive that the defender draws.",
+      "keyPoints": [
+        "Rooks belong behind passed pawns: your own passed pawns and the opponent's.",
+        "A rook behind your own passer supports its advance, while the enemy rook in front ends up passive and purely defensive.",
+        "A rook behind the enemy passer ties the opposing rook to guarding the pawn, and the pawn cannot advance without being captured.",
+        "If the defending rook gets behind the pawn while the attacking rook is stuck in front on the queening square, the defender can hold.",
+        "Defensive rule 1 (diagram 299): never move the rook off the a-file except to give check.",
+        "Defensive rule 2: keep the king on g7 or h7 only.",
+        "Defensive rule 3: when the enemy king approaches and touches its pawn, check it away at once; once it no longer touches the pawn, return the rook to the a-file to keep the enemy rook imprisoned.",
+        "Traps: stepping the king to f7 or to its third rank (h6) allows rook tricks along the eighth rank that win the rook or promote the pawn."
+      ],
+      "diagrams": [
+        {
+          "num": 298,
+          "pdfPage": 349,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Put your rook on its proper square.",
+          "kind": "puzzle",
+          "bookLine": "1.Ra1 Rc6 2.a5 Ra6",
+          "sidelines": [
+            "If Black is to move: 1...Ra2 puts the rook behind the passed pawn; after 2.Rb4 White's rook is stuck guarding the pawn, which cannot advance without being captured."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Whoever moves first should put the rook behind the passed a-pawn. With White to move, 1.Ra1 supports the pawn's run, and after 1...Rc6 2.a5 Ra6 Black's rook is reduced to passive blocking duty. With Black to move, 1...Ra2 would turn the tables.",
+          "hint": "Where does a rook belong relative to a passed pawn?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Now suppose Black is to move. Click the square where Black's rook belongs.",
+            "squares": ["a2"],
+            "explanation": "1...Ra2 places the rook behind White's passed pawn; after 2.Rb4 White's rook is tied to the pawn's defense and the pawn cannot advance safely."
+          }
+        },
+        {
+          "num": 299,
+          "pdfPage": 350,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A trap you must know.",
+          "kind": "illustration",
+          "bookLine": "1.Kb1 Ra5 2.Kb2 Kh7 3.Kb3 Ra1 4.Kb4 Kg7 5.Kb5 Kh7 6.Kb6 Rb1+ 7.Ka6 Ra1+ 8.Kb7 Rb1+ 9.Kc7 Ra1!",
+          "sidelines": [
+            "2...Kf7?? loses to 3.Rh8! (threatening to queen) 3...Rxa7 4.Rh7+ and 5.Rxa7, winning a rook.",
+            "3...Kh6?? loses to 4.Rh8+ and 5.a8=Q.",
+            "After 6.Kb6 White threatens to release his rook from a8, so Black must check immediately."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Kf7", "note": "2...Kf7?? walks into 3.Rh8!, and after 3...Rxa7 4.Rh7+ the skewer wins Black's rook." },
+            { "san": "Kh6", "note": "3...Kh6?? puts the king on its third rank, allowing 4.Rh8+ followed by 5.a8=Q." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black's rook is behind the passed pawn while White's rook is buried on a8, so Black draws. Black keeps the rook on the a-file, keeps the king on g7/h7, and checks White's king away whenever it touches the pawn; once it lets go, the rook returns to the a-file.",
+          "hint": "White's rook is stuck in front of its pawn. What tricks could free it, and where must Black's king stand to prevent them?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Black's king must stay on just two squares in this ending. Click both of them.",
+            "squares": ["g7", "h7"],
+            "explanation": "Leaving g7/h7 allows White's rook to escape with tempo: 2...Kf7?? 3.Rh8! wins the rook by a skewer, and 3...Kh6?? 4.Rh8+ lets the pawn queen."
+          },
+          "uncertain": "Black rook appears to be on a2 (could be a3); the line is legal either way."
+        }
+      ]
+    },
+    {
+      "id": "short-and-long-side-of-the-board",
+      "title": "Short and Long Side of the Board",
+      "part": "endgame",
+      "parent": "using-the-rooks",
+      "bookPages": [325, 327],
+      "summary": "The pawn splits the board into a short side (fewer files) and a long side (more files). The defending king belongs on the short side so that the defending rook can use the long side for checking distance: room to check from far away without the enemy king being able to approach and attack it.",
+      "keyPoints": [
+        "Checking distance: the defending rook needs enough room between itself and the enemy king to check from the side without being attacked.",
+        "The short side is the side of the pawn with fewer files; the long side has more files.",
+        "The defending king should go to the short side; the long side is reserved for the rook.",
+        "A rook checking from the long side, as far as possible from the enemy king, stops that king from marching over to attack it.",
+        "If the defending king goes to the long side, side checks become awkward: from that side the rook runs into its own king, and from the other side it is too close to the enemy king.",
+        "A rook too close to the enemy king lets that king shuttle between attacking the rook and protecting the pawn.",
+        "Avoid trading rooks into a lost king and pawn ending."
+      ],
+      "diagrams": [
+        {
+          "num": 300,
+          "pdfPage": 351,
+          "indexOnPage": 0,
+          "kings": { "w": "e6", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move: give the rook checking distance.",
+          "kind": "puzzle",
+          "bookLine": "1...Kf8",
+          "sidelines": [
+            "1...Rd1?? 2.Rb8+ Rd8 3.Rxd8+ Kxd8 4.Kf7 leads to a lost king and pawn ending."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Rd1", "note": "1...Rd1?? allows 2.Rb8+ Rd8 3.Rxd8+ Kxd8 4.Kf7 with a losing king and pawn ending for Black." },
+            { "san": "Kd8", "note": "1...Kd8 puts the king on the long side, leaving the rook no good place for side checks (see diagram 301)." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White threatens Rb8 mate, so Black's king must go to d8 or f8. The kingside (three files right of the e-pawn) is the short side and the queenside (four files left of it) is the long side. 1...Kf8 sends the king to the short side so the rook can later check from the queenside, for example from a6, far away from White's king.",
+          "hint": "Your king must move. Which side of the pawn leaves your rook the most room to check from?",
+          "conceptCheck": null,
+          "uncertain": "The book refers to page 290 for more detail on this position."
+        },
+        {
+          "num": 301,
+          "pdfPage": 352,
+          "indexOnPage": 0,
+          "kings": { "w": "e6", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's rook enjoys checking distance.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Had Black chosen 1...Kd8 (the long side), side checks would either run into Black's own king (from the queenside) or come from too close to White's king (from the kingside)."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black has set up perfectly: his king is on the short (kingside) side and his rook checks along the sixth rank from the a-file, as far from White's king as possible, so the king cannot walk over and attack it.",
+          "hint": "Count the files between Black's rook and White's king, and note which side Black's king went to.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black's setup here ideal according to the book?",
+            "options": [
+              "The king is on the short side and the rook checks from the long side, far from White's king",
+              "The rook stands behind White's passed pawn",
+              "Black's king blocks the pawn's queening square",
+              "Black is threatening mate"
+            ],
+            "answer": 0,
+            "explanation": "With the king on the short side, the long side is free for the rook, which can check from a distance that White's king cannot close."
+          },
+          "uncertain": "Black's rook on a6 gives check along the sixth rank, so White must be to move."
+        },
+        {
+          "num": 302,
+          "pdfPage": 353,
+          "indexOnPage": 0,
+          "kings": { "w": "e7", "b": "c7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "King on the long side, checks from too close.",
+          "kind": "illustration",
+          "bookLine": "1.Kf8 Rh8+ 2.Kg7 Re8 3.Kf7",
+          "sidelines": [
+            "1...Kd6 2.e7 Rxe7 3.Rd1+ wins Black's rook.",
+            "1...Kd6 2.e7 Rh8+ 3.Kg7 Re8 4.Kf6 Rxe7 5.Rd1+ wins the rook as well."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black's king has gone to the long side, the side that should have been left for the rook, so Black's rook can only check from the short side, too close to White's king. White's king simply shuttles between attacking the rook and protecting the pawn.",
+          "hint": "How far is Black's rook from White's king? Can the king attack it and still look after the pawn?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why can't Black's rook save the game here?",
+            "options": [
+              "It lacks checking distance: it is so close that White's king can attack it while still guarding the pawn",
+              "It is placed behind the passed pawn",
+              "Black's king is on the short side of the board",
+              "White's rook is passive"
+            ],
+            "answer": 0,
+            "explanation": "With Black's king on the long side, the rook is stuck on the short side next to White's king, which alternates between hitting the rook and defending the pawn."
+          },
+          "uncertain": "White's rook on the first rank appears to be on g1 (possibly f1)."
+        }
+      ],
+      "notes": "The table of contents calls this section 'Short and Long Side of the Board'; the heading printed on p.325 reads 'Short and Long Sides of the Board'."
+    },
+    {
+      "id": "two-hogs-on-the-seventh",
+      "title": "Two Hogs on the Seventh",
+      "part": "endgame",
+      "parent": "using-the-rooks",
+      "bookPages": [328, 330],
+      "summary": "A rook on the seventh rank attacks pawns and pins the enemy king to its back rank. Two rooks on the seventh ('hogs') are even stronger: they produce mating patterns and eat every pawn in their path. When there is nothing left to eat or mate, they can still force perpetual check ('blind swine').",
+      "keyPoints": [
+        "Rooks belong on the seventh rank, where they attack pawns and confine the enemy king to its first rank.",
+        "A single rook on the seventh can be decisive even with equal material: it traps the king on the back rank and ties enemy pieces to defending pawns.",
+        "Two rooks on the seventh ('hogs') are a very powerful combination that creates mating patterns and devours pawns.",
+        "A common mating pattern: one rook holds the seventh rank while the other heads for the h-file to mate on the eighth rank.",
+        "When the doubled rooks find nothing to capture and no mate, they can still give perpetual check; this is called 'blind swine'.",
+        "Blind swine is a valuable drawing resource when you are otherwise worse."
+      ],
+      "diagrams": [
+        {
+          "num": 303,
+          "pdfPage": 354,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's rook dominates the seventh rank.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Material is level, but Black is lost: the rook on c7 keeps Black's king on its back rank, ties the king to defending h7 and ties Black's rook to defending b7. White wins by marching his king into Black's position.",
+          "hint": "Which Black pieces are forced into guard duty because of the rook on c7?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the two Black pawns that the c7-rook forces Black's king and rook to defend.",
+            "squares": ["b7", "h7"],
+            "explanation": "The rook attacks b7 (tying Black's rook to it) and h7 (tying Black's king to it), while also keeping the king on the back rank."
+          },
+          "uncertain": "White's king and f-pawn appear to be on g2/f2 (possibly g3/f3)."
+        },
+        {
+          "num": 304,
+          "pdfPage": 355,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play.",
+          "kind": "puzzle",
+          "bookLine": "1.Rh7",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Although a pawn down, White wins through a standard mating pattern with two rooks on the seventh. 1.Rh7 (the c7-rook moves over) threatens Rh8 mate, while the b7-rook keeps Black's king off the seventh rank, and Black has no defense.",
+          "hint": "One rook already guards the seventh rank. Where can the other rook go to threaten mate on the back rank?",
+          "conceptCheck": null,
+          "uncertain": "1.Rh7 is given in the text, not in bold."
+        },
+        {
+          "num": 305,
+          "pdfPage": 355,
+          "indexOnPage": 1,
+          "kings": { "w": "g2", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Hungry rooks.",
+          "kind": "illustration",
+          "bookLine": "1...Rf8 2.Rxc7",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's doubled rooks on the seventh see all of Black's pawns as targets. Black must spend a move protecting f7 with 1...Rf8, and 2.Rxc7 starts the feast, after which Black might as well resign.",
+          "hint": "Which Black pawns are under fire from the doubled rooks right now?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click each Black pawn that White's rooks are attacking right now.",
+            "squares": ["c7", "f7"],
+            "explanation": "The d7-rook hits c7 and the e7-rook hits f7. Black guards f7 with 1...Rf8, but then 2.Rxc7 begins eating the pawns."
+          }
+        },
+        {
+          "num": 306,
+          "pdfPage": 356,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Blind swine.",
+          "kind": "puzzle",
+          "bookLine": "1.Rg7+ Kh8 2.Rh7+ Kg8 3.Rhg7+ Kf8 4.Rgf7+",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black is a pawn ahead and threatens a mating ...Ra1+, since his other rook controls White's second rank. White's two rooks on the seventh cannot mate, but they can check endlessly: the result is a draw by perpetual check.",
+          "hint": "You face a mating threat. Can your two rooks keep checking without ever letting up?",
+          "conceptCheck": null
+        }
+      ]
+    }
+  ]
+}

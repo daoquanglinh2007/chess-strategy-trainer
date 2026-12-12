@@ -1,0 +1,7 @@
+{
+  "_comment": "Corrections to book lines that cannot be played on the printed diagram (book misprints). Keyed by diagram number.",
+  "196": {
+    "bookLine": "1...Nh4! 2.Rfe1? Bh3! 3.Bf1",
+    "note": "The book continues 3...Qg5 4.f4 Nf3+ 5.Kh1 Nxd2 6.fxg5 Nxb1, but with the queen on d7 as printed, ...Qg5 is impossible (it fits a queen on d8). The idea stands: Black's pieces swarm g2 and win material."
+  }
+}

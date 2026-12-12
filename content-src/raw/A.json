@@ -1,0 +1,1755 @@
+{
+  "chunk": "A",
+  "pdfPages": [
+    27,
+    60
+  ],
+  "sections": [
+    {
+      "id": "part-one-the-opening",
+      "title": "Part One The Opening",
+      "part": "opening",
+      "parent": null,
+      "bookPages": [
+        1,
+        2
+      ],
+      "summary": "The opening is the first phase of the game, where both armies come out and both players set up plans that shape everything that follows. Silman argues that understanding the themes behind your openings pays off far more than memorizing analysis, so Part One surveys the strategic ideas of the major opening systems.",
+      "keyPoints": [
+        "The opening is the game's first stage: both sides develop their forces and form plans that influence the rest of the game.",
+        "Some players try to master openings by memorizing huge amounts of book analysis; others try to understand the strategy behind the moves.",
+        "Memorization without understanding tends to collapse once you leave your prepared moves; players who rattle off twenty book moves often lose soon after because their own moves show no grasp of the position.",
+        "Amateurs do much better when they learn the basic themes of the openings they play.",
+        "The following pages present the themes of all major openings so a student can quickly absorb the essentials of their favorite systems."
+      ],
+      "openingLines": [],
+      "diagrams": [],
+      "notes": "Part title page (book p.1) plus a one-paragraph continuation on p.2. bookPages cover only this introduction; the child sections follow."
+    },
+    {
+      "id": "basic-opening-strategy",
+      "title": "Basic Opening Strategy",
+      "part": "opening",
+      "parent": "part-one-the-opening",
+      "bookPages": [
+        3,
+        3
+      ],
+      "summary": "Development is only part of the story: the true aim of the opening is to create one or more imbalances between the two positions and then deploy your army to emphasize them. Space and bishop-versus-knight are the classic examples.",
+      "keyPoints": [
+        "Seeing the opening purely as development misses the big picture.",
+        "The real purpose of the opening is to create a difference (or several differences) between the two positions, then develop your army around those facts.",
+        "Example: White pawns on d4 and e4 against Black pawns on d6 and e6 give White more space; White then develops so as to highlight that spatial plus.",
+        "Example: the common exchange ...Bc8-g4xf3 creates Bishop versus Knight.",
+        "The side with the Bishop(s) should place pieces and pawns on squares that bring out the Bishops' power.",
+        "The side with the Knight should aim for a closed position (closed positions favor Knights) and build advanced support points so the Knights become equal or superior to the enemy Bishops.",
+        "Recommended reading: How To Open A Chess Game (Grandmasters Evans, Gligoric, Hort, Petrosian, Portisch, Keres and Larsen) and, at a more advanced level, Opening Preparation by Dvoretsky and Yusupov."
+      ],
+      "openingLines": [],
+      "diagrams": []
+    },
+    {
+      "id": "castling",
+      "title": "Castling",
+      "part": "opening",
+      "parent": "part-one-the-opening",
+      "bookPages": [
+        4,
+        4
+      ],
+      "summary": "Castling does two jobs in one move: it takes the king away from the dangerous center and brings a rook toward the middle. Silman insists on castling early, especially when the center is open; only a closed center or an early queen trade makes delaying it reasonable.",
+      "keyPoints": [
+        "Castling removes the King from the center, where it obstructs the Rooks and is exposed to central attacks.",
+        "Castling brings a Rook toward the center, where it can defend key central pawns or become active on open central files.",
+        "Putting off or avoiding castling is a serious and common amateur error; in general, castle as soon as possible.",
+        "Decisive raids into the enemy camp should normally wait until your own King is safely castled.",
+        "Castling can be delayed when the center is closed, because enemy pieces lack the open files and diagonals needed to reach your King.",
+        "Castling can also be skipped if an early Queen trade rules out any serious central assault.",
+        "An open center is a flashing signal to castle immediately."
+      ],
+      "openingLines": [],
+      "diagrams": []
+    },
+    {
+      "id": "development",
+      "title": "Development",
+      "part": "opening",
+      "parent": "part-one-the-opening",
+      "bookPages": [
+        5,
+        5
+      ],
+      "summary": "Bring out your whole army, castle, and only then start aggressive operations. How urgent development is depends on the center: vital when it is open, less pressing when it is closed. Keep the queen back early, since lesser pieces can chase her with gain of time.",
+      "keyPoints": [
+        "Develop the whole army, not just a few pieces before attacking; chess is a team game.",
+        "Correct sequence: develop every piece, castle the King into safety, and only then begin aggressive maneuvers.",
+        "The need for fast development depends on the center: with a closed center it is less of a priority because enemy pieces cannot break in.",
+        "With an open center (open files and diagonals leading into your camp), development becomes extremely important.",
+        "Typical beginner's error: bringing the Queen out too early. Because she is so valuable, lesser enemy pieces can attack her and gain tempi.",
+        "Rule of thumb: in the opening develop the Queen no further than your second or third rank, out of reach of enemy pieces; use her aggressively only later in the game."
+      ],
+      "openingLines": [],
+      "diagrams": []
+    },
+    {
+      "id": "fianchetto",
+      "title": "Fianchetto",
+      "part": "opening",
+      "parent": "part-one-the-opening",
+      "bookPages": [
+        6,
+        6
+      ],
+      "summary": "A fianchetto places a bishop on b2/g2 (White) or b7/g7 (Black), on one of the two long diagonals. Since a8-h1 and h8-a1 are the longest diagonals on the board, a bishop posted there can be very active, and several openings are built around this idea.",
+      "keyPoints": [
+        "Fianchetto is Italian for 'on the flank' (pronounced fyan-ket-to).",
+        "It means a White Bishop developed to g2 or b2, or a Black Bishop to g7 or b7.",
+        "The a8-h1 and h8-a1 diagonals are the longest on the board, so a Bishop on this 'highway' can be very strong.",
+        "Many openings fianchetto a Bishop to make it as active as possible, for example Larsen's Opening (1.b3 then 2.Bb2), Reti's Opening (1.Nf3 then 2.g3 and 3.Bg2) and the King's Indian Defense (1.d4 Nf6 2.c4 g6 3.Nc3 Bg7)."
+      ],
+      "openingLines": [
+        {
+          "name": "King's Indian Defense fianchetto",
+          "moves": "1.d4 Nf6 2.c4 g6 3.Nc3 Bg7",
+          "studentSide": "b",
+          "idea": "Black develops the king's Bishop on the long h8-a1 diagonal, where it can exert pressure along its whole length.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [],
+      "notes": "Larsen's and Reti's Openings are given only as White moves (1.b3/2.Bb2; 1.Nf3/2.g3/3.Bg2), so they are listed as key points rather than full lines."
+    },
+    {
+      "id": "opening-systems",
+      "title": "Opening Systems",
+      "part": "opening",
+      "parent": "part-one-the-opening",
+      "bookPages": [
+        7,
+        7
+      ],
+      "summary": "Every serious player needs a repertoire. Knowing the basic ideas, structures and plans of your openings goes a long way beyond rote memory, and the choice of systems should match your style. Once chosen, stick with them long enough to learn from your losses.",
+      "keyPoints": [
+        "Every serious player needs an opening repertoire; some memorization is required, but knowing the basic ideas, structures and plans takes you a long way.",
+        "Choosing a repertoire is mostly a question of taste and style.",
+        "Wild attacking players want systems that let them build pressure against the enemy King: as White 1.e4 is probably best; as Black the King's Indian Defense against 1.d4 fits well.",
+        "Players who enjoy long positional maneuvering do well with 1.d4 as White, and with the Caro-Kann against 1.e4 and the Slav against 1.d4 as Black.",
+        "Once you pick your systems, stay with them for at least a year: use them in blitz, in tournaments, and study them constantly.",
+        "Expect plenty of setbacks from inexperience; treat each bad opening result as a chance to learn and gradually sharpen your line into a formidable weapon.",
+        "The opening entries that follow (alphabetical) explain the strategic ideas of each system."
+      ],
+      "openingLines": [],
+      "diagrams": [],
+      "notes": "Parent of the alphabetical opening entries; bookPages cover only the introductory page. Children continue past this chunk (English Opening starts p.35)."
+    },
+    {
+      "id": "albin-counter-gambit",
+      "title": "Albin Counter Gambit",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        8,
+        8
+      ],
+      "summary": "With 1.d4 d5 2.c4 e5 3.dxe5 d4 Black gives up a pawn to gain central space and easy development, trying to seize the initiative. It has never been considered fully sound, but it produces sharp play, typically with the kings castled on opposite wings and a race of attacks.",
+      "keyPoints": [
+        "Black sacrifices a pawn to win central space (the pawn on d4) and achieve easy development, hoping to take the initiative.",
+        "The gambit has never been considered completely sound, but the positions are sharp and interesting.",
+        "After 4.Nf3 Nc6 5.g3 (5.Nbd2 is also critical), White castles kingside with Bg2 and O-O.",
+        "Black castles queenside after ...Be6 (or ...Bg4) and ...O-O-O.",
+        "A race against the enemy Kings follows: White plays a2-a3 and b2-b4, Black pushes ...h7-h5-h4."
+      ],
+      "openingLines": [
+        {
+          "name": "Starting position",
+          "moves": "1.d4 d5 2.c4 e5 3.dxe5 d4",
+          "studentSide": "b",
+          "idea": "Black offers a pawn so that the d4-pawn cramps White and Black's pieces develop easily.",
+          "diagramNum": 9
+        },
+        {
+          "name": "Main line with 5.g3",
+          "moves": "1.d4 d5 2.c4 e5 3.dxe5 d4 4.Nf3 Nc6 5.g3",
+          "studentSide": "b",
+          "idea": "White fianchettoes and castles short; Black answers with ...Be6 or ...Bg4 and ...O-O-O, leading to opposite-side attacks (a3/b4 for White, ...h5-h4 for Black).",
+          "diagramNum": null
+        },
+        {
+          "name": "5.Nbd2",
+          "moves": "1.d4 d5 2.c4 e5 3.dxe5 d4 4.Nf3 Nc6 5.Nbd2",
+          "studentSide": "w",
+          "idea": "An important alternative for White to the 5.g3 setup, which the book calls critical.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 9,
+          "pdfPage": 34,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black throws an early punch with the Albin Counter Gambit.",
+          "kind": "illustration",
+          "bookLine": "4.Nf3 Nc6 5.g3",
+          "sidelines": [
+            "5.Nbd2 is an equally critical alternative to 5.g3."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.d4 d5 2.c4 e5 3.dxe5 d4",
+          "source": null,
+          "explanation": "Black is a pawn down but the advanced d4-pawn gains central space and Black's pieces come out easily. Typical play has White castling short after g3/Bg2 and Black castling long, with each side storming the other's King.",
+          "hint": "Count the material, then ask what Black received instead of the pawn.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What does Black get in return for the sacrificed pawn?",
+            "options": [
+              "A lasting material plus",
+              "Central space and easy development",
+              "The two Bishops",
+              "A safe, quiet endgame"
+            ],
+            "answer": 1,
+            "explanation": "The book says Black gives the pawn for central space and smooth development, aiming for the initiative."
+          }
+        }
+      ]
+    },
+    {
+      "id": "alekhines-defense",
+      "title": "Alekhine's Defense",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        9,
+        9
+      ],
+      "summary": "1.e4 Nf6 is a truly hypermodern defense: instead of building its own pawn center, Black spends time provoking White's pawns forward, betting that they will become targets. The key question is whether White's advanced center is a strength or a weakness, and White typically chooses between grabbing the whole center or developing modestly.",
+      "keyPoints": [
+        "Popularized by Alexander Alekhine in 1921, though Allgaier analyzed it as early as 1819.",
+        "Black attacks e4 at once, ignoring the usual advice to build a strong pawn center, and accepts loss of time to lure White's pawns up the board.",
+        "The central question: are White's advanced pawns strong or weak? The two sides see it differently.",
+        "After 2.e5 Nd5 3.d4 d6 Black chips at the center, and White usually picks one of two setups (others exist).",
+        "Setup 1: grab the whole center with 4.c4 Nb6 5.f4. After 5...dxe5 6.fxe5 Nc6 7.Be3 Bf5 8.Nc3 e6 followed by ...Be7, ...O-O and ...f6, Black's pressure on the pawns seems to secure equality.",
+        "Setup 2: avoid overextension with simple developing moves: 4.Nf3 Bg4 (4...g6 is also popular) 5.Be2 e6 6.O-O and then c2-c4, when White's center pawns make life difficult for Black."
+      ],
+      "openingLines": [
+        {
+          "name": "Starting moves",
+          "moves": "1.e4 Nf6",
+          "studentSide": "b",
+          "idea": "Black attacks e4 immediately, inviting White's pawns forward.",
+          "diagramNum": null
+        },
+        {
+          "name": "Main position",
+          "moves": "1.e4 Nf6 2.e5 Nd5 3.d4 d6",
+          "studentSide": "b",
+          "idea": "Black has provoked e5 and d4 and now nibbles at the center with ...d6.",
+          "diagramNum": 10
+        },
+        {
+          "name": "White takes the whole center (4.c4 and 5.f4)",
+          "moves": "1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.c4 Nb6 5.f4 dxe5 6.fxe5 Nc6 7.Be3 Bf5 8.Nc3 e6",
+          "studentSide": "b",
+          "idea": "White builds a huge pawn center; Black hits it with pieces and later ...Be7, ...O-O and ...f6, which seems to give an equal game.",
+          "diagramNum": null
+        },
+        {
+          "name": "Quiet development with 4.Nf3 Bg4",
+          "moves": "1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 Bg4 5.Be2 e6 6.O-O",
+          "studentSide": "w",
+          "idea": "White avoids overextending, simply develops and castles, then adds c2-c4; the solid center makes Black's life hard.",
+          "diagramNum": null
+        },
+        {
+          "name": "Quiet development with 4...g6",
+          "moves": "1.e4 Nf6 2.e5 Nd5 3.d4 d6 4.Nf3 g6",
+          "studentSide": "b",
+          "idea": "A popular alternative for Black against White's modest setup.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 10,
+          "pdfPage": 35,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Is White's pawn center strong or weak?",
+          "kind": "illustration",
+          "bookLine": "4.c4 Nb6 5.f4 dxe5 6.fxe5 Nc6 7.Be3 Bf5 8.Nc3 e6",
+          "sidelines": [
+            "4.Nf3 Bg4 5.Be2 e6 6.O-O, followed by c2-c4: modest development that keeps Black uncomfortable.",
+            "4.Nf3 g6 is another popular Black reply.",
+            "In the main line Black follows up with ...Be7, ...O-O and ...f6 and appears to equalize."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 Nf6 2.e5 Nd5 3.d4 d6",
+          "source": null,
+          "explanation": "Black has deliberately let White's pawns advance and now attacks them. If White grabs everything with c4 and f4, Black's piece pressure on the overextended pawns gives equality; a more modest developing scheme (Nf3, Be2, O-O, then c4) is what the book says troubles Black.",
+          "hint": "Think about overextension: can an advanced pawn mass also become a target?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "According to the book, which White approach makes Black's life harder?",
+            "options": [
+              "Grabbing the whole center with 4.c4 and 5.f4",
+              "Simple development with 4.Nf3, Be2 and O-O, then c2-c4",
+              "Trading on d6 at once and opening the e-file",
+              "Advancing e5-e6 immediately"
+            ],
+            "answer": 1,
+            "explanation": "The big pawn center gives Black targets and an equal game, while the quiet developing setup avoids overextension and keeps Black under pressure."
+          }
+        }
+      ]
+    },
+    {
+      "id": "benko-gambit",
+      "title": "Benko Gambit",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        10,
+        11
+      ],
+      "summary": "After 1.d4 Nf6 2.c4 c5 3.d5 b5 Black sacrifices a pawn to open the a- and b-files for his rooks, obtaining long-lasting queenside pressure. Its easy, harmonious setup makes it popular with amateurs, and the pressure persists even after a queen trade. White's main tries are 4.cxb5 a6 followed by 5.f3, 5.b6 or 5.bxa6.",
+      "keyPoints": [
+        "Played occasionally in a slightly different form in the 1930s, but only appreciated as a positional weapon after Grandmaster Pal Benko adopted it in the early 1970s; later champions include American Grandmasters Walter Browne and John Fedorowicz.",
+        "Black gives a pawn on move three to open the a- and b-files for his Rooks, leading to a powerful and lasting queenside initiative; many White players dislike defending so early.",
+        "The gambit can be declined (4.Nf3 is quite common), but the most testing reply is 4.cxb5, when 4...a6 invites White to take again and open both files.",
+        "5.f3 axb5 6.e4 is a sharp, popular line creating immediate central threats.",
+        "5.b6 keeps the a-file closed and gives Black much less counterplay than usual: 5...Qxb6 6.Nc3 d6 7.e4 (7.Nf3 g6 8.Nd2 is also possible).",
+        "After 5.b6 and 7.e4, White plays in the center and eyes c4 for a Knight (Ng1-f3-d2-c4); once a Knight is there, a2-a4-a5 also gives White control of b6.",
+        "In the 5.b6 line White is not a pawn up, but central pressure (aiming for e4-e5) and access to weak queenside squares make it a safe choice; Black's counterplay comes from the b-file and/or a central ...e7-e6.",
+        "5.bxa6 Bxa6 6.Nc3 d6 leaves White a pawn up with central play (e2-e4 and f2-f4), but Black's a- and b-file counterplay must not be underestimated.",
+        "Amateurs like the Benko because Black's moves are easy to find: ...g7-g6, ...Bg7, ...O-O, ...Nbd7, ...Qb6, ...Rfb8, giving a very harmonious position.",
+        "Even with Queens exchanged, Black keeps strong pressure on White's position."
+      ],
+      "openingLines": [
+        {
+          "name": "Gambit position",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 b5",
+          "studentSide": "b",
+          "idea": "Black gives a pawn to open the a- and b-files for lasting queenside pressure.",
+          "diagramNum": 11
+        },
+        {
+          "name": "Declining with 4.Nf3",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 b5 4.Nf3",
+          "studentSide": "w",
+          "idea": "One of several ways to decline; quite common in practice.",
+          "diagramNum": null
+        },
+        {
+          "name": "Sharp 5.f3 line",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 b5 4.cxb5 a6 5.f3 axb5 6.e4",
+          "studentSide": "w",
+          "idea": "White builds a big center and creates immediate threats there.",
+          "diagramNum": null
+        },
+        {
+          "name": "5.b6 with 7.e4",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 b5 4.cxb5 a6 5.b6 Qxb6 6.Nc3 d6 7.e4",
+          "studentSide": "w",
+          "idea": "Keeping the a-file closed limits Black's counterplay; White aims for e4-e5 and a Knight on c4 (via f3-d2), with a2-a4-a5 to grab b6.",
+          "diagramNum": null
+        },
+        {
+          "name": "5.b6 with 7.Nf3",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 b5 4.cxb5 a6 5.b6 Qxb6 6.Nc3 d6 7.Nf3 g6 8.Nd2",
+          "studentSide": "w",
+          "idea": "The immediate Knight route toward c4, also possible.",
+          "diagramNum": null
+        },
+        {
+          "name": "Accepted: 5.bxa6",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 b5 4.cxb5 a6 5.bxa6 Bxa6 6.Nc3 d6",
+          "studentSide": "b",
+          "idea": "White keeps the extra pawn and plays e4/f4 in the center, while Black sets up with ...g6, ...Bg7, ...O-O, ...Nbd7, ...Qb6 and ...Rfb8 for a- and b-file pressure.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 11,
+          "pdfPage": 36,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black offers a pawn for long-lasting positional pressure.",
+          "kind": "illustration",
+          "bookLine": "4.cxb5 a6 5.bxa6 Bxa6 6.Nc3 d6",
+          "sidelines": [
+            "4.Nf3 is a common way to decline the gambit.",
+            "4.cxb5 a6 5.f3 axb5 6.e4 is sharp and popular, with immediate central threats.",
+            "4.cxb5 a6 5.b6 Qxb6 6.Nc3 d6 7.e4 keeps the a-file closed and limits Black's counterplay (7.Nf3 g6 8.Nd2 also possible)."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.d4 Nf6 2.c4 c5 3.d5 b5",
+          "source": null,
+          "explanation": "The pawn sacrifice is positional: once the a- and b-files open, Black's Rooks and the g7-Bishop bear down on White's queenside for a long time.",
+          "hint": "Which lines open if White accepts, and whose Rooks would use them?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is Black's main aim with 3...b5?",
+            "options": [
+              "To open the a- and b-files for his Rooks and gain lasting queenside pressure",
+              "To start a quick kingside attack",
+              "To win control of the e4-square",
+              "To win material immediately"
+            ],
+            "answer": 0,
+            "explanation": "The book explains that Black parts with a pawn to open the a- and b-files, creating a long-lasting queenside initiative."
+          }
+        },
+        {
+          "num": 12,
+          "pdfPage": 37,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's ideal setup.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A schematic picture of Black's harmonious Benko formation: fianchettoed Bishop, Bishop on a6, Rooks on a8 and b8 aiming at White's queenside. The book stresses that this pressure remains even if Queens are traded.",
+          "hint": "Imagine both Queens gone: which Black pieces still bother White's queenside?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black not worried about a Queen exchange in this setup?",
+            "options": [
+              "The Rooks on the a- and b-files and the long-diagonal Bishop keep strong pressure without Queens",
+              "Black is a pawn up",
+              "White's King is stuck in the center forever",
+              "Black has a protected passed pawn"
+            ],
+            "answer": 0,
+            "explanation": "The book notes that taking the Queens off in this position still leaves Black with plenty of pressure on White's game."
+          },
+          "uncertain": "The diagram shows the Black Queen on c7 (and Knight d7), although the text lists ...Qb6 among Black's setup moves. Schematic position: White has not yet played e4."
+        }
+      ]
+    },
+    {
+      "id": "bogo-indian-defense",
+      "title": "Bogo-Indian Defense",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        12,
+        14
+      ],
+      "summary": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ mixes Nimzo-Indian and Queen's Indian ideas: the check develops a piece and forces White to decide how to block. Since 4.Nc3 transposes to the Nimzo-Indian, White usually chooses 4.Bd2 (meeting several Black options) or 4.Nbd2 (aiming for the bishop pair).",
+      "keyPoints": [
+        "The Bogo-Indian combines features of the Nimzo-Indian and the Queen's Indian.",
+        "3...Bb4+ develops a piece and forces White to choose how to get out of check; 4.Nc3 leads to Nimzo-Indian positions (covered elsewhere), so White usually picks 4.Bd2 or 4.Nbd2.",
+        "4.Bd2 Bxd2+ 5.Qxd2 d5 gives a Queen's Gambit Declined without dark-squared Bishops; slightly better for White (more space, and Black's remaining Bishop is inferior), but very solid and comfortable for defensive players.",
+        "Justification of 4...Bxd2+: a cramped position is often relieved by exchanging a few pieces.",
+        "4.Bd2 a5 hopes for 5.Bxb4? axb4, which opens the a-file for Black's Rook and takes c3 away from White's Knight; if White doesn't capture, Black castles and plays ...d7-d5 with an interesting game.",
+        "4.Bd2 c5!? (a former favorite of Viktor Korchnoi) attacks the center; after 5.Bxb4 cxb4 the c3-square is again denied to White's Knight.",
+        "In the 4...c5 line White has the better structure and a central pawn majority; Black aims to seize c5 with ...O-O, ...d6, ...Qe7 and ...e5, so that if White plays d4-d5 a Black Knight settles on c5 via ...Nb8-d7-c5 or ...Nb8-a6-c5. White should not concede that square without a fight.",
+        "4.Bd2 Qe7 is Black's most popular choice: it protects the Bishop and puts the Queen on a flexible square.",
+        "Main line: 5.g3 Nc6 6.Bg2 Bxd2+ 7.Nbxd2 (7.Qxd2 Ne4 8.Qc2 Qb4+ is unpleasant for White) d6 8.e4 e5 9.d5 Nb8: White's space is balanced by Black's better Bishop and control of c5, which Black secures with ...a5 and ...Nb8-d7-c5.",
+        "4.Nbd2 tries to win the two Bishops.",
+        "4.Nbd2 d5 5.e3 O-O 6.a3 Be7 keeps the Bishop but lets White expand with 7.b4 (7...a5 8.b5 c5 gives a sharp game with chances for both sides).",
+        "4.Nbd2 b6 5.a3 Bxd2+ 6.Bxd2 Bb7: Black's control of e4 compensates for giving up the Bishop pair."
+      ],
+      "openingLines": [
+        {
+          "name": "Starting position",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+",
+          "studentSide": "b",
+          "idea": "The check develops a piece and makes White decide how to block it.",
+          "diagramNum": 13
+        },
+        {
+          "name": "Transposition with 4.Nc3",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Nc3",
+          "studentSide": "w",
+          "idea": "Leads to Nimzo-Indian positions, so White usually prefers another block.",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Bd2 Bxd2+ (simple exchange)",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Bd2 Bxd2+ 5.Qxd2 d5",
+          "studentSide": "b",
+          "idea": "A Queen's Gambit Declined without dark-squared Bishops: slightly better for White, but solid; exchanges ease Black's cramp.",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Bd2 a5",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Bd2 a5",
+          "studentSide": "b",
+          "idea": "If 5.Bxb4? axb4 the a-file opens and c3 is taken from White's Knight; otherwise Black castles and plays ...d5.",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Bd2 c5!?",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Bd2 c5!? 5.Bxb4 cxb4",
+          "studentSide": "b",
+          "idea": "c3 is denied to White's Knight; Black fights for c5 with ...O-O, ...d6, ...Qe7 and ...e5, planning a Knight on c5 if White plays d4-d5.",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Bd2 Qe7 main line",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Bd2 Qe7 5.g3 Nc6 6.Bg2 Bxd2+ 7.Nbxd2 d6 8.e4 e5 9.d5 Nb8",
+          "studentSide": "b",
+          "idea": "White's space versus Black's superior Bishop and grip on c5 (...a5 and ...Nb8-d7-c5).",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Nbd2 d5",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Nbd2 d5 5.e3 O-O 6.a3 Be7 7.b4",
+          "studentSide": "w",
+          "idea": "Black keeps the Bishop, but White gains queenside space.",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Nbd2 d5 with 7...a5",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Nbd2 d5 5.e3 O-O 6.a3 Be7 7.b4 a5 8.b5 c5",
+          "studentSide": "b",
+          "idea": "A sharp position with chances for both sides.",
+          "diagramNum": null
+        },
+        {
+          "name": "4.Nbd2 b6",
+          "moves": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+ 4.Nbd2 b6 5.a3 Bxd2+ 6.Bxd2 Bb7",
+          "studentSide": "b",
+          "idea": "Black gives up the Bishop pair but gains control of e4 as compensation.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 13,
+          "pdfPage": 38,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The Bogo-Indian.",
+          "kind": "illustration",
+          "bookLine": "4.Bd2 Bxd2+ 5.Qxd2 d5",
+          "sidelines": [
+            "4.Nbd2 is White's other main choice, aiming to win the two Bishops.",
+            "4.Nc3 transposes to the Nimzo-Indian.",
+            "After 4.Bd2 Black can instead choose 4...a5, 4...c5!? or the most popular 4...Qe7."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.d4 Nf6 2.c4 e6 3.Nf3 Bb4+",
+          "source": null,
+          "explanation": "White must choose how to meet the check: 4.Nc3 transposes to the Nimzo-Indian, so 4.Bd2 and 4.Nbd2 are the usual choices. After 4.Bd2 the simple 4...Bxd2+ 5.Qxd2 d5 gives Black a solid if slightly passive game, relying on the principle that exchanges relieve a cramped position.",
+          "hint": "What general principle helps the side with less space?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What principle justifies the simple 4.Bd2 Bxd2+ for Black?",
+            "options": [
+              "A cramped position is often eased by exchanging a few pieces",
+              "Trading Bishops wins a pawn by force",
+              "The exchange gives Black the two Bishops",
+              "It prepares an immediate kingside attack"
+            ],
+            "answer": 0,
+            "explanation": "The book says Black's strategy rests on the idea that exchanges relieve a cramp, even though the resulting QGD-type position is slightly better for White."
+          }
+        },
+        {
+          "num": 14,
+          "pdfPage": 39,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black takes over the c5-square.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A schematic of the 4...c5 line after the Bishop trade on b4: once White has played d4-d5, the c5-square becomes a permanent home for a Black Knight, reached via ...Nb8-d7-c5 or ...Nb8-a6-c5 (here from a6).",
+          "hint": "After d4-d5, which square can no White pawn ever attack?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square Black's Knight is heading for.",
+            "squares": [
+              "c5"
+            ],
+            "explanation": "With White's pawn on d5 and Black's on b4/d6, c5 is a protected post; the book marks it as the Knight's new home."
+          },
+          "uncertain": "Schematic position (Black's King still on e8 although the text mentions ...O-O); no move sequence leads to it."
+        }
+      ],
+      "notes": "The book prints the name as 'Victor Korchnoi'."
+    },
+    {
+      "id": "boring-opening-reversed-london-system",
+      "title": "Boring Opening (Reversed London System)",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        15,
+        17
+      ],
+      "summary": "An easy, solid system against the King's Indian Defense: 1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3. White keeps a compact setup, gives the f4-bishop a retreat, and answers both of Black's central plans (...c5 or ...e5) in a way that keeps enemy counterplay to a minimum.",
+      "keyPoints": [
+        "An excellent choice for amateurs with little study time to meet the King's Indian Defense: easy to learn, yet solid and aggressive.",
+        "After 4.e3, meet ...Nh5 with Be5; once Black rules that out with ...d7-d6, give the f4-bishop a safe retreat with h2-h3.",
+        "5.Be2 is the correct square for the Bishop. The more aggressive-looking 5.Bd3 runs into ...d7-d6 and ...e7-e5, when a later ...e5-e4 forks the d3-Bishop and f3-Knight; with the Bishop on e2 that fork doesn't exist.",
+        "5...d6 threatens to chase White's f4-Bishop with ...Nh5; 6.h3 prepares a retreat square.",
+        "Black now plays for a share of the center with ...c7-c5 or ...e7-e5; White would like c2-c4 and Nc3 to grab central squares too.",
+        "Plan ...c5 and ...Qb6 (attacking b2): 8.Nbd2! and 8...Qxb2? is bad: 9.Nc4 Qb4 10.c3! Qxc3 11.Rc1 Qb4 12.Rb1 Qc3 13.Rb3 and the Queen is lost (also 9...Qb5 10.Nxd6 is much better for White, and 9...Qc3 10.Rb1 followed by Rb3 wins material). 8...Be6 was probably best.",
+        "After 7...Qb6 8.Nbd2 Nbd7 9.Nc4 Qc7 10.a4! White creates an artificial support point on c4 by stopping ...b7-b5; a later ...d6-d5 can chase the Knight but leaves e5 open to invasion.",
+        "Plan ...c5 and ...Nc6 (pressure on d4) backfires: 8.d5! Nb4 9.Nc3, and White threatens to take over the center with e4, Qd2, Rfe1, Rad1, Bf1 and eventually e4-e5.",
+        "If Black tries 9...Bf5 to stop that, 10.a3! refutes it: 10...Na6 11.Nd2 and 12.e4 favors White, while 10...Nxc2 11.Rc1 wins material because the Knight on c2 is trapped.",
+        "Plan ...e5: 6...Nbd7 7.O-O Re8 8.c4 grabs as much space as possible (the passive 8.c3 with Nbd2 is also playable).",
+        "After 8.c4, 8...e5? drops a pawn: 9.dxe5 dxe5 10.Nxe5! Nxe5 11.Qxd8 Rxd8 12.Bxe5.",
+        "8...c6 9.Nc3 Qc7 10.b4 e5 11.Bh2: many think 11.dxe5 swaps White's good d-pawn for Black's good e-pawn, but actually after 11...dxe5 White would be trading his fine d-pawn for Black's poor d-pawn. White should capture on e5 only for some immediate gain.",
+        "11...e4 is not good (though White's c4-c5 threat already gave him a big plus): 12.Nd2 turns the h2-Bishop into a monster, and 13.c5 followed by Nc4 leaves Black in a terrible state.",
+        "The name comes from a player who noticed that White keeps the opponent's counterplay to a minimum, boring him to death."
+      ],
+      "openingLines": [
+        {
+          "name": "Main setup",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3",
+          "studentSide": "w",
+          "idea": "A compact setup against the King's Indian: Be2 avoids a later ...e5-e4 fork, and h3 gives the f4-Bishop a retreat from ...Nh5.",
+          "diagramNum": 15
+        },
+        {
+          "name": "...c5 and ...Qb6: the b2 pawn is poisoned",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3 c5 7.O-O Qb6 8.Nbd2! Qxb2? 9.Nc4 Qb4 10.c3! Qxc3 11.Rc1 Qb4 12.Rb1 Qc3 13.Rb3",
+          "studentSide": "w",
+          "idea": "Grabbing b2 lets White hunt the Queen down with Nc4, c3, Rc1, Rb1 and Rb3.",
+          "diagramNum": null
+        },
+        {
+          "name": "...c5 and ...Qb6, 8...Nbd7",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3 c5 7.O-O Qb6 8.Nbd2 Nbd7 9.Nc4 Qc7 10.a4!",
+          "studentSide": "w",
+          "idea": "a2-a4 stops ...b7-b5 and makes c4 an artificial outpost for the Knight.",
+          "diagramNum": null
+        },
+        {
+          "name": "...c5 and ...Nc6",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3 c5 7.O-O Nc6 8.d5! Nb4 9.Nc3 Bf5 10.a3! Na6 11.Nd2",
+          "studentSide": "w",
+          "idea": "d4-d5 kicks the Knight; White aims for e4 and central expansion, and 10.a3! refutes Black's ...Bf5 idea (12.e4 follows).",
+          "diagramNum": null
+        },
+        {
+          "name": "...c5 and ...Nc6, 10...Nxc2",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3 c5 7.O-O Nc6 8.d5 Nb4 9.Nc3 Bf5 10.a3 Nxc2 11.Rc1",
+          "studentSide": "w",
+          "idea": "The Knight on c2 is trapped and White wins material.",
+          "diagramNum": null
+        },
+        {
+          "name": "...e5 plan",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3 Nbd7 7.O-O Re8 8.c4 c6 9.Nc3 Qc7 10.b4 e5 11.Bh2 e4 12.Nd2",
+          "studentSide": "w",
+          "idea": "White grabs space with c4 and b4, keeps the tension on e5, and after ...e4 the h2-Bishop and the c4-c5/Nc4 plan crush Black.",
+          "diagramNum": null
+        },
+        {
+          "name": "...e5 plan, premature 8...e5?",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3 Nbd7 7.O-O Re8 8.c4 e5? 9.dxe5 dxe5 10.Nxe5! Nxe5 11.Qxd8 Rxd8 12.Bxe5",
+          "studentSide": "w",
+          "idea": "The early ...e5 simply loses a pawn.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 15,
+          "pdfPage": 41,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "A 'boring' setup that keeps enemy counterplay under control.",
+          "kind": "illustration",
+          "bookLine": "6...c5 7.O-O Qb6 8.Nbd2! Qxb2? 9.Nc4 Qb4 10.c3! Qxc3 11.Rc1 Qb4 12.Rb1 Qc3 13.Rb3",
+          "sidelines": [
+            "8...Nbd7 9.Nc4 Qc7 10.a4! fixes c4 as an artificial outpost by preventing ...b7-b5.",
+            "8...Be6 was probably Black's best in the ...Qb6 line.",
+            "9...Qb5 10.Nxd6 leaves White much better; 9...Qc3 10.Rb1 followed by Rb3 wins material.",
+            "7...Nc6 8.d5! Nb4 9.Nc3 Bf5 10.a3! Na6 11.Nd2 then 12.e4 favors White; 10...Nxc2 11.Rc1 traps the Knight.",
+            "6...Nbd7 7.O-O Re8 8.c4 c6 9.Nc3 Qc7 10.b4 e5 11.Bh2 e4 12.Nd2, threatening 13.c5 and Nc4.",
+            "8.c3 followed by Nbd2 is a playable but passive alternative to 8.c4."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "Qxb2",
+              "note": "8...Qxb2? (after 7...Qb6 8.Nbd2!) grabs a pawn but the Queen gets trapped after 9.Nc4 and 10.c3!."
+            },
+            {
+              "san": "e5",
+              "note": "8...e5? (in the 6...Nbd7 7.O-O Re8 8.c4 line) loses a pawn to 9.dxe5 dxe5 10.Nxe5!."
+            }
+          ],
+          "reachedBy": "1.d4 Nf6 2.Nf3 g6 3.Bf4 Bg7 4.e3 O-O 5.Be2 d6 6.h3",
+          "source": null,
+          "explanation": "White's modest pieces sit on safe squares (Be2 avoids ...e5-e4 forks, h3 shelters the f4-Bishop) and every Black plan has an answer: against ...c5/...Qb6 the b2-pawn is poisoned, against ...c5/...Nc6 White gains space with d5, and against ...e5 White expands with c4 and b4.",
+          "hint": "Consider each Black central plan and whether White's pieces are ready for it.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why does White put the light-squared Bishop on e2 instead of d3 in this system?",
+            "options": [
+              "To avoid a later ...e5-e4 fork of a Bishop on d3 and the f3-Knight",
+              "To prepare a Bishop sacrifice on h7",
+              "To protect the f4-Bishop",
+              "To make room for the Queen on d3"
+            ],
+            "answer": 0,
+            "explanation": "The book warns that with the Bishop on d3, ...d6, ...e5 and ...e4 would fork Bishop and Knight; on e2 the fork never arises."
+          }
+        }
+      ],
+      "notes": "PDF page order is scrambled here: book p.15 = PDF 41, but book pp.16-17 (rest of this section) are PDF 44-45, while book pp.18-19 (Botvinnik Formation) are PDF 42-43. The book's move list says 'Rfe1, Rad1' etc. without numbers."
+    },
+    {
+      "id": "botvinnik-formation",
+      "title": "Botvinnik Formation",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        18,
+        19
+      ],
+      "summary": "A setup with pawns on c4 and e4, knights on c3 and e2 and a bishop on g2, popularized by Mikhail Botvinnik and usable by either color against almost anything. It clamps down on d5 and prepares expansion on both wings, but leaves d4 weak, which the opponent should target.",
+      "keyPoints": [
+        "Popularized by World Champion Mikhail Botvinnik; now popular with amateurs as an easy system against almost anything. Black can use it too.",
+        "White's target setup: pawns on e4 and c4, Knights on c3 and e2, Bishop on g2.",
+        "Strengths: control of d5, queenside expansion with b2-b4-b5, and kingside expansion with f2-f4-f5.",
+        "Main flaw: the d4-square is weak, and Black should organize his pieces to exploit it.",
+        "In this system White never puts the Knight on f3: on e2 it cannot be pinned by ...Bg4 (f2-f3 would block the Bishop), and it leaves the f-pawn free to advance f2-f4-f5.",
+        "Key Black idea: 8...Ne8!, rerouting a Knight that did little on f6 toward d4 via ...Nf6-e8-c7-e6-d4; it also frees the f-pawn so that f4 can be met by ...f5.",
+        "Sample: 9.Be3 Nd4 (stopping d3-d4) 10.Qd2 Nc7 11.f4 f5, and bringing the c7-Knight to e6 next (12...Ne6 in the book) gives Black solid control of d4 and a good game.",
+        "Some amateurs reach the formation with 1.e4 c5 2.c4. With ...e6 and ...Nge7 Black controls d5 and f5 and can follow ...Nc6-d4 with ...Ne7-c6.",
+        "After 6.Nge2 Nge7 7.O-O O-O 8.d3 d6 9.Be3 Nd4 10.Qd2 Nec6 Black is fine and continues with queenside expansion by ...Rb8, ...a7-a6 and ...b7-b5.",
+        "Black can adopt the formation himself, e.g. 1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.Nf3 e5 6.d3 Nge7, with the same plans."
+      ],
+      "openingLines": [
+        {
+          "name": "White's setup via 1.c4",
+          "moves": "1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.e4 Nf6 6.Nge2",
+          "studentSide": "w",
+          "idea": "Pawns c4/e4, Knights c3/e2, Bishop g2: the Knight goes to e2 to avoid a ...Bg4 pin and keep f2-f4-f5 available.",
+          "diagramNum": null
+        },
+        {
+          "name": "Black's ...Ne8 regrouping",
+          "moves": "1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.e4 Nf6 6.Nge2 O-O 7.O-O d6 8.d3 Ne8!",
+          "studentSide": "b",
+          "idea": "The idle f6-Knight heads for d4 via e8-c7-e6, also freeing the f-pawn to answer f4 with ...f5.",
+          "diagramNum": 17
+        },
+        {
+          "name": "...Ne8 regrouping continued",
+          "moves": "1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.e4 Nf6 6.Nge2 O-O 7.O-O d6 8.d3 Ne8 9.Be3 Nd4 10.Qd2 Nc7 11.f4 f5",
+          "studentSide": "b",
+          "idea": "...Nd4 stops d3-d4, ...f5 meets f4, and ...Ne6 next gives Black firm control of d4.",
+          "diagramNum": null
+        },
+        {
+          "name": "Via 1.e4 c5 2.c4",
+          "moves": "1.e4 c5 2.c4 Nc6 3.Nc3 g6 4.g3 Bg7 5.Bg2 e6 6.Nge2 Nge7 7.O-O O-O 8.d3 d6 9.Be3 Nd4 10.Qd2 Nec6",
+          "studentSide": "b",
+          "idea": "Black's ...e6/...Nge7 setup controls d5 and f5 and re-supports d4 with ...Nec6; next comes ...Rb8, ...a6 and ...b5.",
+          "diagramNum": null
+        },
+        {
+          "name": "Black uses the formation",
+          "moves": "1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.Nf3 e5 6.d3 Nge7",
+          "studentSide": "b",
+          "idea": "Black sets up the Botvinnik pawns (c5/e5) and Knights (c6/e7) with the same plans as White would.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 16,
+          "pdfPage": 42,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": null
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "A completed Botvinnik Formation.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's development is complete: pawns c4/e4 grip d5, the Knights stand on c3 and e2, and the Bishop on g2. Plans include b2-b4-b5 and f2-f4-f5, but the d4-square has no pawn guard and is the formation's weak point.",
+          "hint": "Which central square can White's pawns no longer protect?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that is the main weakness of this formation.",
+            "squares": [
+              "d4"
+            ],
+            "explanation": "With the pawns on c4 and e4 (and d3), no White pawn can ever guard d4, so Black should aim his pieces there."
+          },
+          "uncertain": "Schematic diagram with only White pieces shown (no Black King)."
+        },
+        {
+          "num": 17,
+          "pdfPage": 43,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The horse heads for greener pastures.",
+          "kind": "illustration",
+          "bookLine": "9.Be3 Nd4 10.Qd2 Nc7 11.f4 f5",
+          "sidelines": [
+            "After 11...f5, moving the c7-Knight to e6 on move 12 gives Black solid control over d4 and a good game.",
+            "9...Nd4 also stops White from playing d3-d4."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.c4 c5 2.Nc3 Nc6 3.g3 g6 4.Bg2 Bg7 5.e4 Nf6 6.Nge2 O-O 7.O-O d6 8.d3 Ne8!",
+          "source": null,
+          "explanation": "The Knight on f6 had little to do, so Black reroutes it via e8-c7-e6 toward the weak d4-square. The retreat also unblocks the f-pawn, so White's f2-f4 can be met by ...f7-f5.",
+          "hint": "Which square in White's camp lacks pawn protection, and how could the f6-Knight get there?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Black's Knight just retreated to e8. Click the square it is ultimately heading for.",
+            "squares": [
+              "d4"
+            ],
+            "explanation": "The book gives the route ...Nf6-e8-c7-e6-d4: the Knight targets the hole on d4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "budapest-gambit",
+      "title": "Budapest Gambit",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        20,
+        21
+      ],
+      "summary": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4 hits the center and frees Black's pieces at the cost of a pawn. In the popular main line 4.Bf4 Nc6 5.Nf3 Bb4+ White must choose between returning the pawn for the bishop pair (6.Nbd2) or keeping it and allowing Black active compensation (6.Nc3).",
+      "keyPoints": [
+        "The gambit has grown more popular over the last decade, and players of every strength enjoy it.",
+        "2...e5!? strikes at the center and frees Black's pieces; 3...Ng4 is the standard follow-up (the speculative 3...Ne4 has a poor reputation).",
+        "White has many options; the most popular is 4.Bf4 Nc6 5.Nf3 Bb4+, when White must pick one of two very different ideas.",
+        "6.Nbd2 gives the pawn back for the two Bishops and a small but safe positional plus: 6...Qe7 7.a3 Ngxe5 (threatening ...Nd3 mate!) 8.Nxe5 Nxe5 9.e3 Bxd2+ 10.Qxd2; White is preferable but Black can hope for equality.",
+        "6.Nc3 keeps the pawn but gives Black real compensation (active pieces, better structure): 6...Bxc3+ 7.bxc3 Qe7 8.Qd5 f6 9.exf6 Nxf6 10.Qd3 d6.",
+        "In the 6.Nc3 line, delaying the capture with 6...Qe7? is now known to favor White because of 7.Qb3!.",
+        "Silman prefers White after 11.g3! thanks to the two Bishops, the extra (if ugly) pawn and a well-timed Nd4.",
+        "Many players are happy with Black: after castling, ...Na5 and ...Be6 pile up on the c4-pawn, and ...Nf6-e4-c5 can bring a Knight to a fine c5-square. This difference of opinion keeps the Budapest popular."
+      ],
+      "openingLines": [
+        {
+          "name": "Gambit position",
+          "moves": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4",
+          "studentSide": "b",
+          "idea": "Black strikes at the center, frees his pieces and prepares to win back e5.",
+          "diagramNum": null
+        },
+        {
+          "name": "Speculative 3...Ne4",
+          "moves": "1.d4 Nf6 2.c4 e5 3.dxe5 Ne4",
+          "studentSide": "b",
+          "idea": "An alternative Knight jump that does not have a good reputation.",
+          "diagramNum": null
+        },
+        {
+          "name": "Main line",
+          "moves": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+",
+          "studentSide": "b",
+          "idea": "Black develops with tempo, and White must decide how to block the check.",
+          "diagramNum": 18
+        },
+        {
+          "name": "6.Nbd2: pawn returned for the Bishops",
+          "moves": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+ 6.Nbd2 Qe7 7.a3 Ngxe5 8.Nxe5 Nxe5 9.e3 Bxd2+ 10.Qxd2",
+          "studentSide": "w",
+          "idea": "White returns the pawn for the two Bishops and a safe edge (note ...Nd3 mate was threatened after 7...Ngxe5).",
+          "diagramNum": null
+        },
+        {
+          "name": "6.Nc3: White keeps the pawn",
+          "moves": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+ 6.Nc3 Bxc3+ 7.bxc3 Qe7 8.Qd5 f6 9.exf6 Nxf6 10.Qd3 d6 11.g3!",
+          "studentSide": "b",
+          "idea": "Black has active pieces and the better structure for the pawn (...O-O, ...Na5, ...Be6 against c4; ...Nf6-e4-c5); Silman prefers White after 11.g3!.",
+          "diagramNum": null
+        },
+        {
+          "name": "6.Nc3 Qe7?",
+          "moves": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+ 6.Nc3 Qe7? 7.Qb3!",
+          "studentSide": "w",
+          "idea": "Delaying ...Bxc3+ is known to favor White after 7.Qb3!.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 18,
+          "pdfPage": 46,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The main line position of the Budapest.",
+          "kind": "illustration",
+          "bookLine": "6.Nbd2 Qe7 7.a3 Ngxe5 8.Nxe5 Nxe5 9.e3 Bxd2+ 10.Qxd2",
+          "sidelines": [
+            "6.Nc3 Bxc3+ 7.bxc3 Qe7 8.Qd5 f6 9.exf6 Nxf6 10.Qd3 d6 keeps White's pawn but gives Black real compensation; Silman likes White after 11.g3!.",
+            "In the 6.Nbd2 line, 7...Ngxe5 threatens ...Nd3 mate.",
+            "In the 6.Nc3 line, 6...Qe7? favors White after 7.Qb3!."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "Qe7",
+              "note": "After 6.Nc3, putting off the Bishop exchange with 6...Qe7? is known to favor White because of 7.Qb3!."
+            }
+          ],
+          "reachedBy": "1.d4 Nf6 2.c4 e5!? 3.dxe5 Ng4 4.Bf4 Nc6 5.Nf3 Bb4+",
+          "source": null,
+          "explanation": "White must decide how to answer the check: 6.Nbd2 returns the pawn in exchange for the Bishop pair and a small, safe edge, while 6.Nc3 keeps the pawn but hands Black active pieces and a better structure after ...Bxc3+.",
+          "hint": "Compare what each Knight block costs White: material or structure?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the idea of 6.Nbd2 in this position?",
+            "options": [
+              "Give the pawn back in return for the two Bishops and a small, safe plus",
+              "Hold on to the extra pawn at any cost",
+              "Force an immediate Queen trade",
+              "Start a kingside pawn storm"
+            ],
+            "answer": 0,
+            "explanation": "The book says 6.Nbd2 returns the pawn for the Bishop pair and a slight but safe positional edge."
+          }
+        }
+      ],
+      "notes": "Book p.21 is faintly printed: several periods and ellipses are missing (e.g. '11 g3!' and 'Nd4 However'); moves were read from context."
+    },
+    {
+      "id": "caro-kann-defense",
+      "title": "Caro-Kann Defense",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        22,
+        27
+      ],
+      "summary": "1.e4 c6 2.d4 d5 establishes a supported d5-pawn like the French, but leaves the c8-h3 diagonal open for the light-squared bishop and tends toward calmer play. Because a later ...c6-c5 costs a tempo, Black aims for solid development first. Silman surveys the typical structures: the Exchange with c3, the Panov-Botvinnik Attack, the Advance, and the 3.Nc3/3.Nd2 dxe4 main lines.",
+      "keyPoints": [
+        "Like the French Defense (1.e4 e6 2.d4 d5), the Caro-Kann wins a central foothold with a defended d5-pawn, but it usually leads to calmer positions.",
+        "Plus: playing ...c6 instead of ...e6 keeps the c8-h3 diagonal open for Black's light-squared Bishop.",
+        "Minus: ...c7-c5 is still a key source of counterplay, and having already moved the c-pawn, Black loses a tempo when he later plays ...c6-c5.",
+        "So Black tries to slow the game down and plays ...c5 only after most of his army is developed (in the French, the closed center lets him play ...c7-c5 much sooner).",
+        "Structure 1 (3.exd5 cxd5 4.Bd3 Nc6 5.c3): a firm center; White seeks kingside play (where his pawns point), Black queenside play via a Minority Attack (see Minority Attack, p.202).",
+        "Structure 2, the Panov-Botvinnik Attack (3.exd5 cxd5 4.c4): a high-tension center with immediate pressure on d5.",
+        "In the Panov, Black supports d5 with ...Nf6 and ...e6 and avoids developing the light-squared Bishop early, because it must watch b7: 4...Nf6 5.Nc3 Bf5 runs into 6.Qb3, hitting b7 and d5 together.",
+        "In the Panov, Black usually captures on c4 only after White's light-squared Bishop has moved, so it must move again and Black gains a tempo (e.g. 7.Bd3 dxc4).",
+        "The Panov often leads to an isolated d-pawn: White gets chances against the King, Black long-term prospects against the weak d4-pawn. Common: 4...Nf6 5.Nc3 e6 6.Nf3 Be7 7.cxd5 Nxd5 8.Bd3 O-O 9.O-O Nc6, then ...b6 and ...Bb7 to control d5.",
+        "In that isolated-pawn position Black stands well, but White's dynamic potential (despite the static weakness of d4) makes his game somewhat more promising (see Isolated Pawns, p.241).",
+        "Structure 3, the Advance (3.e5): a French-type formation, but with Black's light-squared Bishop free. White wants a firm center, more space and kingside pressure thanks to e5.",
+        "Against the Advance, Black brings the Bishop outside the chain with ...Bf5 or ...Bg4, then plays ...e7-e6, followed by an immediate ...c6-c5 or a prepared one after ...Ne7, ...Nd7 and ...Qb6.",
+        "Structure 4: White protects e4 with a Knight (3.Nc3 or 3.Nd2); after 3.Nc3 dxe4 4.Nxe4 Black has adequate play because his Bishop can get outside the pawn chain (often to f5 or g4 before ...e7-e6). White uses his central space; Black has three setups:",
+        "4...Nf6 5.Nxf6+ gxf6 (Bronstein-Larsen Variation): unbalanced structure; control of e5 and a Rook on the g-file compensate for the doubled pawns. 5...exf6 is playable but much less dynamic.",
+        "4...Nbd7 followed by 5...Ngf6: a quiet, somewhat passive but very popular system favored by Johnathan Speelman and Anatoly Karpov. Black develops with ...e6, ...Be7, ...O-O and frees the game later with ...c6-c5.",
+        "Against 4...Nbd7, White either castles queenside and pushes his kingside pawns for an attack, or castles kingside and plays quietly with Rooks centralized.",
+        "4...Bf5 followed by ...e6, ...Nf6 and ...Nd7 (often also ...Qc7, ...Bd6 and ...O-O-O): the Classical System, long a favorite of Yasser Seirawan. Black's counterplay comes from a well-timed ...c6-c5.",
+        "Against the Classical, White usually castles long (short is possible), restrains Black by clamping down on e5 (a fine square for a White Knight) and centralizes his Rooks."
+      ],
+      "openingLines": [
+        {
+          "name": "Basic position",
+          "moves": "1.e4 c6 2.d4 d5",
+          "studentSide": "b",
+          "idea": "A supported d5-pawn, with the c8-h3 diagonal still open for the light-squared Bishop.",
+          "diagramNum": null
+        },
+        {
+          "name": "Exchange with c3",
+          "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.Bd3 Nc6 5.c3",
+          "studentSide": "b",
+          "idea": "Firm center: White plays on the kingside, Black on the queenside with a minority attack.",
+          "diagramNum": 19
+        },
+        {
+          "name": "Panov-Botvinnik Attack",
+          "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4",
+          "studentSide": "w",
+          "idea": "A tense center with immediate pressure on d5.",
+          "diagramNum": 20
+        },
+        {
+          "name": "Panov: premature ...Bf5",
+          "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 Bf5 6.Qb3",
+          "studentSide": "b",
+          "idea": "Shows why the light-squared Bishop should stay home: Qb3 hits both b7 and d5.",
+          "diagramNum": null
+        },
+        {
+          "name": "Panov: isolated d-pawn line",
+          "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 e6 6.Nf3 Be7 7.cxd5 Nxd5 8.Bd3 O-O 9.O-O Nc6",
+          "studentSide": "w",
+          "idea": "White gets attacking chances against the King; Black aims at d4 and controls d5 with ...b6 and ...Bb7. White's dynamism makes his game somewhat more promising.",
+          "diagramNum": null
+        },
+        {
+          "name": "Panov: 7.Bd3 dxc4",
+          "moves": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4 Nf6 5.Nc3 e6 6.Nf3 Be7 7.Bd3 dxc4",
+          "studentSide": "b",
+          "idea": "Black captures only after the Bishop has moved, so it must move again and Black gains a tempo.",
+          "diagramNum": null
+        },
+        {
+          "name": "Advance Variation",
+          "moves": "1.e4 c6 2.d4 d5 3.e5",
+          "studentSide": "b",
+          "idea": "A French-type structure in which Black first gets the Bishop out (...Bf5/...Bg4), then plays ...e6 and ...c5.",
+          "diagramNum": 21
+        },
+        {
+          "name": "3.Nd2",
+          "moves": "1.e4 c6 2.d4 d5 3.Nd2",
+          "studentSide": "w",
+          "idea": "White defends e4 with the Knight from d2, the alternative to 3.Nc3.",
+          "diagramNum": null
+        },
+        {
+          "name": "Main line 4.Nxe4",
+          "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4",
+          "studentSide": "b",
+          "idea": "Black's Bishop can still get outside the pawn chain, giving adequate play.",
+          "diagramNum": 22
+        },
+        {
+          "name": "Bronstein-Larsen Variation",
+          "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Nxf6+ gxf6",
+          "studentSide": "b",
+          "idea": "Doubled f-pawns, but control of e5 and a Rook on the g-file give compensation.",
+          "diagramNum": 23
+        },
+        {
+          "name": "Recapture 5...exf6",
+          "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Nxf6+ exf6",
+          "studentSide": "b",
+          "idea": "Playable, but offers far fewer dynamic possibilities than ...gxf6.",
+          "diagramNum": null
+        },
+        {
+          "name": "Karpov's system 4...Nbd7",
+          "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nbd7",
+          "studentSide": "b",
+          "idea": "Quiet development with ...Ngf6, ...e6, ...Be7, ...O-O and a later freeing ...c6-c5.",
+          "diagramNum": 24
+        },
+        {
+          "name": "Classical System 4...Bf5",
+          "moves": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5",
+          "studentSide": "b",
+          "idea": "Develops the Bishop outside the chain, then ...e6, ...Nf6, ...Nd7 (often ...Qc7, ...Bd6, ...O-O-O) and a well-timed ...c6-c5.",
+          "diagramNum": 25
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 19,
+          "pdfPage": 48,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "This solid center prepares action on the wings.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.Bd3 Nc6 5.c3",
+          "source": null,
+          "explanation": "With the center fixed, each side plays where its pawns point: White toward the kingside, Black on the queenside with a minority attack against White's c3/b2 pawns.",
+          "hint": "Look at the direction each side's central pawns point.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Where should each side look for play in this structure?",
+            "options": [
+              "White on the kingside; Black on the queenside with a minority attack",
+              "White on the queenside; Black on the kingside",
+              "Both sides should break open the center at once",
+              "Both sides should attack on the kingside"
+            ],
+            "answer": 0,
+            "explanation": "The book says White seeks kingside play (the way his pawns point) while Black uses a minority attack on the queenside."
+          }
+        },
+        {
+          "num": 20,
+          "pdfPage": 49,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "A high-tension center.",
+          "kind": "illustration",
+          "bookLine": "4...Nf6 5.Nc3 e6 6.Nf3 Be7 7.cxd5 Nxd5 8.Bd3 O-O 9.O-O Nc6",
+          "sidelines": [
+            "4...Nf6 5.Nc3 Bf5 6.Qb3 attacks both b7 and d5.",
+            "On 7.Bd3, Black replies 7...dxc4 so the Bishop has to move a second time.",
+            "After 9...Nc6 Black controls d5 with ...b6 and ...Bb7; White's dynamic chances make his position somewhat more promising."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "Bf5",
+              "note": "5...Bf5 (after 4...Nf6 5.Nc3) leaves b7 without its guard: 6.Qb3 hits b7 and d5 together."
+            }
+          ],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c4",
+          "source": null,
+          "explanation": "The Panov-Botvinnik puts immediate pressure on d5. Black defends it with ...Nf6 and ...e6, keeps the light-squared Bishop home to guard b7, and takes on c4 only after White's Bishop has moved. The usual result is an isolated d-pawn position.",
+          "hint": "Which Black pawn would be left unguarded if the c8-Bishop went for a walk?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why should Black avoid developing the light-squared Bishop early here?",
+            "options": [
+              "It must stay home to guard the b7-pawn",
+              "It is needed to protect the e6-pawn",
+              "It would be trapped on g6",
+              "It blocks Black's f-pawn"
+            ],
+            "answer": 0,
+            "explanation": "After 4...Nf6 5.Nc3 Bf5? White plays 6.Qb3, hitting b7 and d5 at the same time."
+          }
+        },
+        {
+          "num": 21,
+          "pdfPage": 50,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "A French-style structure, but with the light-squared Bishop still free.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.e5",
+          "source": null,
+          "explanation": "White gains space and kingside prospects with e5. Unlike the French, Black can first develop the light-squared Bishop outside the pawn chain (...Bf5 or ...Bg4) and only then play ...e6, preparing ...c6-c5.",
+          "hint": "Compare this with a French Advance: which Black piece is better off here?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What does Black have here that he lacks in a typical French Advance?",
+            "options": [
+              "His light-squared Bishop can get outside the pawn chain via ...Bf5 or ...Bg4 before ...e6",
+              "An extra pawn",
+              "Control of the e5-square",
+              "An open c-file already"
+            ],
+            "answer": 0,
+            "explanation": "Because Black played ...c6 instead of ...e6, the c8-Bishop can come out before ...e7-e6 locks it in."
+          }
+        },
+        {
+          "num": 22,
+          "pdfPage": 51,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "The main line Caro-Kann position.",
+          "kind": "illustration",
+          "bookLine": "4...Nf6 5.Nxf6+ gxf6",
+          "sidelines": [
+            "5...exf6 is playable but offers far fewer dynamic chances.",
+            "4...Nbd7 followed by 5...Ngf6 is Karpov's favorite system.",
+            "4...Bf5 is the Classical System."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4",
+          "source": null,
+          "explanation": "White has central space, but Black's game is adequate because his light-squared Bishop can still get outside the pawn chain. Black chooses among 4...Nf6 (Bronstein-Larsen after 5.Nxf6+ gxf6), 4...Nbd7 (Karpov) and 4...Bf5 (Classical).",
+          "hint": "Which Black minor piece is not yet locked in, and where could it go?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why does Black have adequate play in this position?",
+            "options": [
+              "His light-squared Bishop can get outside the pawn chain (to f5 or g4) before ...e7-e6",
+              "He is a pawn ahead",
+              "White's King can never castle",
+              "Black controls e4 with a pawn"
+            ],
+            "answer": 0,
+            "explanation": "The book credits Black's ability to develop the c8-Bishop outside the pawn chain."
+          }
+        },
+        {
+          "num": 23,
+          "pdfPage": 51,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The Bronstein-Larsen Variation.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nf6 5.Nxf6+ gxf6",
+          "source": null,
+          "explanation": "Black accepts doubled f-pawns to unbalance the position. In return the f6-pawn controls e5 and the half-open g-file is available for a Black Rook.",
+          "hint": "What does the f6-pawn control, and which file has opened?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the central square that Black's doubled f-pawn helps him control.",
+            "squares": [
+              "e5"
+            ],
+            "explanation": "The book names control of e5, plus a Rook on the g-file, as Black's compensation for the doubled pawns."
+          }
+        },
+        {
+          "num": 24,
+          "pdfPage": 52,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Karpov's favorite system.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Nbd7",
+          "source": null,
+          "explanation": "Black prepares ...Ngf6 without allowing doubled pawns, then develops quietly with ...e6, ...Be7 and ...O-O. White can either castle long and storm with kingside pawns or castle short and centralize the Rooks.",
+          "hint": "In a cramped but solid setup, which pawn break gives Black freedom?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which pawn advance will eventually free Black's game in this system?",
+            "options": [
+              "...c6-c5",
+              "...f7-f5",
+              "...h7-h5",
+              "...b7-b5"
+            ],
+            "answer": 0,
+            "explanation": "The book says that after quiet development an eventual ...c6-c5 frees Black's position."
+          }
+        },
+        {
+          "num": 25,
+          "pdfPage": 53,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The Classical System.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.Nc3 dxe4 4.Nxe4 Bf5",
+          "source": null,
+          "explanation": "Black develops the Bishop outside the chain and follows with ...e6, ...Nf6 and ...Nd7, aiming for a well-timed ...c6-c5. White usually castles long, centralizes the Rooks and clamps down on e5, a fine square for a White Knight.",
+          "hint": "Which central square would make an ideal outpost for a White Knight?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square White wants to clamp down on, a future home for a White Knight.",
+            "squares": [
+              "e5"
+            ],
+            "explanation": "The book says White restrains Black by controlling e5, which becomes a nice post for a White Knight."
+          }
+        }
+      ],
+      "notes": "The book spells the name 'Johnathan Speelman'. Book p.23 is faintly printed (some ellipses/periods missing, e.g. '4 Nf6 5 Nc3 Bf5'); moves were read from context. Cross-references: Minority Attack (p.202), Isolated Pawns (p.241)."
+    },
+    {
+      "id": "center-counter-defense",
+      "title": "Center-Counter Defense",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        28,
+        29
+      ],
+      "summary": "1.e4 d5 strikes at White's e-pawn at once instead of preparing with ...e6 or ...c6. The drawback is that Black still loses time recapturing on d5 with the queen or knight. After 2.exd5 Black chooses between 2...Qxd5 (a solid, Caro-Kann-like setup) and the sharper Scandinavian 2...Nf6.",
+      "keyPoints": [
+        "Never well regarded, yet used by World Champions Capablanca and Alekhine and, more recently, Grandmasters Larsen, Rogers and Anand.",
+        "With 1...d5 Black hits e4 immediately rather than spending time on ...e6 or ...c6; the catch is that he loses time anyway recapturing on d5 with Queen or Knight.",
+        "Main line: 2...Qxd5 3.Nc3 (gaining a tempo on the Queen) Qa5 4.d4. White looks good with more central space, but 4...Nf6 5.Nf3 Bf5 followed by ...e6, ...c6, ...Nbd7, ...Qc7 and ...Bd6 gives Black a solid game, similar to the Caro-Kann.",
+        "The Scandinavian Defense 2...Nf6 suits those who dislike an early Queen sortie; play is sharper and the Knight tends to be chased by White's center pawns, as in Alekhine's Defense.",
+        "After 2...Nf6, 3.d4 takes control of the center; 3.Bb5+!? is an interesting alternative.",
+        "3.c4 c6 4.dxc6? Nxc6 gives Black too much central control and development; after 3.c4 c6, 4.d4 cxd5 is better, transposing to the Panov-Botvinnik Attack of the Caro-Kann.",
+        "After 3.d4 Nxd5: 4.c4 Nb6 gives sharp play with Black pressuring White's center, while 4.Nf3 delays c2-c4 in favor of calm development with Be2 and O-O.",
+        "Black's chances are real, but if he is inaccurate White's center pawns can suffocate him."
+      ],
+      "openingLines": [
+        {
+          "name": "Starting position",
+          "moves": "1.e4 d5 2.exd5",
+          "studentSide": "b",
+          "idea": "Black must decide how to regain the pawn: with the Queen or the Knight.",
+          "diagramNum": 26
+        },
+        {
+          "name": "Main line 2...Qxd5",
+          "moves": "1.e4 d5 2.exd5 Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 Bf5",
+          "studentSide": "b",
+          "idea": "White gains a tempo on the Queen and more space, but Black gets a solid Caro-Kann-like setup with ...e6, ...c6, ...Nbd7, ...Qc7 and ...Bd6.",
+          "diagramNum": null
+        },
+        {
+          "name": "Scandinavian 2...Nf6, 4.c4",
+          "moves": "1.e4 d5 2.exd5 Nf6 3.d4 Nxd5 4.c4 Nb6",
+          "studentSide": "b",
+          "idea": "Sharp play: the Knight is kicked around, but Black puts pressure on White's center.",
+          "diagramNum": null
+        },
+        {
+          "name": "Scandinavian 2...Nf6, 4.Nf3",
+          "moves": "1.e4 d5 2.exd5 Nf6 3.d4 Nxd5 4.Nf3",
+          "studentSide": "w",
+          "idea": "White holds back c2-c4 and develops calmly with Be2 and O-O; the center pawns can choke an inaccurate opponent.",
+          "diagramNum": null
+        },
+        {
+          "name": "Scandinavian 3.Bb5+!?",
+          "moves": "1.e4 d5 2.exd5 Nf6 3.Bb5+!?",
+          "studentSide": "w",
+          "idea": "An interesting alternative to 3.d4.",
+          "diagramNum": null
+        },
+        {
+          "name": "Scandinavian 3.c4 c6 4.dxc6?",
+          "moves": "1.e4 d5 2.exd5 Nf6 3.c4 c6 4.dxc6? Nxc6",
+          "studentSide": "b",
+          "idea": "Grabbing the pawn gives Black too much central control and development.",
+          "diagramNum": null
+        },
+        {
+          "name": "Transposition to the Panov-Botvinnik",
+          "moves": "1.e4 d5 2.exd5 Nf6 3.c4 c6 4.d4 cxd5",
+          "studentSide": "w",
+          "idea": "The better way to meet 3...c6: it reaches the Panov-Botvinnik Attack of the Caro-Kann.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 26,
+          "pdfPage": 54,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "How should Black win back his pawn?",
+          "kind": "illustration",
+          "bookLine": "2...Qxd5 3.Nc3 Qa5 4.d4 Nf6 5.Nf3 Bf5",
+          "sidelines": [
+            "2...Nf6 3.d4 Nxd5 4.c4 Nb6 leads to sharp play; 4.Nf3 is a calmer approach.",
+            "After 2...Nf6, 3.Bb5+!? is interesting.",
+            "2...Nf6 3.c4 c6 4.d4 cxd5 transposes to the Panov-Botvinnik Attack."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "dxc6",
+              "note": "In the 2...Nf6 3.c4 c6 line, 4.dxc6? Nxc6 hands Black too much central control and development."
+            }
+          ],
+          "reachedBy": "1.e4 d5 2.exd5",
+          "source": null,
+          "explanation": "Black regains the pawn either with the Queen (2...Qxd5, which allows Nc3 with tempo) or with the Knight (2...Nf6, the Scandinavian, where the Knight gets chased by White's pawns). Either way the recapture costs some time, which is the opening's main drawback.",
+          "hint": "Whichever piece recaptures on d5, what will White's next moves do to it?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the main problem with Black's opening, according to the book?",
+            "options": [
+              "Black loses time recapturing on d5 with the Queen or Knight",
+              "Black cannot regain the pawn",
+              "Black's King can never castle",
+              "Black's light-squared Bishop is permanently shut in"
+            ],
+            "answer": 0,
+            "explanation": "The book notes Black skips ...e6/...c6 but loses time anyway because the Queen or Knight recapturing on d5 can be harassed."
+          }
+        }
+      ]
+    },
+    {
+      "id": "colle-opening",
+      "title": "Colle Opening",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        30,
+        31
+      ],
+      "summary": "Possibly the most popular amateur opening: 1.d4 d5 2.Nf3 Nf6 3.e3 begins with simple, solid moves and becomes aggressive once White has castled. Every piece is aimed at the e4-square so that the e3-e4 break frees the c1-bishop and creates threats against Black's king.",
+      "keyPoints": [
+        "Named after Belgian champion Edgard Colle; perhaps the most popular amateur opening.",
+        "It starts solidly with easy, to-the-point moves and intends to turn aggressive once White's King is safely castled.",
+        "After 1.d4 d5 2.Nf3 Nf6 3.e3, White aims for e3-e4 (freeing the c1-Bishop) and places his pieces on posts that control e4.",
+        "Typical: 3...e6 4.Bd3 c5 5.c3 Nc6 6.Nbd2 (the d3-Bishop and d2-Knight now eye e4) 6...Be7 7.O-O O-O, and White, now castled, is ready for the central advance.",
+        "Play might go 8.Qe2 Qc7 (Black threatens to strike first with ...e6-e5) 9.dxc5 Bxc5 10.e4: White's pieces all point at the Black King and e4-e5 is threatened.",
+        "10...Bd7? fails to 11.e5 Ng4 12.Bxh7+! Kxh7 13.Ng5+ followed by 14.Qxg4.",
+        "10...dxe4 11.Nxe4 frees White's c1-Bishop.",
+        "The subtle 10...h6! is Black's best answer to 10.e4: then 11.e5? Ng4 loses a pawn because Bxh7+ is no longer available.",
+        "The Colle is not very effective against the King's Indian Defense (1.d4 Nf6 2.Nf3 g6), so many players use it only against 1.d4 Nf6 2.Nf3 d5 and switch to the Boring Opening (3.Bf4) against ...g6."
+      ],
+      "openingLines": [
+        {
+          "name": "Basic setup",
+          "moves": "1.d4 d5 2.Nf3 Nf6 3.e3",
+          "studentSide": "w",
+          "idea": "White prepares e3-e4 to free the c1-Bishop, placing pieces to control e4.",
+          "diagramNum": null
+        },
+        {
+          "name": "Typical position",
+          "moves": "1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6 6.Nbd2 Be7 7.O-O O-O",
+          "studentSide": "w",
+          "idea": "Bishop d3 and Knight d2 aim at e4; with the King castled White is ready for the central break.",
+          "diagramNum": 27
+        },
+        {
+          "name": "10.e4 dxe4",
+          "moves": "1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6 6.Nbd2 Be7 7.O-O O-O 8.Qe2 Qc7 9.dxc5 Bxc5 10.e4 dxe4 11.Nxe4",
+          "studentSide": "w",
+          "idea": "The e4 advance frees the c1-Bishop and points White's pieces at Black's King.",
+          "diagramNum": null
+        },
+        {
+          "name": "10...Bd7? punished",
+          "moves": "1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6 6.Nbd2 Be7 7.O-O O-O 8.Qe2 Qc7 9.dxc5 Bxc5 10.e4 Bd7? 11.e5 Ng4 12.Bxh7+! Kxh7 13.Ng5+",
+          "studentSide": "w",
+          "idea": "The classic Bishop sacrifice on h7 followed by Ng5+ and Qxg4 wins for White.",
+          "diagramNum": null
+        },
+        {
+          "name": "10...h6! best",
+          "moves": "1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6 6.Nbd2 Be7 7.O-O O-O 8.Qe2 Qc7 9.dxc5 Bxc5 10.e4 h6! 11.e5? Ng4",
+          "studentSide": "b",
+          "idea": "With h7 covered, Bxh7+ no longer works, so 11.e5? simply drops a pawn.",
+          "diagramNum": null
+        },
+        {
+          "name": "Against the King's Indian: Colle",
+          "moves": "1.d4 Nf6 2.Nf3 d5",
+          "studentSide": "w",
+          "idea": "Against ...d5 many players use the Colle setup.",
+          "diagramNum": null
+        },
+        {
+          "name": "Against the King's Indian: Boring Opening",
+          "moves": "1.d4 Nf6 2.Nf3 g6 3.Bf4",
+          "studentSide": "w",
+          "idea": "The Colle is weak against ...g6, so it is often combined with the Boring Opening.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 27,
+          "pdfPage": 56,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The Colle Opening.",
+          "kind": "illustration",
+          "bookLine": "8.Qe2 Qc7 9.dxc5 Bxc5 10.e4 dxe4 11.Nxe4",
+          "sidelines": [
+            "10...Bd7? 11.e5 Ng4 12.Bxh7+! Kxh7 13.Ng5+ followed by 14.Qxg4 shows White's attacking potential.",
+            "10...h6! is Black's best answer to 10.e4; then 11.e5? Ng4 loses a pawn since Bxh7+ is no longer possible.",
+            "8...Qc7 threatens ...e6-e5, beating White to the central break."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "Bd7",
+              "note": "10...Bd7? allows 11.e5 Ng4 12.Bxh7+! Kxh7 13.Ng5+ and 14.Qxg4."
+            },
+            {
+              "san": "e5",
+              "note": "After 10...h6!, 11.e5? Ng4 drops a pawn because the Bxh7+ trick no longer works."
+            }
+          ],
+          "reachedBy": "1.d4 d5 2.Nf3 Nf6 3.e3 e6 4.Bd3 c5 5.c3 Nc6 6.Nbd2 Be7 7.O-O O-O",
+          "source": null,
+          "explanation": "White has finished a quiet development in which the d3-Bishop and d2-Knight both bear on e4. Now that the King is castled, the e3-e4 advance opens lines for White's pieces toward Black's King and frees the c1-Bishop.",
+          "hint": "Which square do White's d3-Bishop and d2-Knight have in common?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that White's d3-Bishop and d2-Knight are both aiming at.",
+            "squares": [
+              "e4"
+            ],
+            "explanation": "The book says the Bishop and Knight take aim at e4, preparing the central advance e3-e4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "czech-benoni",
+      "title": "Czech Benoni",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        32,
+        32
+      ],
+      "summary": "1.d4 Nf6 2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 Be7 creates a completely closed center with a small number of clear plans, which makes it instructive for both sides. Each side gains space and opens lines with pawn advances on the wings.",
+      "keyPoints": [
+        "Leads to closed positions that are instructive for either side.",
+        "After 5...Be7 both sides have only a few plans.",
+        "White can seek queenside space with b2-b4 or kingside space with f2-f4, though f4 can leave Black in charge of e5 after ...exf4 and ...Nb8-d7-e5.",
+        "Black tries the same ideas with ...b7-b5 or ...f7-f5.",
+        "Guiding rule: when the center is completely closed, play with your pawns on the wings to open lines and gain space.",
+        "Typical: 6.Bd3 (6.g3 followed by 7.Bg2 is also popular) 6...O-O 7.Nge2 Ne8; with a closed center, development is not very important.",
+        "After 8.O-O Black can choose 8...g6 (preparing ...f7-f5 and meeting 9.Bh6 with 9...Ng7) or 8...Bg5!, trading his bad Bishop for White's good one on c1."
+      ],
+      "openingLines": [
+        {
+          "name": "Closed center",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 Be7",
+          "studentSide": "b",
+          "idea": "A fully locked center: both sides will play on the wings with pawn advances.",
+          "diagramNum": 28
+        },
+        {
+          "name": "6.Bd3 with 8...g6",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 Be7 6.Bd3 O-O 7.Nge2 Ne8 8.O-O g6",
+          "studentSide": "b",
+          "idea": "Black prepares ...f7-f5 and can answer 9.Bh6 with 9...Ng7.",
+          "diagramNum": null
+        },
+        {
+          "name": "6.Bd3 with 8...Bg5!",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 Be7 6.Bd3 O-O 7.Nge2 Ne8 8.O-O Bg5!",
+          "studentSide": "b",
+          "idea": "Black trades his bad dark-squared Bishop for White's good one on c1.",
+          "diagramNum": null
+        },
+        {
+          "name": "6.g3",
+          "moves": "1.d4 Nf6 2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 Be7 6.g3",
+          "studentSide": "w",
+          "idea": "A popular alternative, followed by 7.Bg2.",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 28,
+          "pdfPage": 58,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The closed Czech Benoni center.",
+          "kind": "illustration",
+          "bookLine": "6.Bd3 O-O 7.Nge2 Ne8 8.O-O Bg5!",
+          "sidelines": [
+            "6.g3 followed by 7.Bg2 is also popular.",
+            "8...g6 prepares ...f7-f5 and answers 9.Bh6 with 9...Ng7.",
+            "White's f2-f4 can let Black take over e5 after ...exf4 and ...Nb8-d7-e5."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.d4 Nf6 2.c4 c5 3.d5 e5 4.Nc3 d6 5.e4 Be7",
+          "source": null,
+          "explanation": "With the center locked, both players look to the wings: White to b2-b4 or f2-f4, Black to ...b7-b5 or ...f7-f5. Development is less urgent, so Black can afford regrouping moves like ...Ne8 and ...Bg5 to trade his bad Bishop.",
+          "hint": "When no central pawn can move, where can pawn breaks still open lines?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "With the center completely closed, where should both sides use their pawns?",
+            "options": [
+              "On the wings, to gain space and open lines",
+              "In the center, to blow the position open at once",
+              "Nowhere: only piece maneuvers matter",
+              "Only on the queenside, for both sides"
+            ],
+            "answer": 0,
+            "explanation": "The book states the rule that in a fully closed center you play to open lines and gain space with your wing pawns (b4/f4 for White, ...b5/...f5 for Black)."
+          }
+        }
+      ],
+      "notes": "The book prints 'Black can chose' (typo for choose)."
+    },
+    {
+      "id": "dutch-defense",
+      "title": "Dutch Defense",
+      "part": "opening",
+      "parent": "opening-systems",
+      "bookPages": [
+        33,
+        34
+      ],
+      "summary": "1.d4 f5 announces a fight for the e4-square, with later ideas of ...e7-e5 and kingside play based on the space gained by ...f5. White answers with queenside space and the e2-e4 break, which can expose weaknesses created by ...f5. The two main systems, Leningrad and Stonewall, have characteristic weak squares: e6 and e5 respectively.",
+      "keyPoints": [
+        "1...f5 makes Black's intention clear: he fights hard for control of e4.",
+        "Other Black ideas: an eventual ...e7-e5 advance and kingside play based on the space ...f7-f5 gained there.",
+        "White counters with queenside space and/or the e2-e4 advance; the latter is critical because opening the e-file can expose central weaknesses created by ...f7-f5.",
+        "Main line 2.g3 (2.Nc3, intending an immediate e2-e4, is also interesting) 2...Nf6 3.Bg2, then Black usually chooses between two systems.",
+        "Leningrad Variation: 3...g6 4.Nf3 Bg7 5.O-O O-O 6.c4 d6, aiming for ...e7-e5.",
+        "Stonewall Variation: 3...e6 4.Nf3 d5 5.O-O Bd6 6.c4 c6 7.b3 Qe7, aiming for a firm hold on e4 and a solid center.",
+        "Leningrad drawback: e6 is weak. White can try e2-e4 (via Nc3, Qc2 and e4) so the open e-file exposes e6, or hit e6 with d4-d5 followed by Nd4.",
+        "Stonewall drawback (its Achilles heel): the hole on e5. White dominates it with Nbd2, Bb2 and Nf3-e5-d3 (freeing the f-pawn), after which f2-f3 and e2-e4 may be strong; White can also take queenside space with c4-c5 and b2-b4."
+      ],
+      "openingLines": [
+        {
+          "name": "Starting move",
+          "moves": "1.d4 f5",
+          "studentSide": "b",
+          "idea": "Black fights for e4 from the first move.",
+          "diagramNum": null
+        },
+        {
+          "name": "2.Nc3",
+          "moves": "1.d4 f5 2.Nc3",
+          "studentSide": "w",
+          "idea": "An interesting try intending an immediate e2-e4.",
+          "diagramNum": null
+        },
+        {
+          "name": "Leningrad Variation",
+          "moves": "1.d4 f5 2.g3 Nf6 3.Bg2 g6 4.Nf3 Bg7 5.O-O O-O 6.c4 d6",
+          "studentSide": "b",
+          "idea": "Black fianchettoes and prepares ...e7-e5; the e6-square can become a weakness.",
+          "diagramNum": 29
+        },
+        {
+          "name": "Stonewall Variation",
+          "moves": "1.d4 f5 2.g3 Nf6 3.Bg2 e6 4.Nf3 d5 5.O-O Bd6 6.c4 c6 7.b3 Qe7",
+          "studentSide": "b",
+          "idea": "Pawns on c6/d5/e6/f5 give Black a firm grip on e4 and a solid center, at the cost of a hole on e5 (diagram 30 shows this setup with Black also castled).",
+          "diagramNum": null
+        }
+      ],
+      "diagrams": [
+        {
+          "num": 29,
+          "pdfPage": 59,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The e6-square may become weak.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.d4 f5 2.g3 Nf6 3.Bg2 g6 4.Nf3 Bg7 5.O-O O-O 6.c4 d6",
+          "source": null,
+          "explanation": "In the Leningrad, Black's ...f5 and ...d6 leave e6 without pawn support from either side. White can exploit it with the e2-e4 break (Nc3, Qc2, e4) to open the e-file, or with d4-d5 followed by Nd4.",
+          "hint": "Which square in front of Black's e-pawn has lost its pawn protection?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that may become weak in Black's Leningrad setup.",
+            "squares": [
+              "e6"
+            ],
+            "explanation": "With Black's pawns on f5 and d6, e6 can no longer be guarded by a pawn; White targets it with e4 (open e-file) or d5 and Nd4."
+          }
+        },
+        {
+          "num": 30,
+          "pdfPage": 60,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A hole exists on e5.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The Stonewall pawns (c6, d5, e6, f5) hold e4 firmly but can never guard e5. White occupies and controls that hole with Nbd2, Bb2 and Nf3-e5, later rerouting the Knight to d3 to prepare f2-f3 and e2-e4, or gains queenside space with c4-c5 and b2-b4.",
+          "hint": "Look for a square in Black's half that none of Black's pawns can ever cover.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the hole in Black's Stonewall position.",
+            "squares": [
+              "e5"
+            ],
+            "explanation": "The book calls e5 the Stonewall's Achilles heel; White dominates it with Nbd2, Bb2 and Nf3-e5."
+          },
+          "uncertain": "The board shows Black already castled (Rf8, Kg8), which is not part of the printed Stonewall line ending 7...Qe7, so no reachedBy is given; side to move is inferred."
+        }
+      ]
+    }
+  ]
+}

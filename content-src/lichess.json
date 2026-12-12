@@ -1,0 +1,6539 @@
+{
+ "two-knights-defense": [
+  {
+   "id": "54EUC",
+   "fen": "r2qkb1r/2p2ppp/p2p2n1/1p2N3/4P1b1/1BPPB3/PP4PP/RN1QK2R b KQkq - 0 12",
+   "moves": [
+    "g4d1",
+    "b3f7",
+    "e8e7",
+    "e3g5"
+   ],
+   "rating": 1521,
+   "themes": [
+    "attackingF2F7",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0HPyk",
+   "fen": "r3k1n1/1b1p1pp1/1qnBpb2/p1P3Nr/1p6/1P2P3/P1QN1P2/4KBR1 b q - 0 19",
+   "moves": [
+    "b6d8",
+    "g5f7",
+    "c6e7",
+    "f7d8"
+   ],
+   "rating": 1575,
+   "themes": [
+    "advantage",
+    "attackingF2F7",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "2UIwv",
+   "fen": "3r1rk1/1b4p1/p4pBp/1p2qP2/2p3Q1/2Ppp1R1/PP4PP/3R3K b - - 1 26",
+   "moves": [
+    "e3e2",
+    "g6h7",
+    "g8f7",
+    "g4g7",
+    "f7e8",
+    "h7g6",
+    "f8f7",
+    "g7f7"
+   ],
+   "rating": 1635,
+   "themes": [
+    "attackingF2F7",
+    "discoveredAttack",
+    "kingsideAttack",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "5zwnj",
+   "fen": "r2qkb1r/ppp2ppp/2np4/4N3/2B3b1/2P5/PPP1QPPP/R1B2RK1 b kq - 0 8",
+   "moves": [
+    "g4e2",
+    "c4f7",
+    "e8e7",
+    "c1g5"
+   ],
+   "rating": 1693,
+   "themes": [
+    "attackingF2F7",
+    "mate",
+    "mateIn2",
+    "opening",
+    "short"
+   ]
+  },
+  {
+   "id": "2F3P4",
+   "fen": "r1b1kbnr/2q2ppp/p1pp4/4p1N1/2Q1P3/2N5/PPP2PPP/R1B1K2R b KQkq - 3 9",
+   "moves": [
+    "h7h6",
+    "g5f7",
+    "c7f7",
+    "c4c6",
+    "f7d7",
+    "c6a8"
+   ],
+   "rating": 1794,
+   "themes": [
+    "advantage",
+    "attackingF2F7",
+    "deflection",
+    "fork",
+    "long",
+    "opening"
+   ]
+  },
+  {
+   "id": "3QM67",
+   "fen": "2r1kr2/1R2np1p/4pQ2/2qpP3/1p4P1/8/6PP/5R1K b - - 2 32",
+   "moves": [
+    "f8g8",
+    "f6f7",
+    "e8d8",
+    "f7f8",
+    "g8f8",
+    "f1f8"
+   ],
+   "rating": 1909,
+   "themes": [
+    "attackingF2F7",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "58Ib5",
+   "fen": "r1b1kbnr/1pq2pp1/p3p2p/3pP1NQ/3n4/N2B4/PP3PPP/R1B2RK1 b kq - 1 11",
+   "moves": [
+    "f8a3",
+    "g5f7",
+    "c7f7",
+    "d3g6",
+    "f7g6",
+    "h5g6"
+   ],
+   "rating": 1995,
+   "themes": [
+    "attackingF2F7",
+    "crushing",
+    "long",
+    "opening",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "4b3vC",
+   "fen": "r1b1k1nr/1p3p2/pb2p3/3pP1N1/1P1p4/P2B2RP/2P1N3/2KR4 b kq - 2 23",
+   "moves": [
+    "c8d7",
+    "g5f7",
+    "e8f7",
+    "d1f1",
+    "f7e8",
+    "d3g6",
+    "e8d8",
+    "f1f8"
+   ],
+   "rating": 2125,
+   "themes": [
+    "attackingF2F7",
+    "attraction",
+    "crushing",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  }
+ ],
+ "entombed-pieces": [
+  {
+   "id": "16gTv",
+   "fen": "r4rk1/p3bppp/1pp2n2/4p3/1P6/P3PPP1/1B1qNK1P/RQ3R2 b - - 1 17",
+   "moves": [
+    "a8e8",
+    "f1d1",
+    "d2d8",
+    "d1d8"
+   ],
+   "rating": 1534,
+   "themes": [
+    "advantage",
+    "middlegame",
+    "short",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "0xTAh",
+   "fen": "5rk1/1b2ppb1/2np1npp/2p5/qpPPP3/1N3NB1/rPQ1BPPP/R4RK1 b - - 0 18",
+   "moves": [
+    "c5d4",
+    "a1a2",
+    "a4a2",
+    "f1a1",
+    "a2a1",
+    "b3a1"
+   ],
+   "rating": 1592,
+   "themes": [
+    "advantage",
+    "clearance",
+    "long",
+    "middlegame",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "11HSz",
+   "fen": "5r2/pp3qk1/2p2r1p/3p2p1/4n1Q1/4B2P/PPP1RPP1/4R1K1 w - - 10 32",
+   "moves": [
+    "f2f3",
+    "h6h5",
+    "g4g5",
+    "e4g5"
+   ],
+   "rating": 1647,
+   "themes": [
+    "crushing",
+    "middlegame",
+    "short",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "1Ck4Y",
+   "fen": "r2qkn2/pp2bp2/2p1p1p1/3pPnNr/3P1PQp/2PB3P/PP3BP1/R4RK1 w q - 8 17",
+   "moves": [
+    "g5f3",
+    "f5h6",
+    "g4h5",
+    "g6h5"
+   ],
+   "rating": 1700,
+   "themes": [
+    "advantage",
+    "master",
+    "middlegame",
+    "short",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "0V5Cw",
+   "fen": "r3r1k1/pp3ppp/2b5/8/3R4/P1BQ1PPq/1P5P/R5K1 b - - 2 22",
+   "moves": [
+    "e8e6",
+    "d4h4",
+    "h3h4",
+    "g3h4"
+   ],
+   "rating": 1770,
+   "themes": [
+    "advantage",
+    "middlegame",
+    "short",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "1GT4I",
+   "fen": "r3k2r/pp3p1p/1q2p3/5bp1/1b1Pp3/1N2n1B1/PP2N1PP/RB2QRK1 w kq - 4 18",
+   "moves": [
+    "e1f2",
+    "e3g4",
+    "f2f5",
+    "e6f5"
+   ],
+   "rating": 1864,
+   "themes": [
+    "advantage",
+    "middlegame",
+    "short",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "0B2wJ",
+   "fen": "r3k2r/pp1bq3/1bn2n1p/5pp1/5Q2/2NP1N2/PP1BBPPP/2R2RK1 w kq - 0 18",
+   "moves": [
+    "f4c4",
+    "c6a5",
+    "c3d5",
+    "a5c4",
+    "d5e7",
+    "c4d2"
+   ],
+   "rating": 1971,
+   "themes": [
+    "advantage",
+    "long",
+    "middlegame",
+    "trappedPiece"
+   ]
+  },
+  {
+   "id": "0lNSS",
+   "fen": "r1b2rk1/pp3p2/4pqpB/2pn2R1/2B3Q1/2PP4/Pb3PPP/RN4K1 w - - 2 15",
+   "moves": [
+    "h6f8",
+    "g8f8",
+    "b1d2",
+    "b2a1"
+   ],
+   "rating": 2095,
+   "themes": [
+    "advantage",
+    "middlegame",
+    "short",
+    "trappedPiece"
+   ]
+  }
+ ],
+ "passed-pawns": [
+  {
+   "id": "0Y9jh",
+   "fen": "2b1r3/p5k1/3p3p/2nB1p2/2P2R2/P1qPp1P1/4Q2P/4R1K1 w - - 6 26",
+   "moves": [
+    "e2h5",
+    "c3e1",
+    "f4f1",
+    "e1f1",
+    "g1f1",
+    "e3e2",
+    "h5e2",
+    "e8e2"
+   ],
+   "rating": 1555,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "attraction",
+    "hangingPiece",
+    "kingsideAttack",
+    "middlegame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0K32n",
+   "fen": "2k4r/1pp1bppp/p1b3n1/2p1PP2/8/2N3B1/PPP1N1PP/2K4R b - - 0 18",
+   "moves": [
+    "g6h4",
+    "f5f6",
+    "h4g2",
+    "f6e7"
+   ],
+   "rating": 1615,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "master",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0zZr0",
+   "fen": "4rbk1/1q2pp1p/2np1Pp1/Pp2P3/1P6/5QP1/7P/2R2RK1 b - - 1 28",
+   "moves": [
+    "e8c8",
+    "f6e7",
+    "b7e7",
+    "c1c6",
+    "c8c6",
+    "f3c6"
+   ],
+   "rating": 1688,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "1nVOQ",
+   "fen": "3qkb1r/2r2Rpp/2n1p3/1Q2N3/8/2P1p3/PP4PP/RN4K1 w k - 0 17",
+   "moves": [
+    "f7c7",
+    "d8d1",
+    "b5f1",
+    "e3e2",
+    "c7c8",
+    "c6d8"
+   ],
+   "rating": 1784,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "1YTJb",
+   "fen": "rnb2rk1/pp3pp1/2p1P2p/q1b3NQ/4P3/2NB3P/PPP2nP1/R1B1K2R b KQ - 0 12",
+   "moves": [
+    "h6g5",
+    "e6f7",
+    "f8f7",
+    "d3c4"
+   ],
+   "rating": 1856,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "middlegame",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "2HZRa",
+   "fen": "2kr2nr/ppp4p/2np2P1/3Pp1q1/6p1/3P2Q1/PPP1B1PP/2R2RK1 b - - 0 16",
+   "moves": [
+    "c6d4",
+    "g3g4",
+    "g5g4",
+    "e2g4",
+    "c8b8",
+    "g6g7"
+   ],
+   "rating": 1935,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "1SH9K",
+   "fen": "r1q2rk1/p1p1bppp/1p1p1P2/2nP4/8/2N2NP1/PPQ2PbP/R1B2RK1 b - - 0 14",
+   "moves": [
+    "g2f1",
+    "f6e7",
+    "f8e8",
+    "g1f1",
+    "c8h3",
+    "f1g1"
+   ],
+   "rating": 2028,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "defensiveMove",
+    "hangingPiece",
+    "intermezzo",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "2Fk6k",
+   "fen": "1q3n1k/4p1bp/3p2b1/3Q2P1/p1r5/1p2B3/PPP1N3/1KR2R2 w - - 2 27",
+   "moves": [
+    "d5c4",
+    "b3c2",
+    "c1c2",
+    "b8b2"
+   ],
+   "rating": 2141,
+   "themes": [
+    "advancedPawn",
+    "discoveredAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pin",
+    "queensideAttack",
+    "short"
+   ]
+  }
+ ],
+ "defensive-strategy": [
+  {
+   "id": "0E1wO",
+   "fen": "8/4R3/8/8/4rp2/5k1K/8/8 w - - 0 45",
+   "moves": [
+    "e7e4",
+    "f3e4",
+    "h3g2",
+    "e4e3",
+    "g2f1",
+    "e3f3"
+   ],
+   "rating": 1550,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long"
+   ]
+  },
+  {
+   "id": "02woL",
+   "fen": "6k1/Q5p1/3rb2p/8/8/2P2qN1/PP3P1P/5RK1 w - - 0 25",
+   "moves": [
+    "a7b8",
+    "g8h7",
+    "b8d6",
+    "e6h3",
+    "d6d5",
+    "f3d5"
+   ],
+   "rating": 1642,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0ArZ9",
+   "fen": "4rk2/1b3p1Q/pq2p1p1/1p1pP1P1/1Pr2P2/2P5/P3K1B1/2R2R2 b - - 0 29",
+   "moves": [
+    "e8c8",
+    "h7h8",
+    "f8e7",
+    "h8f6",
+    "e7e8",
+    "f1h1"
+   ],
+   "rating": 1753,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "05ttp",
+   "fen": "2q5/p4pk1/1p4pp/3Q1n2/8/1P2P1P1/r4P1P/3R1BK1 w - - 0 30",
+   "moves": [
+    "e3e4",
+    "c8c2",
+    "d5e5",
+    "g7h7",
+    "e5f4",
+    "c2d1"
+   ],
+   "rating": 1832,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long"
+   ]
+  },
+  {
+   "id": "05O47",
+   "fen": "3r2k1/1p3pp1/p2n3p/3Q4/1P6/P3PPP1/1B3KRq/8 b - - 4 27",
+   "moves": [
+    "d6e4",
+    "f3e4",
+    "d8d5",
+    "g2h2",
+    "d5d2",
+    "f2g1"
+   ],
+   "rating": 1911,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "endgame",
+    "hangingPiece",
+    "long"
+   ]
+  },
+  {
+   "id": "0KlJV",
+   "fen": "1Q6/1p4kp/p5p1/2pR4/2P5/P1P4P/1P3qPK/4r3 w - - 2 27",
+   "moves": [
+    "b8b7",
+    "g7h6",
+    "d5d7",
+    "f2f4",
+    "g2g3",
+    "e1e2"
+   ],
+   "rating": 1983,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long"
+   ]
+  },
+  {
+   "id": "0H6pq",
+   "fen": "1k6/5p2/1KR2r2/1P6/8/8/8/8 b - - 10 60",
+   "moves": [
+    "f6f5",
+    "c6h6",
+    "b8c8",
+    "b6c6"
+   ],
+   "rating": 2050,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "quietMove",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "09RPE",
+   "fen": "8/8/5p2/PR6/4KPP1/r6p/6k1/8 w - - 0 44",
+   "moves": [
+    "b5b2",
+    "g2g3",
+    "e4f5",
+    "a3a5"
+   ],
+   "rating": 2158,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "master",
+    "rookEndgame",
+    "short"
+   ]
+  }
+ ],
+ "castling-on-opposite-sides": [
+  {
+   "id": "02ljf",
+   "fen": "2kr2n1/pppnqp2/3p2p1/4P2r/3BNP1p/3P1Q1P/P1P3B1/R5K1 b - - 2 16",
+   "moves": [
+    "d6e5",
+    "e4d6",
+    "c7d6",
+    "f3b7"
+   ],
+   "rating": 1526,
+   "themes": [
+    "discoveredAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0ETrF",
+   "fen": "2R2r1k/5pp1/3p3p/p2Np3/4P1P1/1q1P3P/4QP2/1K3R2 w - - 0 27",
+   "moves": [
+    "b1c1",
+    "f8c8",
+    "c1d2",
+    "c8c2",
+    "d2e3",
+    "c2e2"
+   ],
+   "rating": 1579,
+   "themes": [
+    "advantage",
+    "endgame",
+    "exposedKing",
+    "hangingPiece",
+    "long",
+    "queensideAttack",
+    "skewer"
+   ]
+  },
+  {
+   "id": "0CGjf",
+   "fen": "1k1r2nr/ppp3b1/2n2p2/3q4/3N2Q1/1P2P1p1/PB1N1PP1/R4RK1 w - - 2 18",
+   "moves": [
+    "g4g7",
+    "h8h1",
+    "g1h1",
+    "d5h5",
+    "h1g1",
+    "h5h2"
+   ],
+   "rating": 1645,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "00IUW",
+   "fen": "8/Q1p1r1kp/5pp1/3P3r/4P3/2N2bPq/PPP2R1P/5RK1 w - - 3 23",
+   "moves": [
+    "a7e3",
+    "h3g3",
+    "h2g3",
+    "h5h1"
+   ],
+   "rating": 1708,
+   "themes": [
+    "clearance",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0En4r",
+   "fen": "r2q2rk/4n1pp/3b1p2/p2p1P2/1ppP2QN/2P1B2P/PP3P2/1N1K2R1 b - - 2 23",
+   "moves": [
+    "a8b8",
+    "h4g6",
+    "e7g6",
+    "f5g6",
+    "d8f8",
+    "g6h7"
+   ],
+   "rating": 1794,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "kingsideAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0DMxd",
+   "fen": "6k1/p1b4p/1pb3r1/2p2pNQ/7P/2P1q3/PP4P1/3R1RK1 w - - 1 30",
+   "moves": [
+    "g1h1",
+    "c6g2",
+    "h1g2",
+    "e3g3",
+    "g2h1",
+    "g3h2"
+   ],
+   "rating": 1876,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "master",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0EQu4",
+   "fen": "4rr1k/p1p1Nppp/1b1p4/1P6/P1q3b1/8/1BPQ1PPP/R3R1K1 b - - 0 17",
+   "moves": [
+    "g4e6",
+    "b2g7",
+    "h8g7",
+    "d2g5",
+    "g7h8",
+    "g5f6"
+   ],
+   "rating": 1984,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0FveL",
+   "fen": "r5k1/1p2q1pp/2p5/2Pp1R2/1P2p3/p1BnP1Q1/P2P2PP/6K1 b - - 0 29",
+   "moves": [
+    "a8f8",
+    "c3g7",
+    "e7g7",
+    "f5g5",
+    "g7g5",
+    "g3g5"
+   ],
+   "rating": 2124,
+   "themes": [
+    "advantage",
+    "endgame",
+    "kingsideAttack",
+    "long",
+    "master",
+    "pin",
+    "sacrifice"
+   ]
+  }
+ ],
+ "king-in-the-center": [
+  {
+   "id": "0CGG1",
+   "fen": "7b/R6P/2pk4/8/8/2r2B2/5K2/8 w - - 4 60",
+   "moves": [
+    "f2e1",
+    "c3f3",
+    "a7a8",
+    "h8c3",
+    "e1e2",
+    "f3h3"
+   ],
+   "rating": 1547,
+   "themes": [
+    "crushing",
+    "endgame",
+    "exposedKing",
+    "hangingPiece",
+    "long",
+    "master"
+   ]
+  },
+  {
+   "id": "0Wv8p",
+   "fen": "r3qb1r/1ppbk1p1/p1n2n1p/3B4/3PpP1Q/2P4P/PP4P1/RNB1R1K1 b - - 0 16",
+   "moves": [
+    "d7f5",
+    "d5e4",
+    "f5e4",
+    "e1e4",
+    "e7d7",
+    "e4e8"
+   ],
+   "rating": 1606,
+   "themes": [
+    "advantage",
+    "exposedKing",
+    "long",
+    "opening",
+    "pin",
+    "skewer"
+   ]
+  },
+  {
+   "id": "00J1t",
+   "fen": "r1qr3k/pp3pB1/1np1pb2/8/3P3P/2N2PR1/PP1Q2P1/2KR4 b - - 0 22",
+   "moves": [
+    "f6g7",
+    "d2g5",
+    "d8g8",
+    "g5h5",
+    "g7h6",
+    "h5h6"
+   ],
+   "rating": 1692,
+   "themes": [
+    "exposedKing",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0LjCH",
+   "fen": "8/6p1/2k4p/1p1rpP2/1P1p2P1/3P3P/1qP3Q1/4R1K1 w - - 2 33",
+   "moves": [
+    "e1e5",
+    "b2c1",
+    "g1f2",
+    "c1f4",
+    "f2e2",
+    "f4e5"
+   ],
+   "rating": 1764,
+   "themes": [
+    "advantage",
+    "endgame",
+    "exposedKing",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "0PbNH",
+   "fen": "6k1/pp3p2/1q2r3/1N5P/P6Q/2P3K1/1P1n2P1/R7 w - - 5 29",
+   "moves": [
+    "h4g5",
+    "e6g6",
+    "h5g6",
+    "d2e4",
+    "g3f4",
+    "e4g5"
+   ],
+   "rating": 1836,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "endgame",
+    "exposedKing",
+    "fork",
+    "long",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0WJGo",
+   "fen": "r4rk1/ppq5/2pbR1p1/6p1/3P4/2P4P/P4PP1/R2Q2K1 b - - 0 19",
+   "moves": [
+    "a8e8",
+    "e6g6",
+    "g8f7",
+    "d1h5",
+    "f7e7",
+    "g6g7",
+    "e7d8",
+    "g7c7"
+   ],
+   "rating": 1937,
+   "themes": [
+    "crushing",
+    "exposedKing",
+    "kingsideAttack",
+    "middlegame",
+    "skewer",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0ZPp8",
+   "fen": "8/7p/5p1P/4pP2/2kpP1N1/2p5/2K5/8 w - - 2 49",
+   "moves": [
+    "g4f6",
+    "d4d3",
+    "c2c1",
+    "c4b3",
+    "f6g4",
+    "d3d2",
+    "c1d1",
+    "c3c2",
+    "d1d2",
+    "b3b2",
+    "g4e5",
+    "c2c1q"
+   ],
+   "rating": 2016,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "exposedKing",
+    "knightEndgame",
+    "promotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0dxVy",
+   "fen": "8/8/2N5/8/5k2/6pp/8/6K1 w - - 0 61",
+   "moves": [
+    "c6e7",
+    "f4f3",
+    "e7d5",
+    "h3h2",
+    "g1h1",
+    "g3g2",
+    "h1h2",
+    "f3f2"
+   ],
+   "rating": 2138,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "exposedKing",
+    "knightEndgame",
+    "veryLong"
+   ]
+  }
+ ],
+ "classic-bishop-sacrifice": [
+  {
+   "id": "8IRjG",
+   "fen": "rnb2rk1/pp3ppp/2pqpn2/4N3/1B1P4/1R1B4/P1P2PPP/3QK2R b K - 3 18",
+   "moves": [
+    "d6d4",
+    "d3h7",
+    "f6h7",
+    "d1d4"
+   ],
+   "rating": 1549,
+   "themes": [
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "16roO",
+   "fen": "3r1rk1/4bppp/p4n2/1p6/1P3B2/q2BPQ2/3R1PPP/3R2K1 b - - 1 23",
+   "moves": [
+    "e7b4",
+    "d3h7",
+    "g8h7",
+    "d2d8",
+    "f8d8",
+    "d1d8"
+   ],
+   "rating": 1612,
+   "themes": [
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "5FPnl",
+   "fen": "r1bqr1k1/3n1ppp/p1p2n2/1p1PN3/3P1P2/3B4/P2N2PP/R2Q1RK1 b - - 0 13",
+   "moves": [
+    "f6d5",
+    "d3h7",
+    "g8h7",
+    "d1h5",
+    "h7g8",
+    "h5f7"
+   ],
+   "rating": 1678,
+   "themes": [
+    "advantage",
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "opening",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "789Q4",
+   "fen": "r4rk1/pppq1ppp/2n1bb2/3n2N1/3PB3/2N5/PP3PPP/R1BQR1K1 b - - 11 12",
+   "moves": [
+    "d5c3",
+    "e4h7",
+    "g8h8",
+    "d1h5"
+   ],
+   "rating": 1764,
+   "themes": [
+    "crushing",
+    "kingsideAttack",
+    "master",
+    "masterVsMaster",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "1pICu",
+   "fen": "r1b2rk1/p5pp/2p1p3/3pn3/1P6/P1NBP3/2P2qPP/R2Q1R1K b - - 4 18",
+   "moves": [
+    "f2e3",
+    "d3h7",
+    "g8h7",
+    "f1f8"
+   ],
+   "rating": 1854,
+   "themes": [
+    "advantage",
+    "deflection",
+    "kingsideAttack",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "5XVVl",
+   "fen": "7Q/2pk1pp1/p2b1q1p/8/2B5/2N2b2/PP3P1P/R1B2RK1 w - - 0 18",
+   "moves": [
+    "c3e2",
+    "d6h2",
+    "g1h2",
+    "f6h4",
+    "h2g1",
+    "h4h1"
+   ],
+   "rating": 1951,
+   "themes": [
+    "attraction",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "031WO",
+   "fen": "r1bqr1k1/pp2bpp1/2p2n1p/3p4/5Q1B/3B1N2/PPP2PPP/R3R1K1 b - - 3 14",
+   "moves": [
+    "f6h7",
+    "d3h7",
+    "g8h7",
+    "f4f7"
+   ],
+   "rating": 2032,
+   "themes": [
+    "advantage",
+    "kingsideAttack",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "7Xk6b",
+   "fen": "r1bq1rk1/1p2bppp/p3p3/3pP1P1/5P2/2NBP3/PP5P/R2Q1RK1 b - - 0 15",
+   "moves": [
+    "d5d4",
+    "d3h7",
+    "g8h7",
+    "d1h5",
+    "h7g8",
+    "f1f3"
+   ],
+   "rating": 2137,
+   "themes": [
+    "attraction",
+    "crushing",
+    "defensiveMove",
+    "kingsideAttack",
+    "long",
+    "master",
+    "middlegame",
+    "sacrifice"
+   ]
+  }
+ ],
+ "attack-against-h7": [
+  {
+   "id": "0dCAh",
+   "fen": "r1b1qr1k/pppn2bp/3p2p1/3B2B1/3pP3/3Q4/PPP2PP1/R3K1NR b KQ - 0 13",
+   "moves": [
+    "c7c6",
+    "h1h7",
+    "h8h7",
+    "d3h3",
+    "g7h6",
+    "h3h6"
+   ],
+   "rating": 1524,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "opening",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "051YJ",
+   "fen": "7k/pp2q1p1/1n2p1Bp/1b3pN1/1n1P3P/8/PP1K1PP1/1Q5R b - - 0 24",
+   "moves": [
+    "h6g5",
+    "h4g5",
+    "h8g8",
+    "h1h8",
+    "g8h8",
+    "b1h1",
+    "h8g8",
+    "h1h7",
+    "g8f8",
+    "h7h8"
+   ],
+   "rating": 1568,
+   "themes": [
+    "attraction",
+    "discoveredAttack",
+    "discoveredCheck",
+    "kingsideAttack",
+    "mate",
+    "mateIn5",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0rcYL",
+   "fen": "r4rk1/pp3pbp/2p5/3bq1pN/5p2/3B3Q/2P2PPP/RR4K1 b - - 1 22",
+   "moves": [
+    "d5e6",
+    "h5f6",
+    "g8h8",
+    "h3h7"
+   ],
+   "rating": 1620,
+   "themes": [
+    "discoveredAttack",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0Cvzc",
+   "fen": "r4rk1/1b1q2b1/p1np1NQ1/1p4N1/3P1p2/2P5/PP3PP1/R3K2R b KQ - 0 17",
+   "moves": [
+    "f8f6",
+    "h1h8",
+    "g8h8",
+    "g6h7"
+   ],
+   "rating": 1673,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pin",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0Ls7M",
+   "fen": "3r3k/4Q2p/1P3b2/5r2/2P5/4BpPq/5P1P/1R4RK w - - 3 32",
+   "moves": [
+    "e3d4",
+    "h3h2",
+    "h1h2",
+    "f5h5"
+   ],
+   "rating": 1737,
+   "themes": [
+    "attraction",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0Ms1L",
+   "fen": "2r3k1/1b2q1b1/pnp1ppQ1/7R/1P1r3B/PP6/5PPP/1BR3K1 b - - 1 27",
+   "moves": [
+    "c8d8",
+    "h5h8",
+    "g8h8",
+    "g6h7"
+   ],
+   "rating": 1811,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pin",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "07WyD",
+   "fen": "2kr3r/pp3pp1/4pn2/3pq3/6p1/3BP1P1/PP1N1P2/R2Q1RK1 w - - 1 16",
+   "moves": [
+    "g1g2",
+    "h8h2",
+    "g2h2",
+    "e5h5",
+    "h2g1",
+    "d8h8"
+   ],
+   "rating": 1926,
+   "themes": [
+    "advantage",
+    "attraction",
+    "defensiveMove",
+    "long",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0hcnG",
+   "fen": "rn4Q1/7R/4p3/3pq1pk/p7/P2P4/1PP3PP/7K b - - 7 28",
+   "moves": [
+    "h5g4",
+    "h7h4",
+    "g4h4",
+    "g8h7",
+    "h4g4",
+    "h7h3",
+    "g4f4",
+    "h3f3"
+   ],
+   "rating": 2086,
+   "themes": [
+    "attraction",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "pin",
+    "sacrifice",
+    "swallowstailMate",
+    "veryLong"
+   ]
+  }
+ ],
+ "attack-against-g7": [
+  {
+   "id": "0SSce",
+   "fen": "2b1r1k1/r2n3p/p3Nbp1/1p1p4/3P4/4B2B/P1P3PP/4RRK1 b - - 1 22",
+   "moves": [
+    "f6g7",
+    "e6g7",
+    "g8g7",
+    "e3h6",
+    "g7h6",
+    "e1e8"
+   ],
+   "rating": 1529,
+   "themes": [
+    "attraction",
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0ilD3",
+   "fen": "r2q1rk1/pp4np/2p3p1/3pQ1Nb/8/6PP/PP3P2/R3RBK1 b - - 2 21",
+   "moves": [
+    "f8f5",
+    "e5g7",
+    "g8g7",
+    "g5e6",
+    "g7f6",
+    "e6d8"
+   ],
+   "rating": 1601,
+   "themes": [
+    "advantage",
+    "attraction",
+    "fork",
+    "long",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0LZZv",
+   "fen": "1b6/p4k2/P3p3/3p1pQN/2p1qP2/4P1P1/4nK2/7R b - - 2 41",
+   "moves": [
+    "e4h1",
+    "g5g7",
+    "f7e8",
+    "h5f6",
+    "e8d8",
+    "g7d7"
+   ],
+   "rating": 1654,
+   "themes": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ]
+  },
+  {
+   "id": "0YV92",
+   "fen": "1k3r1r/bpp3q1/p2p4/P3pB2/1P2P3/2PP1QPp/4nP2/R1B2RK1 w - - 1 27",
+   "moves": [
+    "f3e2",
+    "g7g3",
+    "g1h1",
+    "g3g2"
+   ],
+   "rating": 1722,
+   "themes": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "09FCL",
+   "fen": "r4r2/p4pkp/2p3p1/4P3/Q1Bq1p2/1P1P1P1b/P4P1P/R5RK w - - 1 23",
+   "moves": [
+    "a1e1",
+    "d4f2",
+    "a4c6",
+    "h3g2",
+    "g1g2",
+    "f2e1",
+    "g2g1",
+    "e1e5"
+   ],
+   "rating": 1803,
+   "themes": [
+    "crushing",
+    "deflection",
+    "kingsideAttack",
+    "middlegame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0apY5",
+   "fen": "2r2q1k/R5pp/1p2Bp2/4nP2/8/6QP/P5PK/8 b - - 10 33",
+   "moves": [
+    "c8a8",
+    "g3g7",
+    "f8g7",
+    "a7a8"
+   ],
+   "rating": 1908,
+   "themes": [
+    "crushing",
+    "deflection",
+    "endgame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0cHPc",
+   "fen": "r2q1rk1/pb2bppp/1p2pn2/3pB1P1/3P4/3BP3/PP1N1P1P/R2QK2R b KQ - 0 12",
+   "moves": [
+    "f6d7",
+    "d3h7",
+    "g8h7",
+    "d1h5",
+    "h7g8",
+    "e5g7"
+   ],
+   "rating": 2001,
+   "themes": [
+    "attraction",
+    "crushing",
+    "kingsideAttack",
+    "long",
+    "opening",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0ZnJm",
+   "fen": "3rk2r/p1p1bppp/2p5/3bPq2/8/1P2Q2P/PBP2PP1/RN3RK1 w k - 3 16",
+   "moves": [
+    "c2c4",
+    "d5g2",
+    "g1g2",
+    "d8d3"
+   ],
+   "rating": 2129,
+   "themes": [
+    "advantage",
+    "clearance",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  }
+ ],
+ "attack-against-f7": [
+  {
+   "id": "2UpRK",
+   "fen": "r2qk1nr/ppp2ppp/2n5/2b1P3/3N2b1/1P6/PBP1PPPP/RN1QKB1R w KQkq - 1 7",
+   "moves": [
+    "d4c6",
+    "c5f2",
+    "e1f2",
+    "d8d1"
+   ],
+   "rating": 1521,
+   "themes": [
+    "advantage",
+    "attackingF2F7",
+    "deflection",
+    "opening",
+    "short"
+   ]
+  },
+  {
+   "id": "2a36p",
+   "fen": "r1bqkb1r/ppp2ppp/2p5/8/2B1n3/8/PPP2PPP/RNBQ1RK1 b kq - 1 7",
+   "moves": [
+    "e4f6",
+    "c4f7",
+    "e8e7",
+    "f1e1"
+   ],
+   "rating": 1572,
+   "themes": [
+    "attackingF2F7",
+    "crushing",
+    "opening",
+    "short"
+   ]
+  },
+  {
+   "id": "3UL9x",
+   "fen": "r2qkbnr/pb1p1pp1/1pn1p2p/2p1P1NQ/5P2/3B4/PPPP2PP/RNB1K2R b KQkq - 1 7",
+   "moves": [
+    "d8e7",
+    "g5f7",
+    "e7f7",
+    "d3g6",
+    "f7g6",
+    "h5g6"
+   ],
+   "rating": 1633,
+   "themes": [
+    "advantage",
+    "attackingF2F7",
+    "long",
+    "middlegame",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "5rgK1",
+   "fen": "6k1/ppp2p2/7p/3p4/1P1Q4/P3PNrq/2P2K2/3R1R2 w - - 4 24",
+   "moves": [
+    "d4d5",
+    "g3g2",
+    "f2e1",
+    "h3g3",
+    "f1f2",
+    "g3f2"
+   ],
+   "rating": 1693,
+   "themes": [
+    "attackingF2F7",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ]
+  },
+  {
+   "id": "2NnYF",
+   "fen": "r2qkb1r/2p1np2/p2p3p/1p1NN2n/1P2P1b1/1BPPB3/P4PP1/R2Q1RK1 b kq - 0 15",
+   "moves": [
+    "g4d1",
+    "d5f6",
+    "h5f6",
+    "b3f7"
+   ],
+   "rating": 1792,
+   "themes": [
+    "attackingF2F7",
+    "discoveredAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "1dBEk",
+   "fen": "r1bq1r2/pp4kp/3ppnp1/2n5/2PN4/P1N5/1P1Q1PPP/R3KB1R w KQ - 0 15",
+   "moves": [
+    "a1d1",
+    "f6e4",
+    "d2e3",
+    "e4f2"
+   ],
+   "rating": 1908,
+   "themes": [
+    "attackingF2F7",
+    "crushing",
+    "master",
+    "opening",
+    "short"
+   ]
+  },
+  {
+   "id": "5wkEg",
+   "fen": "3rk2r/p1pq1ppp/1nB1p3/4P3/1bP5/1PN1n3/P4QPP/R4RK1 b k - 1 17",
+   "moves": [
+    "b4c3",
+    "f2f7"
+   ],
+   "rating": 1992,
+   "themes": [
+    "attackingF2F7",
+    "master",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pin"
+   ]
+  },
+  {
+   "id": "5fmQb",
+   "fen": "r2qk2r/ppp2bpp/5p2/2bnp3/2Bn3N/3P4/PPP2PPP/RNBQR1K1 b kq - 7 11",
+   "moves": [
+    "d5b4",
+    "c4f7",
+    "e8f7",
+    "c2c3",
+    "d4c2",
+    "c3b4"
+   ],
+   "rating": 2122,
+   "themes": [
+    "advantage",
+    "attackingF2F7",
+    "fork",
+    "long",
+    "opening"
+   ]
+  }
+ ],
+ "mating-net": [
+  {
+   "id": "03AWC",
+   "fen": "2r1r1k1/1b3p1p/p2q1Bp1/3P2P1/1p2p1R1/3B3Q/PPP4P/1K6 b - - 1 23",
+   "moves": [
+    "e4d3",
+    "h3h7",
+    "g8h7",
+    "g4h4",
+    "h7g8",
+    "h4h8"
+   ],
+   "rating": 1522,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "operaMate",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0aKPm",
+   "fen": "4R3/2p3rk/1b1p1qp1/3B3p/2P5/6P1/3Q1PK1/8 b - - 3 42",
+   "moves": [
+    "f6d4",
+    "e8h8",
+    "h7h8",
+    "d2h6",
+    "g7h7",
+    "h6f8"
+   ],
+   "rating": 1586,
+   "themes": [
+    "attraction",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0X4tF",
+   "fen": "1r6/p6R/3pk3/3N4/4P1n1/2P5/P3n1PP/5R1K w - - 3 28",
+   "moves": [
+    "h7a7",
+    "g4f2",
+    "f1f2",
+    "b8b1",
+    "f2f1",
+    "b1f1"
+   ],
+   "rating": 1653,
+   "themes": [
+    "backRankMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0LLMs",
+   "fen": "r3k3/pppqbppr/2bp4/8/2N3Q1/2N5/PPP2PP1/R1B1R1K1 w q - 1 17",
+   "moves": [
+    "g4e2",
+    "h7h1",
+    "g1h1",
+    "d7h3",
+    "h1g1",
+    "h3g2"
+   ],
+   "rating": 1709,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0Cjqs",
+   "fen": "r2qk2r/1pp1b1p1/p1b1pnQ1/8/3P4/P3PN2/1P4PP/RN3RK1 b kq - 0 15",
+   "moves": [
+    "e8f8",
+    "f3g5",
+    "d8e8",
+    "g5e6",
+    "f8g8",
+    "g6g7"
+   ],
+   "rating": 1788,
+   "themes": [
+    "long",
+    "mate",
+    "mateIn3",
+    "opening"
+   ]
+  },
+  {
+   "id": "007en",
+   "fen": "rn3rk1/4pp1p/3p2pB/2q4P/3bP1b1/Pp2Q3/1P2B3/1K1R2NR w - - 0 20",
+   "moves": [
+    "e3d4",
+    "c5c2",
+    "b1a1",
+    "a8a3",
+    "b2a3",
+    "c2a2"
+   ],
+   "rating": 1862,
+   "themes": [
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "03Iup",
+   "fen": "3R2k1/1rp2pp1/p1p1q1bp/8/4p3/P1B1Q3/1PP2PPP/6K1 b - - 0 22",
+   "moves": [
+    "g8h7",
+    "d8h8",
+    "h7h8",
+    "e3h6",
+    "h8g8",
+    "h6g7"
+   ],
+   "rating": 1956,
+   "themes": [
+    "attraction",
+    "deflection",
+    "endgame",
+    "long",
+    "master",
+    "mate",
+    "mateIn3",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0eEdq",
+   "fen": "2r5/4q1p1/p2ppr1k/Pp2p1NP/1Pn1P1Q1/2P5/8/2K3RR b - - 5 30",
+   "moves": [
+    "c4e3",
+    "g5f7",
+    "e7f7",
+    "g4g6",
+    "f6g6",
+    "h5g6"
+   ],
+   "rating": 2079,
+   "themes": [
+    "clearance",
+    "discoveredAttack",
+    "discoveredCheck",
+    "exposedKing",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  }
+ ],
+ "combination": [
+  {
+   "id": "0IOqQ",
+   "fen": "r4r1k/p3Nbbp/6p1/5p2/3PpB2/2P4R/q5PP/1N2Q1K1 b - - 5 20",
+   "moves": [
+    "a8b8",
+    "h3h7",
+    "h8h7",
+    "e1h4",
+    "g7h6",
+    "h4h6"
+   ],
+   "rating": 1534,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "master",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "00eWz",
+   "fen": "4r1k1/p5bp/1q4p1/2pPrp2/1pP2N2/6PP/P4QB1/1R3RK1 w - - 2 25",
+   "moves": [
+    "f4e6",
+    "e5e6",
+    "d5e6",
+    "g7d4"
+   ],
+   "rating": 1613,
+   "themes": [
+    "advantage",
+    "clearance",
+    "master",
+    "middlegame",
+    "pin",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "00NHK",
+   "fen": "r1b2rk1/1p2b1p1/pqn1p1P1/3pP3/1P1P4/P1N1P3/6P1/R2QK2R b KQ - 0 17",
+   "moves": [
+    "c6e5",
+    "h1h8",
+    "g8h8",
+    "d1h5",
+    "h8g8",
+    "h5h7"
+   ],
+   "rating": 1675,
+   "themes": [
+    "attraction",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "09OQD",
+   "fen": "1k4rr/pp1R1p2/2p5/4p1p1/2P1Pn2/1P3PP1/P2Q2Bq/3R1K2 b - - 6 30",
+   "moves": [
+    "h2g3",
+    "d2d6",
+    "b8a8",
+    "d7d8",
+    "g8d8",
+    "d6d8",
+    "h8d8",
+    "d1d8"
+   ],
+   "rating": 1743,
+   "themes": [
+    "backRankMate",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "05kaj",
+   "fen": "r3k2r/ppp1bpp1/2npbn1p/8/7B/2PB1N2/PP1NRPPP/R5K1 b kq - 1 13",
+   "moves": [
+    "f6h5",
+    "e2e6",
+    "f7e6",
+    "d3g6",
+    "e8d7",
+    "g6h5",
+    "e7h4",
+    "f3h4"
+   ],
+   "rating": 1826,
+   "themes": [
+    "advantage",
+    "fork",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0Jr2f",
+   "fen": "1k2rr2/1pp4R/p7/3P1n2/PPP5/N7/3Qn1PP/5R1K w - - 9 33",
+   "moves": [
+    "a4a5",
+    "f5g3",
+    "h2g3",
+    "e2g3",
+    "h1h2",
+    "g3f1",
+    "h2g1",
+    "f1d2"
+   ],
+   "rating": 1924,
+   "themes": [
+    "advantage",
+    "fork",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0ARtb",
+   "fen": "r5k1/1p1nrppp/pn6/3pB2Q/2qP4/2N3R1/PP3PPP/R5K1 b - - 6 19",
+   "moves": [
+    "g7g6",
+    "h5h7",
+    "g8h7",
+    "g3h3",
+    "h7g8",
+    "h3h8"
+   ],
+   "rating": 2026,
+   "themes": [
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "operaMate",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0Bsf6",
+   "fen": "r4rk1/pp3ppp/5b2/3qB3/3P4/5PQB/bP5P/K2R2R1 b - - 1 23",
+   "moves": [
+    "a2b3",
+    "g3g7",
+    "f6g7",
+    "g1g7",
+    "g8h8",
+    "g7g8",
+    "h8g8",
+    "d1g1"
+   ],
+   "rating": 2143,
+   "themes": [
+    "attraction",
+    "discoveredCheck",
+    "doubleCheck",
+    "kingsideAttack",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "veryLong"
+   ]
+  }
+ ],
+ "sacrifice": [
+  {
+   "id": "063io",
+   "fen": "2br2k1/ppq1rppp/3p4/2pP4/2P5/1P1P2PP/P3RQBK/5R2 b - - 2 23",
+   "moves": [
+    "d8e8",
+    "f2f7",
+    "e7f7",
+    "e2e8",
+    "f7f8",
+    "f1f8"
+   ],
+   "rating": 1534,
+   "themes": [
+    "deflection",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "08pDX",
+   "fen": "5rk1/1Q3ppp/p7/7n/4p3/KBP1q2P/P7/3R4 b - - 1 35",
+   "moves": [
+    "h5f6",
+    "b7f7",
+    "f8f7",
+    "d1d8",
+    "f6e8",
+    "d8e8"
+   ],
+   "rating": 1601,
+   "themes": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0BTcc",
+   "fen": "5rk1/pp2bqp1/3p4/2p1pP2/2P2nQ1/1P1P3P/P5BK/2B3R1 b - - 4 29",
+   "moves": [
+    "f7f5",
+    "g2d5",
+    "f4d5",
+    "g4g7"
+   ],
+   "rating": 1665,
+   "themes": [
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "047oD",
+   "fen": "r3k2r/pppb1ppp/2n1pn2/8/QbPPq3/2N1B3/PP2NPPP/R3KB1R w KQkq - 9 9",
+   "moves": [
+    "a2a3",
+    "c6d4",
+    "a4b4",
+    "d4c2",
+    "e1d2",
+    "c2b4",
+    "c3e4",
+    "f6e4"
+   ],
+   "rating": 1727,
+   "themes": [
+    "advantage",
+    "fork",
+    "middlegame",
+    "pin",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "00ldC",
+   "fen": "3r1r2/pp3pk1/2p1pRp1/6Qp/2P5/P7/1q4PP/5R1K b - - 1 31",
+   "moves": [
+    "d8d2",
+    "f6g6",
+    "f7g6",
+    "g5e7",
+    "g7h6",
+    "e7f8",
+    "b2g7",
+    "f8f4",
+    "h6h7",
+    "f4d2"
+   ],
+   "rating": 1821,
+   "themes": [
+    "advantage",
+    "clearance",
+    "deflection",
+    "endgame",
+    "fork",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "06lCK",
+   "fen": "6K1/1R6/3pk1P1/4pnnP/8/8/8/8 b - - 8 58",
+   "moves": [
+    "f5e7",
+    "b7e7",
+    "e6e7",
+    "h5h6",
+    "e7f6",
+    "h6h7",
+    "f6g6",
+    "h7h8q"
+   ],
+   "rating": 1899,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "promotion",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "04tY2",
+   "fen": "6k1/8/5B2/2p5/2r3P1/7P/p1b2K2/2R5 w - - 0 38",
+   "moves": [
+    "g4g5",
+    "c4f4",
+    "f2e3",
+    "f4f6",
+    "g5f6",
+    "c2b1"
+   ],
+   "rating": 2005,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "038oE",
+   "fen": "2rn1rk1/5pp1/3b1q1p/1p3P1Q/pP1pB2P/3P4/1BP2P2/2KR2R1 b - - 0 24",
+   "moves": [
+    "d6b4",
+    "g1g7",
+    "g8g7",
+    "d1g1",
+    "g7h7",
+    "b2d4"
+   ],
+   "rating": 2132,
+   "themes": [
+    "attraction",
+    "crushing",
+    "kingsideAttack",
+    "long",
+    "middlegame",
+    "sacrifice"
+   ]
+  }
+ ],
+ "tactical-vision": [
+  {
+   "id": "0D62O",
+   "fen": "r1r3k1/1p3p1p/4pBp1/pq6/1bR4Q/4P2P/P4PP1/5RK1 w - - 4 22",
+   "moves": [
+    "h4h7",
+    "g8h7",
+    "c4h4",
+    "b5h5",
+    "h4h5",
+    "g6h5"
+   ],
+   "rating": 1528,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0RsEt",
+   "fen": "5rk1/3b2pp/R1pq3r/P2p4/3P4/6P1/7P/3QRBK1 b - - 0 26",
+   "moves": [
+    "h6h2",
+    "g1h2",
+    "d6h6",
+    "h2g1"
+   ],
+   "rating": 1591,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0Uctn",
+   "fen": "4rrk1/1b4p1/2p1qnQp/p2pPp2/N1pP1P2/P3R2P/1PB3P1/1R4K1 w - - 6 25",
+   "moves": [
+    "e5f6",
+    "e6e3",
+    "g1h1",
+    "f8f6"
+   ],
+   "rating": 1658,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "intermezzo",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0THBB",
+   "fen": "b7/n4ppk/7p/1Bb1pPq1/P1N1n3/4B2P/1P2Q1P1/2R3K1 w - - 7 32",
+   "moves": [
+    "e3c5",
+    "g5c1",
+    "e2f1",
+    "c1f1"
+   ],
+   "rating": 1731,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "kingsideAttack",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0XEM4",
+   "fen": "r6r/1p3pkB/p5p1/3pPbN1/3q2PQ/P7/1P5P/R4R1K w - - 1 23",
+   "moves": [
+    "g5e6",
+    "f5e6",
+    "h4f6",
+    "g7h7"
+   ],
+   "rating": 1812,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0NmRM",
+   "fen": "rn1q1rk1/pp3ppp/3b4/3p4/6b1/2PB1N2/PP3PPP/R1BQ1R1K w - - 2 12",
+   "moves": [
+    "d3h7",
+    "g8h7",
+    "f3g5",
+    "d8g5",
+    "c1g5",
+    "g4d1"
+   ],
+   "rating": 1916,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "long",
+    "opening"
+   ]
+  },
+  {
+   "id": "04gZJ",
+   "fen": "8/8/1n6/4P3/pNk3K1/6P1/1P6/8 w - - 3 66",
+   "moves": [
+    "e5e6",
+    "c4b4",
+    "e6e7",
+    "b6d5"
+   ],
+   "rating": 1991,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "knightEndgame",
+    "master",
+    "short"
+   ]
+  },
+  {
+   "id": "073LS",
+   "fen": "R4bk1/8/6P1/1pr2N2/5K2/p7/8/8 b - - 6 47",
+   "moves": [
+    "c5f5",
+    "f4f5",
+    "b5b4",
+    "f5f6",
+    "a3a2",
+    "a8a2"
+   ],
+   "rating": 2107,
+   "themes": [
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "long",
+    "master"
+   ]
+  }
+ ],
+ "double-attack": [
+  {
+   "id": "0N3LV",
+   "fen": "2rq2k1/p3r1pp/1p3p2/3p4/2PQn3/5N2/P1P2PPP/3R1RK1 b - - 1 19",
+   "moves": [
+    "c8c4",
+    "d4c4",
+    "d5c4",
+    "d1d8"
+   ],
+   "rating": 1532,
+   "themes": [
+    "advantage",
+    "discoveredAttack",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0HgKt",
+   "fen": "rn1q4/pp3ppk/2p4P/3pr3/2P3P1/2P1PQ2/P4P2/R3K2R b KQ - 0 17",
+   "moves": [
+    "d8f6",
+    "h6g7",
+    "h7g7",
+    "h1h7",
+    "g7h7",
+    "f3f6"
+   ],
+   "rating": 1586,
+   "themes": [
+    "advancedPawn",
+    "attraction",
+    "crushing",
+    "deflection",
+    "discoveredAttack",
+    "discoveredCheck",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "02Inh",
+   "fen": "3rkb1r/pb2pppp/5q2/3N4/8/3Q1P2/PPP3PP/2KR1B1R b k - 0 13",
+   "moves": [
+    "b7d5",
+    "d3b5",
+    "d5c6",
+    "d1d8",
+    "e8d8",
+    "b5b8"
+   ],
+   "rating": 1645,
+   "themes": [
+    "attraction",
+    "crushing",
+    "discoveredAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0Feb3",
+   "fen": "r2q1rk1/pbp2ppp/1pn1p3/1BPp4/3PnB2/4PN2/PPQ2PPP/R3K2R b KQ - 4 12",
+   "moves": [
+    "a7a6",
+    "b5c6",
+    "b7c6",
+    "c5b6",
+    "c7b6",
+    "c2c6"
+   ],
+   "rating": 1713,
+   "themes": [
+    "crushing",
+    "discoveredAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0Kx6o",
+   "fen": "r3nrk1/2qb1pp1/4p2p/3p3Q/3B4/P1PB4/2P2PPP/R4RK1 w - - 0 18",
+   "moves": [
+    "h5g4",
+    "e6e5",
+    "d4e5",
+    "d7g4",
+    "e5c7",
+    "e8c7"
+   ],
+   "rating": 1788,
+   "themes": [
+    "advantage",
+    "discoveredAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "03Oqv",
+   "fen": "r2qkn1R/p4pp1/2n1p3/1N1p2P1/1ppPPN2/5P2/PPPQ4/2K5 b q - 0 19",
+   "moves": [
+    "d8g5",
+    "h8f8",
+    "e8f8",
+    "f4e6",
+    "f7e6",
+    "d2g5"
+   ],
+   "rating": 1881,
+   "themes": [
+    "attraction",
+    "crushing",
+    "discoveredAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0I4b4",
+   "fen": "r5k1/p1p3p1/1p1pp1rp/2P5/1P1Pbq2/P1Q3BP/5PP1/R4RK1 w - - 0 22",
+   "moves": [
+    "g3f4",
+    "g6g2",
+    "g1h1",
+    "g2f2",
+    "h1g1",
+    "f2g2"
+   ],
+   "rating": 1995,
+   "themes": [
+    "advantage",
+    "deflection",
+    "discoveredAttack",
+    "discoveredCheck",
+    "kingsideAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0UJGb",
+   "fen": "3r2k1/qBp2pp1/Pn1Pn2p/1Q2P3/8/8/1R2N1PP/5K2 w - - 1 32",
+   "moves": [
+    "d6c7",
+    "d8d1",
+    "f1f2",
+    "b6d5"
+   ],
+   "rating": 2122,
+   "themes": [
+    "crushing",
+    "discoveredAttack",
+    "discoveredCheck",
+    "middlegame",
+    "short"
+   ]
+  }
+ ],
+ "fork": [
+  {
+   "id": "0B0Ch",
+   "fen": "1k2r3/1p2bp2/pP4p1/n6p/N3nP1P/P2BP3/Kr3P2/3RR3 w - - 0 27",
+   "moves": [
+    "a4b2",
+    "e4c3",
+    "a2a1",
+    "a5b3"
+   ],
+   "rating": 1526,
+   "themes": [
+    "fork",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "02obx",
+   "fen": "rnbqk2r/p1p1ppbp/1p1p1np1/8/3P1B2/2P1PN2/PP1N1PPP/R2QKB1R b KQkq - 1 6",
+   "moves": [
+    "c8a6",
+    "f1a6",
+    "b8a6",
+    "d1a4",
+    "d8d7",
+    "a4a6"
+   ],
+   "rating": 1579,
+   "themes": [
+    "crushing",
+    "fork",
+    "long",
+    "opening"
+   ]
+  },
+  {
+   "id": "0BGf9",
+   "fen": "r3kb1r/1p5p/2n1qp2/3ppN2/p5Q1/P2PP3/1B1N1P1P/1R2K3 b kq - 3 24",
+   "moves": [
+    "h8g8",
+    "f5g7",
+    "g8g7",
+    "g4e6"
+   ],
+   "rating": 1635,
+   "themes": [
+    "crushing",
+    "discoveredAttack",
+    "fork",
+    "master",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "05Bk8",
+   "fen": "3q2rk/p7/2pP3b/5Q2/4N2P/8/PPP3P1/4R2K w - - 1 26",
+   "moves": [
+    "d6d7",
+    "d8h4",
+    "h1g1",
+    "h4e1",
+    "g1h2",
+    "e1h4"
+   ],
+   "rating": 1692,
+   "themes": [
+    "crushing",
+    "endgame",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "0CiUa",
+   "fen": "b7/p6R/4p3/2P1kp2/4P2p/2R2K2/r5PP/8 w - - 1 36",
+   "moves": [
+    "f3e3",
+    "f5f4",
+    "e3d3",
+    "a8e4",
+    "d3c4",
+    "e4h7"
+   ],
+   "rating": 1772,
+   "themes": [
+    "crushing",
+    "endgame",
+    "fork",
+    "long"
+   ]
+  },
+  {
+   "id": "09zS2",
+   "fen": "r1bqk2r/1p2bppp/p1nppn2/8/3NP3/P1N5/1PP1BPPP/R1BQ1RK1 w kq - 1 9",
+   "moves": [
+    "c1f4",
+    "c6d4",
+    "d1d4",
+    "e6e5",
+    "f4e5",
+    "d6e5"
+   ],
+   "rating": 1886,
+   "themes": [
+    "advantage",
+    "fork",
+    "long",
+    "opening"
+   ]
+  },
+  {
+   "id": "05mps",
+   "fen": "r5k1/1pp2q2/pb2rp2/nP2p1Bp/P3R3/2Pn1NP1/Q2N1PKP/3R4 b - - 0 23",
+   "moves": [
+    "f6g5",
+    "f3g5",
+    "f7f2",
+    "g2h1"
+   ],
+   "rating": 1996,
+   "themes": [
+    "advantage",
+    "fork",
+    "middlegame",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "00mF3",
+   "fen": "1r6/6k1/b2p1p2/2qP1Pp1/1pP1P1P1/3Q4/3BK3/7R w - - 4 38",
+   "moves": [
+    "d3h3",
+    "c5c4",
+    "e2f2",
+    "c4e2",
+    "f2g1",
+    "e2d1"
+   ],
+   "rating": 2128,
+   "themes": [
+    "crushing",
+    "endgame",
+    "exposedKing",
+    "fork",
+    "long"
+   ]
+  }
+ ],
+ "pins-and-skewers": [
+  {
+   "id": "07HDk",
+   "fen": "r1bq1rk1/pp2p2p/2n2bpB/3p4/3P4/3B1N2/PPQ2PPP/R4RK1 b - - 3 13",
+   "moves": [
+    "f8f7",
+    "d3g6",
+    "h7g6",
+    "c2g6",
+    "f7g7",
+    "h6g7",
+    "f6g7",
+    "f3g5"
+   ],
+   "rating": 1555,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "kingsideAttack",
+    "middlegame",
+    "pin",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "04972",
+   "fen": "rn1qk2r/pbp2ppp/1p1ppn2/3P4/5P2/2B2N2/PPP1Q1PP/2KR1B1R b kq - 2 10",
+   "moves": [
+    "b7d5",
+    "c3f6",
+    "d8f6",
+    "d1d5"
+   ],
+   "rating": 1606,
+   "themes": [
+    "advantage",
+    "intermezzo",
+    "opening",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "03xhx",
+   "fen": "2k1q1rr/p1p1n3/1p2p2b/P2bN1np/1P1P1p2/2P2P2/3N1BPP/1R1QRBK1 w - - 1 24",
+   "moves": [
+    "a5b6",
+    "g5h3",
+    "g1h1",
+    "h3f2"
+   ],
+   "rating": 1666,
+   "themes": [
+    "advantage",
+    "deflection",
+    "kingsideAttack",
+    "middlegame",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "07dRY",
+   "fen": "r4rk1/1pp3p1/p1n1q2p/3p4/3P1p1N/2P1P3/PPQ1KP2/6RR w - - 0 20",
+   "moves": [
+    "g1g7",
+    "g8g7",
+    "h1g1",
+    "g7f7",
+    "c2h7",
+    "f7e8"
+   ],
+   "rating": 1736,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "long",
+    "middlegame",
+    "pin"
+   ]
+  },
+  {
+   "id": "0DSUI",
+   "fen": "r7/4Npbk/5n1p/4pNpP/4P3/4BP2/1p4r1/1K1R3R w - - 3 30",
+   "moves": [
+    "d1d2",
+    "g2d2",
+    "e3d2",
+    "a8a1",
+    "b1b2",
+    "a1h1"
+   ],
+   "rating": 1816,
+   "themes": [
+    "crushing",
+    "exposedKing",
+    "long",
+    "middlegame",
+    "skewer"
+   ]
+  },
+  {
+   "id": "0G8Si",
+   "fen": "2r2b1r/pp1k1ppp/3p4/q2P4/3Qn3/2N5/PP3PPP/R1B1K2R w KQ - 0 14",
+   "moves": [
+    "d4e4",
+    "c8e8",
+    "e4e8",
+    "d7e8"
+   ],
+   "rating": 1916,
+   "themes": [
+    "advantage",
+    "middlegame",
+    "pin",
+    "short"
+   ]
+  },
+  {
+   "id": "06XtR",
+   "fen": "1r6/3q1k2/3P3p/3R1P2/8/1pQ2KP1/6P1/8 w - - 8 52",
+   "moves": [
+    "c3b2",
+    "d7c6",
+    "b2e5",
+    "b8e8",
+    "e5d4",
+    "b3b2"
+   ],
+   "rating": 2012,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "long",
+    "pin"
+   ]
+  },
+  {
+   "id": "08j1w",
+   "fen": "7k/6pp/2N5/5BP1/7n/q6Q/5R2/4r2K w - - 2 40",
+   "moves": [
+    "h1h2",
+    "a3d6",
+    "h3g3",
+    "e1h1",
+    "h2h1",
+    "d6g3",
+    "f2a2",
+    "g3f3"
+   ],
+   "rating": 2102,
+   "themes": [
+    "crushing",
+    "deflection",
+    "exposedKing",
+    "fork",
+    "master",
+    "middlegame",
+    "pin",
+    "veryLong"
+   ]
+  }
+ ],
+ "decoy": [
+  {
+   "id": "08WpJ",
+   "fen": "3r2r1/7p/pq1kpQ2/1p1b4/6P1/2P2P2/PP1R3P/R6K b - - 1 29",
+   "moves": [
+    "d8f8",
+    "d2d5",
+    "d6d5",
+    "a1d1",
+    "d5c6",
+    "f6e6"
+   ],
+   "rating": 1532,
+   "themes": [
+    "advantage",
+    "attraction",
+    "deflection",
+    "long",
+    "middlegame",
+    "pin",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "02GG8",
+   "fen": "4r3/K1B4R/2kP2p1/P7/8/r5P1/7P/8 w - - 3 41",
+   "moves": [
+    "a5a6",
+    "a3a6",
+    "a7a6",
+    "e8a8"
+   ],
+   "rating": 1590,
+   "themes": [
+    "attraction",
+    "endgame",
+    "master",
+    "mate",
+    "mateIn2",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0Mx6X",
+   "fen": "1k6/8/1p1R1N2/p1pPp3/1qP1PpB1/3K4/8/8 b - - 0 52",
+   "moves": [
+    "a5a4",
+    "d6b6",
+    "b4b6",
+    "f6d7",
+    "b8b7",
+    "d7b6"
+   ],
+   "rating": 1657,
+   "themes": [
+    "attraction",
+    "crushing",
+    "endgame",
+    "exposedKing",
+    "fork",
+    "long",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0J7JM",
+   "fen": "4Q3/5npk/p6p/8/P2B2q1/4PpP1/1P3P1r/3R2K1 w - - 0 38",
+   "moves": [
+    "e8f7",
+    "h2h1",
+    "g1h1",
+    "g4h3",
+    "h1g1",
+    "h3g2"
+   ],
+   "rating": 1723,
+   "themes": [
+    "attraction",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0P7Ce",
+   "fen": "r7/pp1k1p2/3p2p1/4p2q/4n3/8/P1P1N1P1/R2Q1KB1 w - - 4 21",
+   "moves": [
+    "d1d5",
+    "h5e2",
+    "f1e2",
+    "e4c3",
+    "e2d2",
+    "c3d5"
+   ],
+   "rating": 1778,
+   "themes": [
+    "attraction",
+    "crushing",
+    "fork",
+    "long",
+    "master",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0DsHr",
+   "fen": "r4k1r/pp1Q1ppp/2n1p3/q1P1Pb2/2P5/2b1BB2/PP4PP/2KR2NR w - - 1 15",
+   "moves": [
+    "f3c6",
+    "c3b2",
+    "c1b2",
+    "a5b4",
+    "b2a1",
+    "b4c3"
+   ],
+   "rating": 1868,
+   "themes": [
+    "attraction",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0P79x",
+   "fen": "r2q1rk1/ppp3pp/4p3/2n1b3/4P3/1B6/PP1B1PPP/1R1QR1K1 w - - 0 15",
+   "moves": [
+    "d2b4",
+    "e5h2",
+    "g1h2",
+    "d8h4",
+    "h2g1",
+    "h4f2"
+   ],
+   "rating": 1976,
+   "themes": [
+    "advantage",
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0J3rf",
+   "fen": "5rk1/pb3q1p/4p1p1/2Qr4/N2p4/1P1P4/P1P2PPP/R4RK1 w - - 1 22",
+   "moves": [
+    "c5a7",
+    "d5g5",
+    "f2f3",
+    "g5g2",
+    "g1g2",
+    "b7f3"
+   ],
+   "rating": 2098,
+   "themes": [
+    "advantage",
+    "attraction",
+    "kingsideAttack",
+    "long",
+    "middlegame",
+    "sacrifice"
+   ]
+  }
+ ],
+ "deflection": [
+  {
+   "id": "01aAR",
+   "fen": "4k3/R3P3/1p3Kpp/2p5/2P5/1r6/4p1P1/8 b - - 2 37",
+   "moves": [
+    "b3e3",
+    "a7a8",
+    "e8d7",
+    "a8d8",
+    "d7c7",
+    "e7e8q",
+    "e3e8",
+    "d8e8"
+   ],
+   "rating": 1534,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "deflection",
+    "endgame",
+    "exposedKing",
+    "promotion",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "08ubk",
+   "fen": "3r1rk1/Q4ppp/4p3/8/8/3q3P/6P1/3R1R1K b - - 3 24",
+   "moves": [
+    "d3e2",
+    "a7f7",
+    "f8f7",
+    "d1d8",
+    "f7f8",
+    "f1f8"
+   ],
+   "rating": 1584,
+   "themes": [
+    "deflection",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "03PgX",
+   "fen": "4r2k/p4pr1/2p2Q1p/8/3P4/2P2P2/P3KP1q/R3R3 w - - 3 24",
+   "moves": [
+    "e2d2",
+    "h2f2",
+    "d2d3",
+    "e8e1",
+    "a1e1",
+    "f2e1",
+    "f6h6",
+    "h8g8"
+   ],
+   "rating": 1647,
+   "themes": [
+    "crushing",
+    "deflection",
+    "endgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0R2FB",
+   "fen": "r6r/1p2kp1p/p4bp1/4p3/3pP3/P2q2PQ/1P3P1P/2R2RK1 b - - 1 20",
+   "moves": [
+    "d3e4",
+    "c1c7",
+    "e7f8",
+    "h3d7",
+    "f8g7",
+    "d7f7",
+    "g7h6",
+    "f7f6"
+   ],
+   "rating": 1722,
+   "themes": [
+    "advantage",
+    "deflection",
+    "middlegame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0Gq07",
+   "fen": "8/p1p2kp1/B7/3nP2P/3P4/P1pK2Bb/8/8 w - - 0 39",
+   "moves": [
+    "a6c4",
+    "h3f1",
+    "d3c2",
+    "f1c4"
+   ],
+   "rating": 1802,
+   "themes": [
+    "crushing",
+    "deflection",
+    "endgame",
+    "master",
+    "short",
+    "skewer"
+   ]
+  },
+  {
+   "id": "0Kdtf",
+   "fen": "1q3rk1/1p3pp1/2p1p2p/3P1b2/1PP2n1P/5P2/3Q4/B4BRK b - - 0 28",
+   "moves": [
+    "e6e5",
+    "d2f4",
+    "e5f4",
+    "g1g7",
+    "g8h8",
+    "g7f7",
+    "h8g8",
+    "f7g7"
+   ],
+   "rating": 1884,
+   "themes": [
+    "crushing",
+    "deflection",
+    "discoveredAttack",
+    "discoveredCheck",
+    "kingsideAttack",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0P1vH",
+   "fen": "5k2/1br3p1/4p1R1/3pqp2/1pp5/4P3/PPB5/1K5Q b - - 0 32",
+   "moves": [
+    "e5e3",
+    "h1h8",
+    "f8e7",
+    "g6g7",
+    "e7d6",
+    "h8d8",
+    "d6e5",
+    "d8c7"
+   ],
+   "rating": 1959,
+   "themes": [
+    "crushing",
+    "deflection",
+    "endgame",
+    "interference",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0YCer",
+   "fen": "2b2r2/5pkp/P5p1/2pq4/8/3B1P2/P2Q2PP/1r2R1K1 w - - 0 28",
+   "moves": [
+    "e1b1",
+    "d5d4",
+    "d2f2",
+    "d4d3"
+   ],
+   "rating": 2091,
+   "themes": [
+    "advantage",
+    "deflection",
+    "endgame",
+    "short"
+   ]
+  }
+ ],
+ "clearance-sacrifice": [
+  {
+   "id": "16FrN",
+   "fen": "r3k1r1/p1p1np1p/1p2p3/4R3/3P4/2N1P3/PP2QPq1/R1B1K3 w Qq - 2 17",
+   "moves": [
+    "c1d2",
+    "g2h1",
+    "e2f1",
+    "g8g1",
+    "e1e2",
+    "g1f1"
+   ],
+   "rating": 1534,
+   "themes": [
+    "advantage",
+    "clearance",
+    "long",
+    "middlegame",
+    "pin"
+   ]
+  },
+  {
+   "id": "0YPSB",
+   "fen": "5r1k/p5pp/1pR5/3Q4/3P4/2P3N1/P1Pq1r1P/R5K1 w - - 1 23",
+   "moves": [
+    "a1f1",
+    "f2f1",
+    "g3f1",
+    "d2f2",
+    "g1h1",
+    "f2f1"
+   ],
+   "rating": 1599,
+   "themes": [
+    "clearance",
+    "deflection",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0rt6d",
+   "fen": "r3qk2/pp5B/2pbbr2/3p4/3P2p1/3QP1P1/PP3PPR/2KR4 b - - 4 21",
+   "moves": [
+    "f6f2",
+    "h7g6",
+    "e8d8",
+    "h2h8",
+    "f8e7",
+    "h8d8"
+   ],
+   "rating": 1681,
+   "themes": [
+    "advantage",
+    "clearance",
+    "exposedKing",
+    "long",
+    "middlegame",
+    "skewer"
+   ]
+  },
+  {
+   "id": "0x3jy",
+   "fen": "2r2k1r/p2q1p2/3b4/1p1P3p/3BQPp1/1B6/PP4PP/R5K1 b - - 2 24",
+   "moves": [
+    "d6c5",
+    "d4c5",
+    "c8c5",
+    "e4d4",
+    "h8h6",
+    "d4c5"
+   ],
+   "rating": 1756,
+   "themes": [
+    "attraction",
+    "clearance",
+    "crushing",
+    "fork",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0kWUa",
+   "fen": "r2k3r/4nqQ1/P3p2p/pB1bPp2/Pb1N1P2/4B3/6PP/2R2RK1 b - - 0 24",
+   "moves": [
+    "f7g7",
+    "d4e6",
+    "d5e6",
+    "e3b6"
+   ],
+   "rating": 1834,
+   "themes": [
+    "clearance",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "morphysMate",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0abW9",
+   "fen": "2r2k1r/p4p2/1p2bR2/2q1P2p/2P4Q/P1BB4/6PP/5K2 b - - 2 29",
+   "moves": [
+    "a7a5",
+    "f6e6",
+    "f7e6",
+    "h4f6",
+    "f8e8",
+    "f6h8"
+   ],
+   "rating": 1924,
+   "themes": [
+    "advantage",
+    "clearance",
+    "fork",
+    "long",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "1HUWW",
+   "fen": "r1b1r1k1/pp1nqp2/4P1pp/2p5/2P3n1/3Q1N2/PPB2PPP/R3R1K1 b - - 0 18",
+   "moves": [
+    "d7b6",
+    "e6f7",
+    "e7f7",
+    "e1e8",
+    "f7e8",
+    "a1e1"
+   ],
+   "rating": 2016,
+   "themes": [
+    "advancedPawn",
+    "clearance",
+    "crushing",
+    "discoveredAttack",
+    "kingsideAttack",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0BAXi",
+   "fen": "5r1k/1Q6/p2pB1pp/3Pp3/3pP3/3P2PP/PP4RK/5qb1 w - - 3 30",
+   "moves": [
+    "h2h1",
+    "g1f2",
+    "h1h2",
+    "f2g3",
+    "g2g3",
+    "f8f2",
+    "g3g2",
+    "f2g2"
+   ],
+   "rating": 2126,
+   "themes": [
+    "clearance",
+    "discoveredAttack",
+    "discoveredCheck",
+    "endgame",
+    "exposedKing",
+    "kingsideAttack",
+    "mate",
+    "mateIn4",
+    "sacrifice",
+    "veryLong"
+   ]
+  }
+ ],
+ "x-rays": [
+  {
+   "id": "0BHVV",
+   "fen": "r5k1/p1p2pq1/2p4p/3b1N2/3p1Q2/1PbPp1P1/P1P1P2P/1R4K1 b - - 0 24",
+   "moves": [
+    "g7g5",
+    "f5h6",
+    "g5h6",
+    "f4h6"
+   ],
+   "rating": 1520,
+   "themes": [
+    "crushing",
+    "kingsideAttack",
+    "middlegame",
+    "short",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "4JXO7",
+   "fen": "4rr2/pp4k1/3p1pP1/2p4n/3Bq2P/2Q5/PPP5/2K1R1R1 b - - 1 28",
+   "moves": [
+    "c5d4",
+    "c3c7",
+    "e8e7",
+    "c7e7",
+    "e4e7",
+    "e1e7"
+   ],
+   "rating": 1584,
+   "themes": [
+    "advantage",
+    "long",
+    "middlegame",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "50Tx3",
+   "fen": "4r2k/p3r1pp/1p3p1n/2p2PNQ/P7/1P1P3P/1qP1R1P1/4R1K1 b - - 4 34",
+   "moves": [
+    "e7e2",
+    "h5e8",
+    "e2e8",
+    "e1e8",
+    "h6g8",
+    "g5f7"
+   ],
+   "rating": 1636,
+   "themes": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "smotheredMate",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "5cejw",
+   "fen": "R5k1/2p3pp/5pb1/8/1Q2r3/B7/P1r1qPPP/5RK1 b - - 1 25",
+   "moves": [
+    "e4e8",
+    "b4f8",
+    "e8f8",
+    "a8f8"
+   ],
+   "rating": 1708,
+   "themes": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "operaMate",
+    "sacrifice",
+    "short",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "2ukBF",
+   "fen": "3r3k/p5pp/3p3q/7r/3Q4/1BP2bP1/PP1R2P1/4R1K1 w - - 0 28",
+   "moves": [
+    "d4d6",
+    "h5h1",
+    "g1f2",
+    "h6d2",
+    "d6d2",
+    "d8d2"
+   ],
+   "rating": 1791,
+   "themes": [
+    "advantage",
+    "long",
+    "middlegame",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "3smcA",
+   "fen": "5rk1/Qp4pp/4p1q1/3pP3/1PpP1b2/2P4R/5RPP/6K1 w - - 0 30",
+   "moves": [
+    "h3f3",
+    "g6b1",
+    "f2f1",
+    "f4e3",
+    "g1h1",
+    "b1f1",
+    "f3f1",
+    "f8f1"
+   ],
+   "rating": 1871,
+   "themes": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "veryLong",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "6G7Kq",
+   "fen": "1k1r4/pp4pp/3pQn2/4n1q1/8/2N5/PP2RPPP/3R2K1 w - - 3 20",
+   "moves": [
+    "d1d6",
+    "g5c1",
+    "c3d1",
+    "c1d1",
+    "d6d1",
+    "d8d1",
+    "e2e1",
+    "d1e1"
+   ],
+   "rating": 1980,
+   "themes": [
+    "backRankMate",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "veryLong",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "4fpJg",
+   "fen": "1k2r3/pp2r1p1/2p2pQ1/2Nqp3/2nP2P1/2P4P/PP2R3/2K1R3 b - - 0 27",
+   "moves": [
+    "e5d4",
+    "g6e8",
+    "e7e8",
+    "e2e8",
+    "b8c7",
+    "e1e7",
+    "c7b6",
+    "e7b7",
+    "b6c5",
+    "b2b4",
+    "c5d6",
+    "e8d8"
+   ],
+   "rating": 2112,
+   "themes": [
+    "crushing",
+    "middlegame",
+    "queensideAttack",
+    "veryLong",
+    "xRayAttack"
+   ]
+  }
+ ],
+ "zwischenzug": [
+  {
+   "id": "1GNQR",
+   "fen": "r4rk1/pp2pp1p/1n4p1/2pPq3/2B1Q3/8/P2K1PPP/1R2R3 w - - 0 18",
+   "moves": [
+    "b1b6",
+    "e5e4",
+    "e1e4",
+    "a7b6"
+   ],
+   "rating": 1531,
+   "themes": [
+    "crushing",
+    "intermezzo",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "1GH8Q",
+   "fen": "6k1/P2q1pp1/2p5/7p/2Q1P2P/1Prr1PP1/5BK1/5R2 b - - 0 36",
+   "moves": [
+    "c3c4",
+    "a7a8q",
+    "g8h7",
+    "b3c4"
+   ],
+   "rating": 1577,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "intermezzo",
+    "master",
+    "promotion",
+    "short"
+   ]
+  },
+  {
+   "id": "1OT6x",
+   "fen": "4r3/1p3p1k/p4qp1/P6p/3Rp3/2P1Q1R1/1P4K1/8 w - - 3 42",
+   "moves": [
+    "d4e4",
+    "f6c6",
+    "g3f3",
+    "e8e4",
+    "f3f7",
+    "h7g8"
+   ],
+   "rating": 1651,
+   "themes": [
+    "advantage",
+    "endgame",
+    "intermezzo",
+    "long"
+   ]
+  },
+  {
+   "id": "0ILCc",
+   "fen": "4r1kr/pp2QPpp/2q3b1/b4N2/8/2p2R2/P3B2P/2R4K b - - 0 26",
+   "moves": [
+    "g6f7",
+    "f5h6",
+    "c6h6",
+    "e7f7"
+   ],
+   "rating": 1715,
+   "themes": [
+    "intermezzo",
+    "master",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0I16A",
+   "fen": "8/1P1N1p2/2K5/4P1pk/8/6Bp/8/1r6 b - - 2 44",
+   "moves": [
+    "b1b7",
+    "d7f6",
+    "h5g6",
+    "c6b7"
+   ],
+   "rating": 1792,
+   "themes": [
+    "crushing",
+    "endgame",
+    "intermezzo",
+    "master",
+    "short"
+   ]
+  },
+  {
+   "id": "009XT",
+   "fen": "rn1qk2r/pp3ppp/3bp1b1/3p4/3Pn2N/3BB3/PPP2PPP/RN1Q1RK1 w kq - 4 10",
+   "moves": [
+    "h4g6",
+    "d6h2",
+    "g1h1",
+    "h7g6"
+   ],
+   "rating": 1896,
+   "themes": [
+    "crushing",
+    "intermezzo",
+    "opening",
+    "short"
+   ]
+  },
+  {
+   "id": "0rP35",
+   "fen": "8/Rp1r2kp/5pp1/1P6/2B1p3/2pp4/2P2PPP/5K2 w - - 0 31",
+   "moves": [
+    "c2d3",
+    "c3c2",
+    "a7a1",
+    "e4d3",
+    "c4d3",
+    "d7d3"
+   ],
+   "rating": 1988,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "intermezzo",
+    "long"
+   ]
+  },
+  {
+   "id": "1TKdv",
+   "fen": "r1bq1rk1/ppp2ppp/3b4/3np1N1/8/1PN5/1PPP1PPP/R1BQ1RK1 w - - 0 10",
+   "moves": [
+    "g5h7",
+    "d5c3",
+    "d2c3",
+    "g8h7"
+   ],
+   "rating": 2099,
+   "themes": [
+    "crushing",
+    "intermezzo",
+    "opening",
+    "short"
+   ]
+  }
+ ],
+ "windmill": [
+  {
+   "id": "2ijho",
+   "fen": "r1r3k1/5pp1/7p/6PP/4P3/Pp3P2/1PqQ4/1K1R3R w - - 1 26",
+   "moves": [
+    "b1a1",
+    "a8a3",
+    "b2a3",
+    "b3b2",
+    "a1a2",
+    "b2b1q"
+   ],
+   "rating": 1554,
+   "themes": [
+    "advancedPawn",
+    "discoveredCheck",
+    "doubleCheck",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "promotion",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "26Z6t",
+   "fen": "2r5/p2k1p2/4p2p/3PP2P/qb3B2/3Q1P2/1P4r1/2R2K1R b - - 2 29",
+   "moves": [
+    "g2b2",
+    "d5e6",
+    "d7e6",
+    "c1c8"
+   ],
+   "rating": 1617,
+   "themes": [
+    "crushing",
+    "discoveredCheck",
+    "doubleCheck",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "1h486",
+   "fen": "1r1q1rk1/2R2R2/6pp/1ppB1Q1b/2P5/1P1P2P1/5P2/6K1 b - - 0 32",
+   "moves": [
+    "g6f5",
+    "f7g7",
+    "g8h8",
+    "g7h7"
+   ],
+   "rating": 1690,
+   "themes": [
+    "discoveredCheck",
+    "doubleCheck",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pillsburysMate",
+    "short"
+   ]
+  },
+  {
+   "id": "12K43",
+   "fen": "2rr3k/6pB/4p3/ppb1N3/1n6/6PP/3q4/1Q3R1K b - - 1 33",
+   "moves": [
+    "d8f8",
+    "e5g6",
+    "h8h7",
+    "g6f8",
+    "h7h8",
+    "b1h7"
+   ],
+   "rating": 1767,
+   "themes": [
+    "discoveredCheck",
+    "doubleCheck",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "1sAKZ",
+   "fen": "r7/p2k1pp1/4pr2/3P2q1/8/6B1/PP3bKP/R2QR3 b - - 1 22",
+   "moves": [
+    "f2e1",
+    "d5e6",
+    "d7e8",
+    "d1d7",
+    "e8f8",
+    "e6e7"
+   ],
+   "rating": 1857,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "discoveredCheck",
+    "doubleCheck",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "1VEwT",
+   "fen": "2kr1bnr/1ppbq1p1/p2p4/1N1Pp3/P1P1Pp1n/1Q1B1p2/1P1B1P2/2KR3R b - - 1 17",
+   "moves": [
+    "g8h6",
+    "b5a7",
+    "c8b8",
+    "a7c6",
+    "d7c6",
+    "d5c6",
+    "b7b6",
+    "a4a5",
+    "e7e8",
+    "a5b6",
+    "e8c6",
+    "b6c7"
+   ],
+   "rating": 1931,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "discoveredCheck",
+    "doubleCheck",
+    "middlegame",
+    "pin",
+    "queensideAttack",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "27HEf",
+   "fen": "r2q1rk1/pp3ppp/2np4/2p5/2P1Pn2/P2B1N2/1BP2P1K/R5R1 b - - 4 19",
+   "moves": [
+    "f4d3",
+    "g1g7",
+    "g8h8",
+    "g7g8",
+    "h8g8",
+    "a1g1",
+    "d8g5",
+    "g1g5"
+   ],
+   "rating": 2036,
+   "themes": [
+    "attraction",
+    "discoveredCheck",
+    "doubleCheck",
+    "kingsideAttack",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "1lyqG",
+   "fen": "2rq1rk1/pb1nbppp/1p2pB2/3P4/2p5/2NQP3/PPB1NP1P/2KR2R1 b - - 0 15",
+   "moves": [
+    "c4d3",
+    "g1g7",
+    "g8h8",
+    "g7g8",
+    "h8g8",
+    "d1g1"
+   ],
+   "rating": 2115,
+   "themes": [
+    "attraction",
+    "discoveredCheck",
+    "doubleCheck",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "pillsburysMate",
+    "sacrifice"
+   ]
+  }
+ ],
+ "back-rank-mate": [
+  {
+   "id": "17LkO",
+   "fen": "r5k1/5r1p/p3b3/3p2p1/1p4P1/1B5R/PPP2q1Q/1K5R w - - 2 29",
+   "moves": [
+    "h3h7",
+    "f2f1",
+    "h1f1",
+    "f7f1"
+   ],
+   "rating": 1514,
+   "themes": [
+    "backRankMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "6CSOz",
+   "fen": "6k1/5pp1/5b1p/4r3/p1P2Q2/q3B3/5PPP/2R3K1 w - - 0 37",
+   "moves": [
+    "c4c5",
+    "a3c1",
+    "e3c1",
+    "e5e1"
+   ],
+   "rating": 1553,
+   "themes": [
+    "backRankMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0Kdxm",
+   "fen": "R4bk1/6pp/8/6P1/7P/1PPB2q1/2P4r/1K3R2 b - - 6 33",
+   "moves": [
+    "h2f2",
+    "d3c4",
+    "g8h8",
+    "a8f8",
+    "f2f8",
+    "f1f8"
+   ],
+   "rating": 1589,
+   "themes": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "xRayAttack"
+   ]
+  },
+  {
+   "id": "4yzxE",
+   "fen": "1Qb2R2/p3k3/1p2r3/2p5/8/2P5/PP1q2PP/6K1 w - - 1 39",
+   "moves": [
+    "b8c8",
+    "e6e1",
+    "f8f1",
+    "d2e3",
+    "g1h1",
+    "e1f1"
+   ],
+   "rating": 1640,
+   "themes": [
+    "backRankMate",
+    "deflection",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ]
+  },
+  {
+   "id": "40V7B",
+   "fen": "4rr1k/1p4pp/pqnRQ3/8/8/1P3N2/P4PPP/R1B3K1 w - - 1 19",
+   "moves": [
+    "e6d5",
+    "e8e1",
+    "f3e1",
+    "b6f2",
+    "g1h1",
+    "f2e1"
+   ],
+   "rating": 1701,
+   "themes": [
+    "backRankMate",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "3j0dG",
+   "fen": "3r2k1/1n4pp/1pQ3q1/3N1R2/2P3P1/r4P2/7P/3R2K1 b - - 0 30",
+   "moves": [
+    "g6c6",
+    "d5e7",
+    "g8h8",
+    "d1d8",
+    "b7d8",
+    "f5f8"
+   ],
+   "rating": 1784,
+   "themes": [
+    "backRankMate",
+    "discoveredAttack",
+    "fork",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "4CYFy",
+   "fen": "2k2r1r/ppp1R3/1b1p4/3P4/4Q1q1/2N2NPp/PP3P1K/4R3 b - - 1 28",
+   "moves": [
+    "g4f3",
+    "e4e6",
+    "c8b8",
+    "e7e8",
+    "f8e8",
+    "e6e8",
+    "h8e8",
+    "e1e8"
+   ],
+   "rating": 1906,
+   "themes": [
+    "backRankMate",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "2GNyR",
+   "fen": "1R6/2p2p2/p5b1/kp1Q4/1qB5/3P4/PPP2r2/2K3R1 w - - 5 39",
+   "moves": [
+    "c4b3",
+    "b4f4",
+    "c1b1",
+    "f2f1",
+    "g1f1",
+    "f4f1"
+   ],
+   "rating": 2029,
+   "themes": [
+    "backRankMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ]
+  }
+ ],
+ "smothered-mate": [
+  {
+   "id": "785ZX",
+   "fen": "4r2k/ppp3pp/8/4Q1N1/3p4/7P/qPP3P1/5RK1 b - - 0 23",
+   "moves": [
+    "e8e5",
+    "f1f8",
+    "a2g8",
+    "g5f7"
+   ],
+   "rating": 1513,
+   "themes": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pin",
+    "short",
+    "smotheredMate"
+   ]
+  },
+  {
+   "id": "4O9vu",
+   "fen": "3q1rk1/6pp/2pN1Nn1/p1P5/Pp1Pp3/1Q6/1P4PP/6K1 b - - 1 35",
+   "moves": [
+    "g8h8",
+    "b3g8",
+    "f8g8",
+    "d6f7"
+   ],
+   "rating": 1540,
+   "themes": [
+    "endgame",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "sacrifice",
+    "short",
+    "smotheredMate"
+   ]
+  },
+  {
+   "id": "4sKJ9",
+   "fen": "r3Q2k/pp4pp/5n2/3q2N1/3n4/8/P5PP/4RRK1 b - - 1 22",
+   "moves": [
+    "f6e8",
+    "f1f8",
+    "d5g8",
+    "g5f7"
+   ],
+   "rating": 1566,
+   "themes": [
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "pin",
+    "short",
+    "smotheredMate"
+   ]
+  },
+  {
+   "id": "2EDpL",
+   "fen": "3rr1k1/1p3ppp/8/2PB2N1/p1P2Q2/P3n1PP/1b3P1K/4q2R b - - 6 30",
+   "moves": [
+    "e1d2",
+    "f4f7",
+    "g8h8",
+    "f7g8",
+    "e8g8",
+    "g5f7"
+   ],
+   "rating": 1598,
+   "themes": [
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice",
+    "smotheredMate"
+   ]
+  },
+  {
+   "id": "XWLJo",
+   "fen": "1r4k1/p4ppp/8/2qp1b2/P4P2/2PQ4/1P3nPP/3R1RK1 w - - 0 21",
+   "moves": [
+    "d3d5",
+    "f2h3",
+    "g1h1",
+    "c5g1",
+    "f1g1",
+    "h3f2"
+   ],
+   "rating": 1630,
+   "themes": [
+    "discoveredCheck",
+    "doubleCheck",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice",
+    "smotheredMate"
+   ]
+  },
+  {
+   "id": "GLpO3",
+   "fen": "5rk1/6pp/4Q3/p5N1/8/7P/1q4PK/8 b - - 3 33",
+   "moves": [
+    "g8h8",
+    "g5f7",
+    "h8g8",
+    "f7h6",
+    "g8h8",
+    "e6g8",
+    "f8g8",
+    "h6f7"
+   ],
+   "rating": 1670,
+   "themes": [
+    "discoveredCheck",
+    "doubleCheck",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "sacrifice",
+    "smotheredMate",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "7wVAA",
+   "fen": "6k1/4Qpp1/1P2p2p/3p4/3PnP2/5N2/1q4PP/4N1K1 w - - 0 29",
+   "moves": [
+    "b6b7",
+    "b2f2",
+    "g1h1",
+    "f2f1",
+    "f3g1",
+    "e4f2"
+   ],
+   "rating": 1723,
+   "themes": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "smotheredMate"
+   ]
+  },
+  {
+   "id": "3Bcyz",
+   "fen": "r1b1k2r/2q1nppp/p3p3/b2p4/1n2P3/1B2QN2/1PPB1PPP/1NKR3R w kq - 0 14",
+   "moves": [
+    "e4d5",
+    "c7c2",
+    "b3c2",
+    "b4a2"
+   ],
+   "rating": 1832,
+   "themes": [
+    "mate",
+    "mateIn2",
+    "opening",
+    "queensideAttack",
+    "sacrifice",
+    "short",
+    "smotheredMate"
+   ]
+  }
+ ],
+ "anastasias-mate": [
+  {
+   "id": "dBVnl",
+   "fen": "1r3rk1/p4ppp/8/Pqp2N2/1P3R2/2P4P/2Q2PP1/6K1 b - - 0 28",
+   "moves": [
+    "c5b4",
+    "f5e7",
+    "g8h8",
+    "c2h7",
+    "h8h7",
+    "f4h4",
+    "b5h5",
+    "h4h5"
+   ],
+   "rating": 1518,
+   "themes": [
+    "anastasiaMate",
+    "attraction",
+    "discoveredAttack",
+    "endgame",
+    "mate",
+    "mateIn4",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "A3RIc",
+   "fen": "8/8/8/7R/1P1B1r1P/2Pk2n1/6P1/6K1 w - - 1 49",
+   "moves": [
+    "h5g5",
+    "g3e2",
+    "g1h2",
+    "f4h4"
+   ],
+   "rating": 1544,
+   "themes": [
+    "anastasiaMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ]
+  },
+  {
+   "id": "dnDhA",
+   "fen": "6k1/1R1R1p2/3P2p1/4P3/5r2/6n1/6P1/6K1 w - - 1 46",
+   "moves": [
+    "d7c7",
+    "g3e2",
+    "g1h2",
+    "f4h4"
+   ],
+   "rating": 1576,
+   "themes": [
+    "anastasiaMate",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ]
+  },
+  {
+   "id": "0421L",
+   "fen": "r7/p7/bp2NQpk/2p5/3p4/3P4/PPP1K2P/q7 b - - 0 39",
+   "moves": [
+    "a1c1",
+    "f6h4"
+   ],
+   "rating": 1619,
+   "themes": [
+    "anastasiaMate",
+    "endgame",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "TBimh",
+   "fen": "8/5R1p/4N1pk/6N1/5P2/p7/6Kn/r3b3 b - - 6 43",
+   "moves": [
+    "a1a2",
+    "g2h3",
+    "h2f1",
+    "f7h7"
+   ],
+   "rating": 1672,
+   "themes": [
+    "anastasiaMate",
+    "defensiveMove",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "short"
+   ]
+  },
+  {
+   "id": "FCOu2",
+   "fen": "r4r1k/4Nppp/p7/1p2n2R/5R2/3pq1P1/PP4KP/3Q4 b - - 1 24",
+   "moves": [
+    "e5g6",
+    "h5h7",
+    "h8h7",
+    "d1h5"
+   ],
+   "rating": 1743,
+   "themes": [
+    "anastasiaMate",
+    "attraction",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "2kJtr",
+   "fen": "4nrk1/p4pp1/8/2p1pNQ1/2P1P3/7P/PP3PPK/3q4 b - - 2 28",
+   "moves": [
+    "d1e2",
+    "f5e7",
+    "g8h7",
+    "g5h4",
+    "e2h5",
+    "h4h5"
+   ],
+   "rating": 1843,
+   "themes": [
+    "anastasiaMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3"
+   ]
+  },
+  {
+   "id": "Cz44g",
+   "fen": "8/2k1r3/RR6/8/8/P3n2P/1p2n1PK/8 w - - 3 41",
+   "moves": [
+    "b6b2",
+    "e3g4",
+    "h3g4",
+    "e7h7",
+    "a6h6",
+    "h7h6"
+   ],
+   "rating": 2024,
+   "themes": [
+    "anastasiaMate",
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "sacrifice"
+   ]
+  }
+ ],
+ "bodens-mate": [
+  {
+   "id": "LhTue",
+   "fen": "rnb3kr/pp3p1p/3p3B/2p5/3b1P2/3B4/P1P3PP/4R2K b - - 2 23",
+   "moves": [
+    "f7f6",
+    "d3c4",
+    "d6d5",
+    "c4d5",
+    "c8e6",
+    "d5e6"
+   ],
+   "rating": 1518,
+   "themes": [
+    "bodenMate",
+    "kingsideAttack",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "EZz6l",
+   "fen": "2kr1b1r/1p1n3p/R1p2ppn/3p4/3P4/1P1BPN1P/1P3PPB/2R3K1 b - - 0 17",
+   "moves": [
+    "b7a6",
+    "d3a6"
+   ],
+   "rating": 1577,
+   "themes": [
+    "bodenMate",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "queensideAttack"
+   ]
+  },
+  {
+   "id": "HBmHX",
+   "fen": "2kr3r/1p1n1pp1/p3N3/2bpB2p/Q7/2P5/P4PPP/5BK1 b - - 0 18",
+   "moves": [
+    "f7e6",
+    "a4c6",
+    "b7c6",
+    "f1a6"
+   ],
+   "rating": 1617,
+   "themes": [
+    "bodenMate",
+    "deflection",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "fL9gg",
+   "fen": "2kr3r/1p1n1p2/p1p4p/3q4/1P1Pn1b1/5N2/P1Q1BPPB/2R2RK1 b - - 1 20",
+   "moves": [
+    "h8g8",
+    "c2c6",
+    "d5c6",
+    "c1c6",
+    "b7c6",
+    "e2a6"
+   ],
+   "rating": 1665,
+   "themes": [
+    "bodenMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "nPBz7",
+   "fen": "rnq1k2r/5p1p/p5p1/1p1Npb2/1b3P2/1P2P3/PB1P2QP/2KR1B1R w kq - 2 16",
+   "moves": [
+    "b2c3",
+    "b4a3"
+   ],
+   "rating": 1711,
+   "themes": [
+    "bodenMate",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove",
+    "pin"
+   ]
+  },
+  {
+   "id": "9Fev8",
+   "fen": "2r1kb1r/pp3ppp/5n2/1p1p1b2/7P/P1P1BP2/1P1NPP2/2KR1B1R w k - 1 14",
+   "moves": [
+    "e3a7",
+    "c8c3",
+    "b2c3",
+    "f8a3"
+   ],
+   "rating": 1776,
+   "themes": [
+    "bodenMate",
+    "deflection",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "ao75f",
+   "fen": "2kr3r/ppp1bppp/2n1p1b1/q7/2BP2P1/2n1B2P/PP1NQP2/1NKR3R w - - 0 15",
+   "moves": [
+    "b1c3",
+    "a5c3",
+    "b2c3",
+    "e7a3"
+   ],
+   "rating": 1870,
+   "themes": [
+    "bodenMate",
+    "master",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "queensideAttack",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "jhyNC",
+   "fen": "2k3nr/pp3Bpp/2p5/2b5/3rP1q1/2P3Qb/PP5P/RNB3KR w - - 0 16",
+   "moves": [
+    "g3g4",
+    "d4d7",
+    "c1e3",
+    "c5e3"
+   ],
+   "rating": 2042,
+   "themes": [
+    "bodenMate",
+    "discoveredAttack",
+    "discoveredCheck",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  }
+ ],
+ "two-minor-piece-mate": [
+  {
+   "id": "kWDWJ",
+   "fen": "r3kb1r/3n1pp1/p3NB1p/3b4/Pp3q2/3B3Q/1PP2PPP/R4RK1 b kq - 0 17",
+   "moves": [
+    "d5e6",
+    "h3e6",
+    "f7e6",
+    "d3g6"
+   ],
+   "rating": 1517,
+   "themes": [
+    "doubleBishopMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0EFOe",
+   "fen": "rn2r1k1/1b4N1/1p1pN2p/p1bp4/2P2PP1/1B6/PP5P/R1B2R1K w - - 0 24",
+   "moves": [
+    "g7e8",
+    "d5c4",
+    "f1f3",
+    "b7f3"
+   ],
+   "rating": 1550,
+   "themes": [
+    "discoveredAttack",
+    "doubleBishopMate",
+    "kingsideAttack",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0RKIF",
+   "fen": "r3kb1r/ppqn1ppp/1np1p3/6B1/3PN3/1Q3B1P/PP3PP1/2R2RK1 b kq - 3 16",
+   "moves": [
+    "h7h6",
+    "b3e6",
+    "f7e6",
+    "f3h5",
+    "g7g6",
+    "h5g6"
+   ],
+   "rating": 1582,
+   "themes": [
+    "doubleBishopMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "x8Rwv",
+   "fen": "b2r4/q6k/4Q2p/6b1/PnNP4/6P1/1B5P/2R2BK1 w - - 1 33",
+   "moves": [
+    "c4e5",
+    "g5e3"
+   ],
+   "rating": 1627,
+   "themes": [
+    "doubleBishopMate",
+    "master",
+    "mate",
+    "mateIn1",
+    "middlegame",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "eeC8T",
+   "fen": "5r1k/pp1n3p/1q4p1/8/2Bb1QP1/8/PP3R1B/R4K2 b - - 0 28",
+   "moves": [
+    "d4f2",
+    "f4f8",
+    "d7f8",
+    "h2e5",
+    "b6f6",
+    "e5f6"
+   ],
+   "rating": 1680,
+   "themes": [
+    "clearance",
+    "doubleBishopMate",
+    "long",
+    "mate",
+    "mateIn3",
+    "middlegame",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "E6a7d",
+   "fen": "1r4k1/p1p2p1p/1pB2qp1/1P6/P2b1Pb1/B5P1/2P4P/2R1Q2K w - - 1 24",
+   "moves": [
+    "a3e7",
+    "f6c6",
+    "b5c6",
+    "g4f3"
+   ],
+   "rating": 1765,
+   "themes": [
+    "doubleBishopMate",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "3iMYv",
+   "fen": "5bk1/7p/bp2RBp1/p2B1p2/3n3P/PP4P1/5PKN/2r5 b - - 1 29",
+   "moves": [
+    "a6b7",
+    "e6c6",
+    "d4e6",
+    "d5e6"
+   ],
+   "rating": 1882,
+   "themes": [
+    "discoveredAttack",
+    "discoveredCheck",
+    "doubleBishopMate",
+    "kingsideAttack",
+    "master",
+    "mate",
+    "mateIn2",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "ZAN8y",
+   "fen": "r1b4k/1p3B1p/p1n2n2/6R1/4P3/4B3/1q4PP/3R2K1 b - - 0 21",
+   "moves": [
+    "b2c2",
+    "d1d8",
+    "c6d8",
+    "g5g8",
+    "f6g8",
+    "e3d4",
+    "g8f6",
+    "d4f6"
+   ],
+   "rating": 2039,
+   "themes": [
+    "doubleBishopMate",
+    "mate",
+    "mateIn4",
+    "middlegame",
+    "sacrifice",
+    "veryLong"
+   ]
+  }
+ ],
+ "king-and-pawn-versus-king": [
+  {
+   "id": "0Gn6F",
+   "fen": "8/p7/5k2/3p4/1P1P1K1p/8/P7/8 w - - 0 45",
+   "moves": [
+    "f4g4",
+    "h4h3",
+    "g4h3",
+    "f6f5",
+    "h3g3",
+    "f5e4",
+    "b4b5",
+    "e4d4"
+   ],
+   "rating": 1548,
+   "themes": [
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "05n4L",
+   "fen": "8/8/5k1p/p6P/3KP3/8/8/8 w - - 2 41",
+   "moves": [
+    "e4e5",
+    "f6e6",
+    "d4e4",
+    "a5a4",
+    "e4d4",
+    "a4a3",
+    "d4c3",
+    "e6e5"
+   ],
+   "rating": 1643,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "quietMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0Wp4X",
+   "fen": "8/p7/1p6/kP1K4/2P5/8/8/8 b - - 8 57",
+   "moves": [
+    "a7a6",
+    "d5c6",
+    "a6b5",
+    "c4b5",
+    "a5b4",
+    "c6b6"
+   ],
+   "rating": 1717,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0esSN",
+   "fen": "8/8/3kp1p1/p1p3Pp/P1P1KP1P/8/8/8 b - - 0 37",
+   "moves": [
+    "e6e5",
+    "f4f5",
+    "g6f5",
+    "e4f5"
+   ],
+   "rating": 1819,
+   "themes": [
+    "crushing",
+    "endgame",
+    "master",
+    "pawnEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "0FxfI",
+   "fen": "8/8/8/4k3/1P6/5p2/2K5/8 w - - 0 49",
+   "moves": [
+    "c2d3",
+    "e5f4",
+    "b4b5",
+    "f4g3",
+    "b5b6",
+    "f3f2",
+    "d3e2",
+    "g3g2",
+    "e2e3",
+    "f2f1q"
+   ],
+   "rating": 1899,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "promotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0WwBO",
+   "fen": "8/8/8/p1p1p1k1/P2pP3/1P1P2K1/8/8 b - - 0 49",
+   "moves": [
+    "g5f6",
+    "g3h4",
+    "f6g6",
+    "h4g4"
+   ],
+   "rating": 1978,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "short",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0AUTR",
+   "fen": "8/7p/3k2p1/pp1P3P/3K1P2/8/P7/8 b - - 0 35",
+   "moves": [
+    "a5a4",
+    "h5g6",
+    "h7g6",
+    "a2a3",
+    "b5b4",
+    "a3b4"
+   ],
+   "rating": 2085,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "quietMove",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0LpE9",
+   "fen": "8/4k2p/6p1/5p2/1pKP2P1/7P/PP6/8 w - - 0 34",
+   "moves": [
+    "c4b4",
+    "f5g4",
+    "h3g4",
+    "h7h5",
+    "g4h5",
+    "g6h5",
+    "a2a4",
+    "h5h4",
+    "a4a5",
+    "h4h3"
+   ],
+   "rating": 2158,
+   "themes": [
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "quietMove",
+    "veryLong"
+   ]
+  }
+ ],
+ "opposition": [
+  {
+   "id": "1jXFW",
+   "fen": "8/7k/6p1/7P/5PK1/8/8/8 b - - 0 63",
+   "moves": [
+    "g6h5",
+    "g4h5",
+    "h7g7",
+    "h5g5",
+    "g7f7",
+    "g5f5"
+   ],
+   "rating": 1562,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "2Yc1W",
+   "fen": "8/8/2k3pp/p1P5/1pK3P1/7P/2P5/8 b - - 2 41",
+   "moves": [
+    "h6h5",
+    "g4h5",
+    "g6h5",
+    "h3h4",
+    "a5a4",
+    "c4b4"
+   ],
+   "rating": 1645,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "quietMove",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0dflw",
+   "fen": "8/6k1/3p1p2/1p1PpPpp/1P2P2P/P6K/8/8 w - - 3 51",
+   "moves": [
+    "h3g3",
+    "g5h4",
+    "g3h4",
+    "g7h6",
+    "a3a4",
+    "b5a4",
+    "b4b5",
+    "a4a3",
+    "b5b6",
+    "a3a2",
+    "b6b7",
+    "a2a1q"
+   ],
+   "rating": 1731,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "promotion",
+    "veryLong",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "2mw1K",
+   "fen": "8/8/1pp1k2p/p5p1/P1PK2P1/2P4P/8/8 b - - 2 35",
+   "moves": [
+    "e6d6",
+    "c4c5",
+    "b6c5",
+    "d4c4",
+    "d6e5",
+    "c4c5"
+   ],
+   "rating": 1852,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "1mKb6",
+   "fen": "8/8/7p/pp1k2p1/6P1/PP2K2P/8/8 b - - 1 59",
+   "moves": [
+    "b5b4",
+    "a3b4",
+    "a5b4",
+    "e3d3"
+   ],
+   "rating": 1928,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "short",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "1njSE",
+   "fen": "8/8/5k2/6p1/4P1Kp/7P/8/8 b - - 2 48",
+   "moves": [
+    "f6g6",
+    "e4e5",
+    "g6h6",
+    "g4f5",
+    "g5g4",
+    "f5g4"
+   ],
+   "rating": 2007,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "quietMove",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0xqny",
+   "fen": "8/7p/p5pP/1k2p1P1/1P2P3/1K6/8/8 w - - 2 45",
+   "moves": [
+    "b3a3",
+    "a6a5",
+    "b4a5",
+    "b5a5",
+    "a3b3",
+    "a5b5"
+   ],
+   "rating": 2084,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "2dxhI",
+   "fen": "8/8/p3k3/1pP2p1p/1P3P1P/3K4/8/8 b - - 1 42",
+   "moves": [
+    "e6d5",
+    "d3c3",
+    "a6a5",
+    "b4a5",
+    "d5c5",
+    "c3b3"
+   ],
+   "rating": 2169,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "master",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  }
+ ],
+ "square-of-the-pawn": [
+  {
+   "id": "38Aby",
+   "fen": "8/4Pk2/7p/3PK3/7p/4P3/8/8 w - - 1 61",
+   "moves": [
+    "d5d6",
+    "h4h3",
+    "e5e4",
+    "h3h2"
+   ],
+   "rating": 1529,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "4XIbH",
+   "fen": "8/1p6/2pk1K2/p7/P5P1/8/8/8 b - - 2 51",
+   "moves": [
+    "c6c5",
+    "g4g5",
+    "c5c4",
+    "g5g6",
+    "c4c3",
+    "g6g7",
+    "c3c2",
+    "g7g8q",
+    "c2c1q",
+    "g8d8",
+    "d6c6",
+    "d8c8",
+    "c6d5",
+    "c8c1"
+   ],
+   "rating": 1596,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "master",
+    "masterVsMaster",
+    "pawnEndgame",
+    "promotion",
+    "quietMove",
+    "skewer",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "3Hf64",
+   "fen": "8/8/p1k2P2/4K2p/1p6/8/7P/8 b - - 0 59",
+   "moves": [
+    "b4b3",
+    "f6f7",
+    "b3b2",
+    "f7f8q",
+    "b2b1q",
+    "f8c8"
+   ],
+   "rating": 1658,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "promotion"
+   ]
+  },
+  {
+   "id": "2TiQ4",
+   "fen": "8/7p/3k4/5pp1/2PK4/7P/6P1/8 b - - 1 46",
+   "moves": [
+    "h7h5",
+    "c4c5",
+    "d6e6",
+    "c5c6",
+    "e6d6",
+    "c6c7"
+   ],
+   "rating": 1729,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame"
+   ]
+  },
+  {
+   "id": "4BIIK",
+   "fen": "8/8/4p3/6k1/Pp1p4/6KP/2P5/8 w - - 0 37",
+   "moves": [
+    "g3f3",
+    "d4d3",
+    "f3e3",
+    "d3c2",
+    "e3d2",
+    "b4b3",
+    "a4a5",
+    "e6e5",
+    "a5a6",
+    "e5e4"
+   ],
+   "rating": 1812,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "master",
+    "pawnEndgame",
+    "quietMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "01WwV",
+   "fen": "8/8/8/3KPk2/p7/1pP5/1P6/8 w - - 0 45",
+   "moves": [
+    "d5d6",
+    "a4a3",
+    "e5e6",
+    "a3b2",
+    "e6e7",
+    "b2b1q"
+   ],
+   "rating": 1916,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "promotion"
+   ]
+  },
+  {
+   "id": "3R8cV",
+   "fen": "8/2p5/8/2P4P/1p1k4/4p3/1P6/6K1 w - - 0 37",
+   "moves": [
+    "h5h6",
+    "d4d3",
+    "h6h7",
+    "e3e2",
+    "g1f2",
+    "d3d2",
+    "h7h8q",
+    "e2e1q"
+   ],
+   "rating": 2000,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "promotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "1xXsd",
+   "fen": "8/8/2p5/2P1p3/4P1pk/5p2/4K1PP/8 w - - 0 63",
+   "moves": [
+    "e2f2",
+    "f3g2",
+    "f2g2",
+    "h4h5"
+   ],
+   "rating": 2132,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "short"
+   ]
+  }
+ ],
+ "triangulation": [
+  {
+   "id": "1fQH6",
+   "fen": "8/8/8/6pp/8/4k2K/6PP/8 w - - 2 57",
+   "moves": [
+    "g2g3",
+    "e3f3",
+    "g3g4",
+    "h5g4"
+   ],
+   "rating": 1553,
+   "themes": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "pawnEndgame",
+    "short",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "13VSZ",
+   "fen": "8/8/6pk/6p1/R4rK1/8/8/8 w - - 12 63",
+   "moves": [
+    "a4f4",
+    "g5f4",
+    "g4f4",
+    "h6h5",
+    "f4g3",
+    "h5g5"
+   ],
+   "rating": 1628,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "08uwv",
+   "fen": "8/8/5pp1/2k5/p6P/P1K5/5P2/8 w - - 6 55",
+   "moves": [
+    "f2f4",
+    "f6f5",
+    "c3d3",
+    "c5d5"
+   ],
+   "rating": 1708,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "quietMove",
+    "short",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "14YI6",
+   "fen": "8/1p3k2/p5p1/P5K1/1P5P/8/8/8 w - - 3 58",
+   "moves": [
+    "g5h6",
+    "f7f6",
+    "h6h7",
+    "g6g5",
+    "h4g5",
+    "f6g5"
+   ],
+   "rating": 1838,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0vIY6",
+   "fen": "8/6p1/1p1k1p2/p2p1P2/PP1K2P1/2P5/8/8 b - - 0 36",
+   "moves": [
+    "d6c6",
+    "b4a5",
+    "b6a5",
+    "c3c4",
+    "d5c4",
+    "d4c4"
+   ],
+   "rating": 1921,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "pawnEndgame",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0jXGf",
+   "fen": "8/8/8/2k3p1/4p1Pp/2K1P2P/8/8 w - - 3 43",
+   "moves": [
+    "c3d2",
+    "c5b4",
+    "d2c2",
+    "b4c4"
+   ],
+   "rating": 2005,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "short",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "0ucAN",
+   "fen": "8/8/4p2p/1p1k2p1/1P1P2P1/3K2P1/8/8 b - - 4 45",
+   "moves": [
+    "d5d6",
+    "d3e4",
+    "d6e7",
+    "e4e5",
+    "e7d7",
+    "d4d5",
+    "e6d5",
+    "e5d5"
+   ],
+   "rating": 2081,
+   "themes": [
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "veryLong",
+    "zugzwang"
+   ]
+  },
+  {
+   "id": "075t1",
+   "fen": "8/8/1pk1p1p1/3pP1Pp/PK1P3P/8/8/8 b - - 0 38",
+   "moves": [
+    "c6b7",
+    "b4b5",
+    "b7c7",
+    "a4a5",
+    "b6a5",
+    "b5a5",
+    "c7c6",
+    "a5a6"
+   ],
+   "rating": 2167,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "pawnEndgame",
+    "veryLong",
+    "zugzwang"
+   ]
+  }
+ ],
+ "passed-pawns-in-the-endgame": [
+  {
+   "id": "05Sc3",
+   "fen": "8/6p1/6k1/6p1/6P1/1p1p1p1P/1P1Kb3/R7 w - - 0 45",
+   "moves": [
+    "a1a6",
+    "g6h7",
+    "a6e6",
+    "f3f2",
+    "e6e2",
+    "f2f1q"
+   ],
+   "rating": 1541,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "long",
+    "promotion"
+   ]
+  },
+  {
+   "id": "0GVME",
+   "fen": "8/6p1/8/3R3p/8/5pkP/8/4n1K1 w - - 0 47",
+   "moves": [
+    "d5h5",
+    "f3f2",
+    "g1f1",
+    "e1f3"
+   ],
+   "rating": 1614,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "short"
+   ]
+  },
+  {
+   "id": "08EmE",
+   "fen": "5r2/5PR1/8/8/3p1kP1/2pK4/8/8 b - - 2 48",
+   "moves": [
+    "f4e5",
+    "g4g5",
+    "c3c2",
+    "d3c2",
+    "e5e6",
+    "g5g6",
+    "e6f6",
+    "g7g8",
+    "f8f7",
+    "g6f7"
+   ],
+   "rating": 1686,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "quietMove",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0Bcui",
+   "fen": "8/5kp1/8/5PPP/8/1ppK4/2r5/3R4 w - - 3 57",
+   "moves": [
+    "d1b1",
+    "c2b2",
+    "b1e1",
+    "c3c2"
+   ],
+   "rating": 1765,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "endgame",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "05FAF",
+   "fen": "8/6R1/r3p1pP/3k4/3p4/8/5P1K/8 b - - 2 49",
+   "moves": [
+    "d4d3",
+    "h6h7",
+    "a6a8",
+    "g7g8"
+   ],
+   "rating": 1844,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "0AEBO",
+   "fen": "8/4PR2/8/6N1/1p3Pk1/p7/4r1P1/2K5 w - - 0 45",
+   "moves": [
+    "g5f3",
+    "a3a2",
+    "f7g7",
+    "g4f4"
+   ],
+   "rating": 1936,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "master",
+    "masterVsMaster",
+    "short"
+   ]
+  },
+  {
+   "id": "0JtoV",
+   "fen": "8/p7/8/2P2k2/3ppN2/3P2pp/P7/7K w - - 2 45",
+   "moves": [
+    "f4h3",
+    "e4d3",
+    "c5c6",
+    "d3d2"
+   ],
+   "rating": 2017,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "knightEndgame",
+    "master",
+    "short"
+   ]
+  },
+  {
+   "id": "02waj",
+   "fen": "8/6R1/8/4PK2/8/r7/5kp1/8 w - - 0 51",
+   "moves": [
+    "e5e6",
+    "a3f3",
+    "f5e5",
+    "f3g3",
+    "g7g3",
+    "f2g3",
+    "e6e7",
+    "g2g1q"
+   ],
+   "rating": 2136,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "master",
+    "promotion",
+    "rookEndgame",
+    "veryLong"
+   ]
+  }
+ ],
+ "promotion-and-underpromotion": [
+  {
+   "id": "0a6Pi",
+   "fen": "8/8/4p3/4P1p1/2K1k3/3N4/8/8 w - - 0 57",
+   "moves": [
+    "c4c5",
+    "e4d3",
+    "c5d6",
+    "g5g4",
+    "d6e6",
+    "g4g3",
+    "e6d7",
+    "g3g2",
+    "e5e6",
+    "g2g1q"
+   ],
+   "rating": 1531,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "hangingPiece",
+    "promotion",
+    "quietMove",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0wNPA",
+   "fen": "8/8/1K6/8/1P2p1Qp/8/2q5/5k2 w - - 8 62",
+   "moves": [
+    "g4h4",
+    "c2f2",
+    "h4f2",
+    "f1f2",
+    "b4b5",
+    "e4e3",
+    "b6c7",
+    "e3e2",
+    "b5b6",
+    "e2e1q"
+   ],
+   "rating": 1598,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "promotion",
+    "queenEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "07QcN",
+   "fen": "r2r2k1/4R1pp/3q4/3P4/2P5/p7/3Q1PPP/4R1K1 w - - 2 32",
+   "moves": [
+    "e7e6",
+    "d6e6",
+    "e1e6",
+    "a3a2",
+    "e6e1",
+    "a2a1q"
+   ],
+   "rating": 1662,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "endgame",
+    "long",
+    "promotion",
+    "sacrifice"
+   ]
+  },
+  {
+   "id": "0GWXo",
+   "fen": "8/8/pp6/5k2/P1PK2p1/8/5P2/8 b - - 0 37",
+   "moves": [
+    "f5f4",
+    "a4a5",
+    "b6a5",
+    "c4c5",
+    "f4f3",
+    "c5c6",
+    "f3f2",
+    "c6c7",
+    "g4g3",
+    "c7c8q"
+   ],
+   "rating": 1741,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "pawnEndgame",
+    "promotion",
+    "quietMove",
+    "sacrifice",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0D9zG",
+   "fen": "R7/P3k1r1/3p1qn1/3P3Q/4Pp2/4bPp1/4B1K1/8 b - - 0 45",
+   "moves": [
+    "g6h4",
+    "g2h3",
+    "h4g6",
+    "a8e8",
+    "e7e8",
+    "a7a8q"
+   ],
+   "rating": 1831,
+   "themes": [
+    "advancedPawn",
+    "attraction",
+    "crushing",
+    "defensiveMove",
+    "long",
+    "master",
+    "masterVsMaster",
+    "middlegame",
+    "promotion"
+   ]
+  },
+  {
+   "id": "15oTQ",
+   "fen": "8/8/5p1p/ppPkpK1P/1P4P1/P7/8/8 b - - 0 41",
+   "moves": [
+    "a5a4",
+    "f5f6",
+    "e5e4",
+    "g4g5",
+    "h6g5",
+    "h5h6",
+    "e4e3",
+    "h6h7",
+    "e3e2",
+    "h7h8q"
+   ],
+   "rating": 1918,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "master",
+    "pawnEndgame",
+    "promotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0YaQR",
+   "fen": "4r3/1p2P1k1/p2P1pp1/8/6q1/5b2/PPnQ1K1P/5R2 b - - 1 40",
+   "moves": [
+    "g4d4",
+    "d2d4",
+    "c2d4",
+    "d6d7",
+    "e8e7",
+    "d7d8q"
+   ],
+   "rating": 2015,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "endgame",
+    "long",
+    "promotion"
+   ]
+  },
+  {
+   "id": "04rB1",
+   "fen": "8/1r6/N7/1B2k2p/1KP2pp1/8/6PP/8 w - - 0 44",
+   "moves": [
+    "c4c5",
+    "f4f3",
+    "c5c6",
+    "b7b5",
+    "b4b5",
+    "f3f2",
+    "b5b6",
+    "f2f1q"
+   ],
+   "rating": 2142,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "promotion",
+    "sacrifice",
+    "veryLong"
+   ]
+  }
+ ],
+ "passed-pawns-in-a-queen-endgame": [
+  {
+   "id": "1dHnF",
+   "fen": "8/3Q2k1/p5p1/1p6/2p2PP1/P7/1q6/6K1 b - - 1 39",
+   "moves": [
+    "g7h6",
+    "g4g5",
+    "h6h5",
+    "d7h3"
+   ],
+   "rating": 1535,
+   "themes": [
+    "endgame",
+    "mate",
+    "mateIn2",
+    "queenEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "1abV9",
+   "fen": "6k1/pp3p1p/2p3p1/2P5/1Pq2P2/4K1P1/P2Q3P/8 b - - 6 31",
+   "moves": [
+    "b7b6",
+    "d2d8",
+    "g8g7",
+    "d8d4",
+    "c4d4",
+    "e3d4",
+    "b6c5",
+    "d4c5"
+   ],
+   "rating": 1595,
+   "themes": [
+    "crushing",
+    "endgame",
+    "queenEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "2IlBz",
+   "fen": "6Q1/8/6k1/4q1p1/8/8/6K1/8 b - - 18 67",
+   "moves": [
+    "g6h5",
+    "g8h7",
+    "h5g4",
+    "h7h3",
+    "g4f4",
+    "h3f3"
+   ],
+   "rating": 1642,
+   "themes": [
+    "endgame",
+    "long",
+    "mate",
+    "mateIn3",
+    "queenEndgame",
+    "swallowstailMate"
+   ]
+  },
+  {
+   "id": "2LXEQ",
+   "fen": "8/8/5Q1K/7p/7P/8/2k1q3/8 b - - 10 59",
+   "moves": [
+    "c2d1",
+    "f6a1",
+    "d1c2",
+    "a1a2"
+   ],
+   "rating": 1710,
+   "themes": [
+    "crushing",
+    "endgame",
+    "queenEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "09jra",
+   "fen": "8/5pk1/6p1/4q2p/7P/5QP1/5PK1/8 w - - 16 56",
+   "moves": [
+    "f3f4",
+    "e5f4",
+    "g3f4",
+    "g7f6",
+    "g2f3",
+    "f6f5",
+    "f3e3",
+    "f5g4"
+   ],
+   "rating": 1795,
+   "themes": [
+    "crushing",
+    "endgame",
+    "queenEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "1tAyh",
+   "fen": "6k1/8/5p1p/6p1/P3QPPK/2q4P/8/8 w - - 0 39",
+   "moves": [
+    "f4g5",
+    "h6g5",
+    "h4h5",
+    "c3h3",
+    "h5g6",
+    "h3h7",
+    "g6f6",
+    "h7e4"
+   ],
+   "rating": 1886,
+   "themes": [
+    "crushing",
+    "endgame",
+    "queenEndgame",
+    "skewer",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0VNg4",
+   "fen": "8/2P5/6p1/3Kpk1p/7P/6P1/p7/8 b - - 0 63",
+   "moves": [
+    "a2a1q",
+    "c7c8q",
+    "f5f6",
+    "c8f8"
+   ],
+   "rating": 1978,
+   "themes": [
+    "advancedPawn",
+    "endgame",
+    "mate",
+    "mateIn2",
+    "promotion",
+    "queenEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "1FAQk",
+   "fen": "8/1p1Q1p1k/p1p4p/P1P3p1/6P1/1q3PK1/7P/8 b - - 1 41",
+   "moves": [
+    "b3e6",
+    "d7e6",
+    "f7e6",
+    "f3f4"
+   ],
+   "rating": 2105,
+   "themes": [
+    "crushing",
+    "endgame",
+    "queenEndgame",
+    "short"
+   ]
+  }
+ ],
+ "minor-pieces-in-the-endgame": [
+  {
+   "id": "12cQj",
+   "fen": "3B4/8/4P1p1/1k4p1/pb6/3KP3/7P/8 b - - 1 46",
+   "moves": [
+    "a4a3",
+    "e6e7",
+    "b4e7",
+    "d8e7",
+    "a3a2",
+    "e7f6"
+   ],
+   "rating": 1537,
+   "themes": [
+    "advancedPawn",
+    "bishopEndgame",
+    "crushing",
+    "endgame",
+    "long"
+   ]
+  },
+  {
+   "id": "0LoWO",
+   "fen": "8/p2K4/6k1/1p4N1/7p/1P6/8/8 w - - 0 58",
+   "moves": [
+    "g5h3",
+    "a7a5",
+    "d7d6",
+    "a5a4",
+    "b3a4",
+    "b5a4"
+   ],
+   "rating": 1617,
+   "themes": [
+    "crushing",
+    "endgame",
+    "knightEndgame",
+    "long",
+    "quietMove"
+   ]
+  },
+  {
+   "id": "0Uam6",
+   "fen": "8/8/p5pp/1p6/1Pk3B1/P5K1/8/8 w - - 4 51",
+   "moves": [
+    "g3f4",
+    "c4b3",
+    "g4c8",
+    "b3a3",
+    "f4g4",
+    "a3b4"
+   ],
+   "rating": 1681,
+   "themes": [
+    "bishopEndgame",
+    "crushing",
+    "endgame",
+    "long"
+   ]
+  },
+  {
+   "id": "0Vlj1",
+   "fen": "2b5/8/2KB2pp/P2p4/1pkP3P/6P1/8/8 w - - 0 52",
+   "moves": [
+    "c6b6",
+    "b4b3",
+    "d6a3",
+    "c4d4",
+    "b6c7",
+    "c8a6"
+   ],
+   "rating": 1765,
+   "themes": [
+    "bishopEndgame",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long"
+   ]
+  },
+  {
+   "id": "0FkJE",
+   "fen": "8/2k2Kb1/pp4p1/2p1P3/7p/P1B5/1P3P2/8 b - - 1 50",
+   "moves": [
+    "g7h8",
+    "e5e6",
+    "h8c3",
+    "e6e7"
+   ],
+   "rating": 1839,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "bishopEndgame",
+    "endgame",
+    "sacrifice",
+    "short"
+   ]
+  },
+  {
+   "id": "0wm1y",
+   "fen": "8/7b/2k1P2P/4Kp2/8/8/8/8 b - - 2 66",
+   "moves": [
+    "c6c7",
+    "e5f6",
+    "f5f4",
+    "e6e7",
+    "c7d7",
+    "f6f7",
+    "f4f3",
+    "e7e8q"
+   ],
+   "rating": 1948,
+   "themes": [
+    "advancedPawn",
+    "bishopEndgame",
+    "crushing",
+    "endgame",
+    "promotion",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0euUa",
+   "fen": "8/p3k3/P3p3/1P1p1p2/N1nP1K1p/4PP2/8/8 b - - 2 36",
+   "moves": [
+    "e7d7",
+    "b5b6",
+    "c4b6",
+    "a4b6",
+    "d7c7",
+    "b6a4"
+   ],
+   "rating": 2057,
+   "themes": [
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "knightEndgame",
+    "long"
+   ]
+  },
+  {
+   "id": "0F427",
+   "fen": "8/8/2k3p1/4p1Bp/2Kp4/P1p2P2/8/8 w - - 0 50",
+   "moves": [
+    "a3a4",
+    "c3c2",
+    "c4d3",
+    "h5h4"
+   ],
+   "rating": 2163,
+   "themes": [
+    "advancedPawn",
+    "bishopEndgame",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "master",
+    "short"
+   ]
+  }
+ ],
+ "active-rook": [
+  {
+   "id": "0YJvW",
+   "fen": "8/4P3/8/3p3r/3P4/8/1k4Kp/q6R w - - 0 63",
+   "moves": [
+    "h1a1",
+    "b2a1",
+    "g2h1",
+    "h5h8",
+    "e7e8q",
+    "h8e8"
+   ],
+   "rating": 1528,
+   "themes": [
+    "crushing",
+    "endgame",
+    "long",
+    "quietMove",
+    "rookEndgame"
+   ]
+  },
+  {
+   "id": "0BN8I",
+   "fen": "7R/8/7P/5p2/4k3/6K1/8/5r2 b - - 0 49",
+   "moves": [
+    "f5f4",
+    "g3g2",
+    "f1c1",
+    "h8e8",
+    "e4f5",
+    "h6h7"
+   ],
+   "rating": 1603,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "long",
+    "rookEndgame"
+   ]
+  },
+  {
+   "id": "0AMm5",
+   "fen": "8/5p2/8/4P2k/5P1p/3K2p1/6R1/8 w - - 4 48",
+   "moves": [
+    "d3e3",
+    "h5g4",
+    "g2b2",
+    "h4h3",
+    "b2b8",
+    "h3h2"
+   ],
+   "rating": 1657,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "endgame",
+    "long",
+    "rookEndgame"
+   ]
+  },
+  {
+   "id": "0PGgY",
+   "fen": "8/1kpR2P1/1p1p4/3P4/p1P3KP/8/6r1/8 w - - 1 46",
+   "moves": [
+    "g4h5",
+    "a4a3",
+    "d7f7",
+    "a3a2",
+    "f7f1",
+    "g2g7",
+    "f1a1",
+    "g7g2"
+   ],
+   "rating": 1741,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "defensiveMove",
+    "endgame",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0N6ET",
+   "fen": "8/3kpp1p/1r4p1/r2P4/P2RKPPP/8/8/2R5 w - - 1 47",
+   "moves": [
+    "e4e5",
+    "b6e6"
+   ],
+   "rating": 1822,
+   "themes": [
+    "endgame",
+    "master",
+    "mate",
+    "mateIn1",
+    "oneMove",
+    "pin",
+    "rookEndgame"
+   ]
+  },
+  {
+   "id": "0SHpw",
+   "fen": "6r1/3k4/p2p4/Kp2p2p/5p2/P1P2PrP/1P1RR1P1/8 w - - 2 35",
+   "moves": [
+    "a5a6",
+    "d7c6",
+    "a6a5",
+    "c6c5",
+    "b2b4",
+    "c5c6",
+    "d2d6",
+    "c6d6"
+   ],
+   "rating": 1898,
+   "themes": [
+    "crushing",
+    "endgame",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0LJdV",
+   "fen": "8/8/6K1/5p1p/4r3/R3Pk2/8/8 w - - 1 67",
+   "moves": [
+    "g6f5",
+    "h5h4",
+    "a3a6",
+    "e4e3"
+   ],
+   "rating": 2020,
+   "themes": [
+    "crushing",
+    "endgame",
+    "master",
+    "quietMove",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "0CR0h",
+   "fen": "7R/8/8/2k5/Kp5P/p1r5/P7/8 b - - 3 53",
+   "moves": [
+    "c3c4",
+    "h8c8",
+    "c5d4",
+    "c8c4",
+    "d4c4",
+    "h4h5",
+    "c4c3",
+    "h5h6",
+    "b4b3",
+    "h6h7",
+    "b3b2",
+    "h7h8q"
+   ],
+   "rating": 2132,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "promotion",
+    "quietMove",
+    "rookEndgame",
+    "veryLong"
+   ]
+  }
+ ],
+ "rooks-behind-passed-pawns": [
+  {
+   "id": "0noli",
+   "fen": "8/8/6P1/8/r6k/p4K2/R7/8 b - - 0 57",
+   "moves": [
+    "a4g4",
+    "a2h2",
+    "h4g5",
+    "g6g7"
+   ],
+   "rating": 1537,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "master",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "0vrsZ",
+   "fen": "8/6r1/1k6/p1p5/2R2KP1/2P5/8/8 w - - 2 51",
+   "moves": [
+    "g4g5",
+    "b6b5",
+    "c4e4",
+    "a5a4",
+    "f4e3",
+    "a4a3",
+    "e3d3",
+    "a3a2"
+   ],
+   "rating": 1617,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "quietMove",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0iJN3",
+   "fen": "8/PR5p/6p1/8/4K1P1/rp5P/2k5/8 w - - 1 52",
+   "moves": [
+    "h3h4",
+    "b3b2",
+    "a7a8r",
+    "a3a8"
+   ],
+   "rating": 1675,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "rookEndgame",
+    "short"
+   ]
+  },
+  {
+   "id": "0MfIy",
+   "fen": "8/5p2/1P3kp1/R6p/P5rP/4p3/2K5/8 b - - 0 43",
+   "moves": [
+    "e3e2",
+    "c2d2",
+    "g4b4",
+    "a5b5",
+    "e2e1q",
+    "d2e1",
+    "b4a4",
+    "b6b7"
+   ],
+   "rating": 1750,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0DwTB",
+   "fen": "8/6Kp/8/P1R3p1/5k1r/8/8/8 b - - 0 42",
+   "moves": [
+    "h7h5",
+    "c5c4",
+    "f4g3",
+    "c4h4",
+    "g3h4",
+    "a5a6",
+    "g5g4",
+    "a6a7",
+    "g4g3",
+    "a7a8q"
+   ],
+   "rating": 1842,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "promotion",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0cojs",
+   "fen": "7K/6P1/7P/1pp5/3p4/3P4/6r1/k7 b - - 2 55",
+   "moves": [
+    "b5b4",
+    "h6h7",
+    "b4b3",
+    "g7g8q",
+    "g2g8",
+    "h7g8q",
+    "b3b2",
+    "g8a8"
+   ],
+   "rating": 1914,
+   "themes": [
+    "advancedPawn",
+    "crushing",
+    "endgame",
+    "promotion",
+    "rookEndgame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "04Mua",
+   "fen": "6k1/R4p2/P3p2p/3p1rp1/8/8/5r2/R5K1 b - - 5 42",
+   "moves": [
+    "f2b2",
+    "a7b7",
+    "b2e2",
+    "a6a7",
+    "f5f2",
+    "a7a8q"
+   ],
+   "rating": 2018,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "endgame",
+    "long",
+    "master",
+    "masterVsMaster",
+    "promotion",
+    "rookEndgame"
+   ]
+  },
+  {
+   "id": "00Ac7",
+   "fen": "8/2p1pk1p/Pp4p1/8/p1P2P2/3r2P1/3PR2P/3K4 b - - 1 33",
+   "moves": [
+    "a4a3",
+    "a6a7",
+    "d3d8",
+    "e2e3",
+    "a3a2",
+    "e3a3"
+   ],
+   "rating": 2144,
+   "themes": [
+    "advancedPawn",
+    "advantage",
+    "endgame",
+    "long",
+    "rookEndgame"
+   ]
+  }
+ ],
+ "blunder": [
+  {
+   "id": "0mlEe",
+   "fen": "r6r/1p4pp/1p1kpp2/8/2bP4/4P3/3N1PPP/R1R3K1 b - - 1 21",
+   "moves": [
+    "a8a1",
+    "d2c4",
+    "d6c6",
+    "c1a1"
+   ],
+   "rating": 1526,
+   "themes": [
+    "advantage",
+    "endgame",
+    "hangingPiece",
+    "intermezzo",
+    "short"
+   ]
+  },
+  {
+   "id": "0aN6V",
+   "fen": "r2q4/6np/p1p2R1k/3pQ3/6P1/2N4P/PPP5/6K1 b - - 0 28",
+   "moves": [
+    "d8f6",
+    "e5f6"
+   ],
+   "rating": 1586,
+   "themes": [
+    "endgame",
+    "hangingPiece",
+    "mate",
+    "mateIn1",
+    "oneMove"
+   ]
+  },
+  {
+   "id": "0kTID",
+   "fen": "r1r3k1/6bp/1Q1nb1p1/4p3/4p3/qp2NPP1/PR2NB1P/K2R4 b - - 1 32",
+   "moves": [
+    "d6c4",
+    "b6e6",
+    "g8h8",
+    "e3c4"
+   ],
+   "rating": 1657,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "09hUj",
+   "fen": "r3kb1r/pp2pp1p/2pq1np1/8/2BP2b1/2N2N2/PPP2PPP/R2Q1RK1 w kq - 0 10",
+   "moves": [
+    "c4f7",
+    "e8f7",
+    "f3e5",
+    "d6e5",
+    "d4e5",
+    "g4d1"
+   ],
+   "rating": 1730,
+   "themes": [
+    "advantage",
+    "hangingPiece",
+    "long",
+    "opening"
+   ]
+  },
+  {
+   "id": "0EFjb",
+   "fen": "1r1q1rk1/pb3pbp/1p2pNp1/2p1nnP1/6N1/2PP4/PP4BP/R1BQ1RK1 b - - 6 17",
+   "moves": [
+    "g8h8",
+    "g4e5",
+    "g7f6",
+    "g5f6",
+    "b7g2",
+    "g1g2",
+    "d8d5",
+    "e5f3"
+   ],
+   "rating": 1817,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "hangingPiece",
+    "middlegame",
+    "veryLong"
+   ]
+  },
+  {
+   "id": "0eYVv",
+   "fen": "4rrk1/pQR2p1p/6p1/3B4/3b4/q6P/5PP1/5RK1 b - - 7 28",
+   "moves": [
+    "d4f2",
+    "f1f2",
+    "e8e1",
+    "g1h2",
+    "a3d6",
+    "g2g3"
+   ],
+   "rating": 1924,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "long",
+    "middlegame"
+   ]
+  },
+  {
+   "id": "0M5yq",
+   "fen": "2r3k1/p2nppbp/6p1/8/2n1P3/2N2P1N/PP2K1PP/2B2R2 b - - 6 19",
+   "moves": [
+    "c4b2",
+    "c1b2",
+    "c8b8",
+    "b2a1"
+   ],
+   "rating": 2006,
+   "themes": [
+    "advantage",
+    "defensiveMove",
+    "hangingPiece",
+    "master",
+    "middlegame",
+    "short"
+   ]
+  },
+  {
+   "id": "0Nbfn",
+   "fen": "2k4r/pp3p2/6N1/2p2n1p/5r1q/2BP3Q/PPP4K/R4R2 b - - 0 25",
+   "moves": [
+    "f7g6",
+    "c3h8",
+    "h4h3",
+    "h2h3"
+   ],
+   "rating": 2093,
+   "themes": [
+    "crushing",
+    "hangingPiece",
+    "middlegame",
+    "short"
+   ]
+  }
+ ]
+}

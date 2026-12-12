@@ -1,0 +1,1039 @@
+{
+  "chunk": "E2",
+  "pdfPages": [180, 203],
+  "sections": [
+    {
+      "id": "mating-patterns",
+      "title": "Mating Patterns",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [154, 174],
+      "summary": "A catalogue of the standard checkmate configurations that every serious player should know cold. They crop up constantly in real games, and learning the special tactical tricks of each one sharpens your eye for combinations so you can finish games decisively.",
+      "keyPoints": [
+        "There is no need to reinvent the wheel: a working knowledge of the basic mating patterns is a must for any serious player.",
+        "These patterns recur in game after game, so recognizing them instantly saves calculation.",
+        "Each pattern carries its own tactical quirks; studying them enriches your combinational vision.",
+        "The patterns covered: Anastasia's, Back Rank, Blackburne's, Boden's, Damiano's, Greco's, Legal's, Morphy's, Morphy's Concealed, Pillsbury's, Reti's, Rook-Knight-and-Pawn, Smothered, and Two Minor Piece mates."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "anastasias-mate",
+      "title": "Anastasia's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [154, 155],
+      "summary": "A knight-and-rook mate. The knight checks from e7, chasing the king into the h7 corner while also covering g8 and g6, and the rook then mates along the h-file. With a queen sacrifice on h7 the pattern can be forced even when the h-file is initially blocked.",
+      "keyPoints": [
+        "The knight does two jobs at once: it checks the king toward the corner and takes away the g8 and g6 squares.",
+        "The rook finishes the job with a check along the h-file.",
+        "If your own piece (e.g. the queen) stands in the rook's way on the h-file, sacrificing it on h7 can both lure the king to h7 (DECOY) and vacate h5 for the rook (CLEARANCE).",
+        "Once you know the bare-bones version, look for more striking, sacrificial ways to reach it."
+      ],
+      "diagrams": [
+        {
+          "num": 140,
+          "pdfPage": 180,
+          "indexOnPage": 0,
+          "kings": { "w": "g3", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in two moves.",
+          "kind": "puzzle",
+          "bookLine": "1.Ne7+ Kh7 2.Rh5#",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The basic Anastasia's Mate: the knight check from e7 leaves the king only h7, since the knight also guards g8 and g6. The rook then swings to the h-file and mates.",
+          "hint": "Use the knight to push the king into the corner while sealing its other exits, then let the rook work on a file.",
+          "conceptCheck": null
+        },
+        {
+          "num": 141,
+          "pdfPage": 181,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play forces mate in three.",
+          "kind": "puzzle",
+          "bookLine": "1.Ne7+ Kh8 2.Qxh7+! Kxh7 3.Rh5#",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's queen stands on the very square the rook needs. By giving it up on h7 White drags the king onto h7 (decoy) and empties h5 (clearance), so the rook can deliver Anastasia's Mate with the e7-knight covering g8 and g6.",
+          "hint": "Your own queen is in the rook's way. What if it vanished with check and brought the enemy king along?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which two tactical themes does White's queen sacrifice on h7 combine?",
+            "options": [
+              "Decoy and clearance",
+              "Pin and skewer",
+              "Overloading and interference",
+              "Zwischenzug and desperado"
+            ],
+            "answer": 0,
+            "explanation": "The book notes that the sacrifice lures the king to h7 (decoy) and frees h5 for the rook (clearance)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "back-rank-mate",
+      "title": "Back Rank Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [155, 157],
+      "summary": "A rook or queen landing on the opponent's first rank mates when the king's own pawns stop it from stepping forward. Because it is so common, it justifies big sacrifices for the attacker and calls for prophylaxis by the defender: a pawn move that gives the king an escape square (luft).",
+      "keyPoints": [
+        "A rook or queen on the enemy back rank can easily mate if the king cannot step off that rank.",
+        "Mate is worth any price, so you may offer considerable material (even the queen) to force a back-rank finish.",
+        "A typical method: sacrifice a heavy piece on the back rank to deflect the defender, then mate with the other heavy piece.",
+        "Because back-rank mates are so frequent, it is often wise to give your king LUFT (breathing room) by pushing the g- or h-pawn one square.",
+        "Choose the luft move carefully: the newly created flight square must not be covered by an enemy piece, or the back-rank threat remains."
+      ],
+      "diagrams": [
+        {
+          "num": 142,
+          "pdfPage": 181,
+          "indexOnPage": 1,
+          "kings": { "w": "h2", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "The back rank proves fatal.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The finished pattern: White's rook on d8 checks along the eighth rank, and Black's king cannot advance because its own f-, g- and h-pawns occupy the squares in front of it.",
+          "hint": "Look at the squares directly in front of Black's king. Who occupies them?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is the rook check on d8 checkmate here?",
+            "options": [
+              "Black's own pawns on f7, g7 and h7 stop the king from stepping forward",
+              "White's king is supporting the rook",
+              "The rook is protected by a pawn",
+              "Black's rook is pinned against its king"
+            ],
+            "answer": 0,
+            "explanation": "This is the essence of a back rank mate: the heavy piece checks on the first rank and the king's forward squares are blocked by its own pawns."
+          }
+        },
+        {
+          "num": 143,
+          "pdfPage": 182,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in two.",
+          "kind": "puzzle",
+          "bookLine": "1.Qd8+! Rxd8 2.Rxd8#",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Mate is worth any amount of material. The queen sacrifice on d8 forces Black's rook to capture, after which White's rook recaptures with a back-rank mate against the boxed-in king.",
+          "hint": "Black's only back-rank defender can be forced to capture. How much are you willing to give for mate?",
+          "conceptCheck": null
+        },
+        {
+          "num": 144,
+          "pdfPage": 182,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to play should make luft for the king.",
+          "kind": "puzzle",
+          "bookLine": "1...g6! 2.Rc8+ Kg7",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "h6", "note": "1...h6?? does not help: White's d3-bishop still controls h7, so 2.Rc8 would be mate." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White threatens Rc8 mate. Black must create luft, but the new flight square has to be safe. Opening h7 is useless because the d3-bishop covers it; opening g7 works, so a later rook check on c8 is simply met by stepping to g7.",
+          "hint": "Which pawn advance creates an escape square that no white piece is watching?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the escape square that Black's king gains after the correct luft-making move.",
+            "squares": ["g7"],
+            "explanation": "After ...g6 the king can go to g7, which no white piece controls, so the back-rank check is harmless. h7 would be covered by the d3-bishop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "blackburnes-mate",
+      "title": "Blackburne's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [157, 158],
+      "summary": "A mate against a kingside-castled king using two bishops on the long diagonals and a knight on g5. The bishop on the a1-h8 diagonal covers g7 and h8, the other bishop checks from h7, and the knight protects it. A queen sacrifice can clear a g6-pawn out of the bishop's path.",
+      "keyPoints": [
+        "Ingredient 1: Black's king is castled on the kingside.",
+        "Ingredient 2: a black rook stands on f8 (taking that square from its own king).",
+        "Ingredient 3: White's two bishops patrol the a1-h8 and b1-h7 diagonals.",
+        "Ingredient 4: a white knight is posted on g5.",
+        "If a black pawn on g6 blocks the b1-h7 diagonal, a queen sacrifice on h5 can force it to move; capturing the queen allows Bh7 mate.",
+        "Even when the defender declines such a sacrifice, the attack usually wins material."
+      ],
+      "diagrams": [
+        {
+          "num": 145,
+          "pdfPage": 183,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's king has been finished off.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The completed Blackburne's Mate: the h7-bishop checks, the g5-knight guards it, the b2-bishop controls g7 and h8 along the long diagonal, and Black's own rook and f-pawn block f8 and f7.",
+          "hint": "Trace the long diagonal from b2 all the way to the corner.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "In this finished Blackburne's Mate, what job does the bishop on b2 perform?",
+            "options": [
+              "It controls g7 and h8 along the a1-h8 diagonal",
+              "It protects the checking bishop on h7",
+              "It pins Black's knight on e6",
+              "It guards White's own king"
+            ],
+            "answer": 0,
+            "explanation": "The book's recipe calls for bishops on both the a1-h8 and b1-h7 diagonals; the b2-bishop takes away the dark squares g7 and h8 while the other bishop gives check."
+          }
+        },
+        {
+          "num": 146,
+          "pdfPage": 184,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White strikes a crushing blow.",
+          "kind": "puzzle",
+          "bookLine": "1.Qxh5! f6 2.Qxg6+ Qg7 3.Qh7+! Qxh7 4.Bxh7+ Kh8 5.Nxe6 Re8 6.Bf5",
+          "sidelines": [
+            "1...gxh5 2.Bh7# (taking the queen removes the g6-pawn from the b1-h7 diagonal and allows Blackburne's Mate)",
+            "1...f6 is played to stop the threat of Qh8 mate",
+            "3.Nxe6 is also good enough for White",
+            "After 6.Bf5 White is a whole piece up and also threatens Bxf6+"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Compared with the basic pattern, a black pawn on g6 shields h7 from the b1-bishop. The queen sacrifice on h5 forces that pawn to decide: capturing opens the diagonal for Bh7 mate, while declining with ...f6 still lets White break in and win a piece.",
+          "hint": "One black pawn stands between your b1-bishop and the mating square. How can you force it to move?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "bodens-mate",
+      "title": "Boden's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [158, 159],
+      "summary": "A two-bishop mate against a king castled queenside. The king's own pieces block d1 and d2, one enemy bishop on the h7-b1 diagonal takes c2 and b1, and the other bishop mates along the a3-c1 diagonal. Big sacrifices are often used to bring it about.",
+      "keyPoints": [
+        "Boden's Mate is a variation of the two-bishop mate.",
+        "Typical setup: the king is castled queenside and two of its own pieces block d2 and d1.",
+        "One enemy bishop on the h7-b1 diagonal takes c2 and b1 away from the king.",
+        "The other bishop gives mate along the a3-c1 diagonal.",
+        "Since mate ends the game, large amounts of material may be sacrificed to set it up.",
+        "Typical trick: a sacrifice on c3 lures the b2-pawn away from guarding a3.",
+        "According to the book, Macdonell-Boden, 1869 is the first recorded example."
+      ],
+      "diagrams": [
+        {
+          "num": 147,
+          "pdfPage": 185,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's two bishops have mated White's king.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The bare-bones Boden's Mate: White's own rook and knight occupy d1 and d2, the f5-bishop covers c2 and b1, and the a3-bishop gives the mating check along the a3-c1 diagonal while also covering b2.",
+          "hint": "Follow both bishops' diagonals toward the white king and list which squares each one takes.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square of the black bishop that takes c2 and b1 away from White's king.",
+            "squares": ["f5"],
+            "explanation": "The bishop on f5 sweeps the h7-b1 diagonal, covering c2 and b1, while the a3-bishop delivers the check."
+          }
+        },
+        {
+          "num": 148,
+          "pdfPage": 185,
+          "indexOnPage": 1,
+          "kings": { "w": "c1", "b": "c8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to play gives mate in two.",
+          "kind": "puzzle",
+          "bookLine": "1...Qxc3+! 2.bxc3 Ba3#",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": "Macdonell-Boden, 1869",
+          "explanation": "The f5-bishop already controls c2 and b1, and White's own rook and knight block d1 and d2. Only the b2-pawn stops ...Ba3 mate, so Black sacrifices the queen on c3 with check to drag that pawn away from guarding a3.",
+          "hint": "Which white pawn is the only guard of your bishop's mating square? Force it to move with check.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "damianos-mate",
+      "title": "Damiano's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [160, 161],
+      "summary": "A white pawn or bishop on g6 plus a queen on the open h-file gives mate on h7. The g6 unit supports the queen and also takes f7 away from the king. Rook sacrifices on h8 are a typical way to get the queen to the h-file with tempo.",
+      "keyPoints": [
+        "Key ingredients: a pawn or bishop on g6 and a queen on the open h-file.",
+        "Once the setup exists, Qh7 mate may be unstoppable even when the defender has the move.",
+        "The pattern was first discussed in a book by Damiano in 1512.",
+        "A little imagination helps: clearance sacrifices on h8 can bring the queen to the h-file with gain of tempo.",
+        "The g6 unit does double duty: it gives the queen access to h7 and also removes the f7 escape square.",
+        "When choosing a bishop check, place it on g6 rather than a square like f5, which would leave f7 free for the king."
+      ],
+      "diagrams": [
+        {
+          "num": 149,
+          "pdfPage": 186,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "A very handy mating pattern.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Even with the move, Black cannot prevent Qh7 mate: the queen on the open h-file is backed by the g6-pawn, which also covers f7 so the king has nowhere to run.",
+          "hint": "Which square does the g6-pawn support on the h-file?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square where White's queen will deliver mate, whatever Black plays.",
+            "squares": ["h7"],
+            "explanation": "The book says Black, despite having the move, cannot stop Qh7 mate; the g6-pawn protects the queen there and covers f7."
+          }
+        },
+        {
+          "num": 150,
+          "pdfPage": 186,
+          "indexOnPage": 1,
+          "kings": { "w": "a1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Mate in five moves.",
+          "kind": "puzzle",
+          "bookLine": "1.Rh8+! Kxh8 2.Rh1+ Kg8 3.Rh8+! Kxh8 4.Qh1+ Kg8 5.Qh7#",
+          "sidelines": [
+            "1.Qd5+ Rf7 2.gxf7+ Qxf7 3.Rh8+! Kxh8 4.Qxf7 followed by 5.Rh1# also mates in five, but has nothing to do with the Damiano theme"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White needs the queen on the h-file. Both rooks are sacrificed on h8 with check (clearance), each time gaining a tempo, until the queen arrives on h1 and mates on h7 with the g6-pawn's support.",
+          "hint": "Your queen needs the h-file. Can your rooks clear the way while giving check?",
+          "conceptCheck": null
+        },
+        {
+          "num": 151,
+          "pdfPage": 187,
+          "indexOnPage": 0,
+          "kings": { "w": "a1", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in two.",
+          "kind": "puzzle",
+          "bookLine": "1.Bg6+ Kg8 2.Qh7#",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Bf5+", "note": "1.Bf5+ Kg8 2.Qh7+ lets the king escape with 2...Kf7, because the bishop on f5 does not cover f7." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Moving the h7-bishop gives a discovered check from the h5-queen. Placing it on g6 recreates Damiano's pattern: the bishop supports Qh7 and also takes away f7, so the king cannot run.",
+          "hint": "Unmask the queen's check, but choose the bishop square that also guards the king's escape route.",
+          "conceptCheck": null
+        }
+      ],
+      "notes": "Side to move in diagram 149 is stated in the running text, not the caption. The text cross-references 'Clearance Sacrifice, page 121'."
+    },
+    {
+      "id": "grecos-mate",
+      "title": "Greco's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [162, 162],
+      "summary": "Based on the familiar pressure against f7 and h7. A sacrifice opens the h-file so the queen can mate a king that already has no legal moves. The key is a quiet queen move threatening mate that forces the defender to open the file himself.",
+      "keyPoints": [
+        "Like many mates, it builds on pressure against f7 and h7.",
+        "A sacrifice is used to open the h-file and mate a king that has no flight squares.",
+        "A quiet queen move threatening Qh7 mate can force the defender to capture a piece and open the h-file.",
+        "Other defenses may run into a smothered-mate finish instead."
+      ],
+      "diagrams": [
+        {
+          "num": 152,
+          "pdfPage": 188,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black has the move but cannot stop mate.",
+          "kind": "illustration",
+          "bookLine": "1...h6 2.Bxf7+ Kh8 3.Qg6! hxg5 4.Qh5#",
+          "sidelines": [
+            "1...Rd8 runs into a smothered mate: 2.Qxf7+ Kh8 3.Qg8+! Rxg8 4.Nf7#",
+            "3.Qg6! is the key move: the threat of Qh7 mate forces Black to take the knight and open the h-file"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White threatens Qxh7 mate. After 1...h6 the bishop takes on f7 with check, then the quiet queen move to g6 renews the threat on h7. Black must capture the g5-knight, which opens the h-file for the queen to mate on h5 against a king with no moves.",
+          "hint": "After the king is driven to h8, look for a quiet queen move that keeps threatening h7.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "After 1...h6 2.Bxf7+ Kh8, what does White's quiet move 3.Qg6! achieve?",
+            "options": [
+              "It threatens Qh7 mate, forcing ...hxg5, which opens the h-file for Qh5 mate",
+              "It wins Black's queen on a3",
+              "It sets up a smothered mate with Nf7",
+              "It defends White's king against ...Qxf2"
+            ],
+            "answer": 0,
+            "explanation": "The book calls 3.Qg6 the key move: facing Qh7 mate, Black must take the knight, and that opens the h-file for the mate on h5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "legals-mate",
+      "title": "Légal's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [163, 163],
+      "summary": "An opening trap common in beginners' games. A knight leaves a pin, apparently dropping the queen; if the opponent greedily takes it, two knights and a bishop deliver mate. It relies on an undefended enemy bishop on g4, and the first recorded case dates from 1750 in a game of Légal's.",
+      "keyPoints": [
+        "Often seen in the openings of beginners.",
+        "Requirement 1: an undefended enemy bishop on g4.",
+        "Requirement 2: the possibility of a mate with two knights and a bishop.",
+        "First recorded instance: a game of Légal's from 1750.",
+        "The pinned-looking knight jumps away, offering the queen; grabbing it leads to mate.",
+        "The defender's correct course is to accept the loss of a pawn rather than take the queen."
+      ],
+      "diagrams": [
+        {
+          "num": 153,
+          "pdfPage": 189,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black is going to lose material.",
+          "kind": "puzzle",
+          "bookLine": "5.Nxe5! Bxd1?? 6.Bxf7+ Ke7 7.Nd5#",
+          "sidelines": [
+            "5...dxe5 6.Qxg4 is Black's best: he just loses a pawn"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 e5 2.Nf3 d6 3.Bc4 Bg4 4.Nc3 a6??",
+          "source": null,
+          "explanation": "The g4-bishop is undefended, so the 'pinned' f3-knight can leave: Nxe5 attacks f7 and uncovers an attack on g4. Taking the queen lets White's bishop and two knights mate the king; Black should settle for losing a pawn instead.",
+          "hint": "Is that pin on your knight real? Look at what defends the pinning bishop.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "morphys-mate",
+      "title": "Morphy's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [164, 164],
+      "summary": "A rook-and-bishop mate: the rook controls the g-file while the bishop checks the cornered king along the long diagonal. Knowing the simple form lets you spot more complex positions that can be steered into it, often via a queen sacrifice that breaks open the g-file.",
+      "keyPoints": [
+        "It is a mate delivered by a rook and a bishop.",
+        "In the basic form, the rook holds the g-file and the bishop gives check on the a1-h8 diagonal to a king on h8.",
+        "Familiarity with the simple pattern helps you recognize complicated positions that end in the same setup.",
+        "A queen sacrifice that shatters the g-pawn cover can open the g-file for the rook."
+      ],
+      "diagrams": [
+        {
+          "num": 154,
+          "pdfPage": 190,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "h8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White's two pieces overpower Black's king.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The basic Morphy's Mate: the f6-bishop checks the h8-king along the long diagonal, and the rook on g1 seals off the g-file, while Black's own h7-pawn blocks the remaining exit.",
+          "hint": "Divide the work: which piece gives check, and which one guards the king's only exit?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "How do White's two pieces share the work in this Morphy's Mate?",
+            "options": [
+              "The bishop checks along the diagonal while the rook controls the g-file",
+              "The rook checks along the eighth rank while the bishop guards g8",
+              "Both pieces give check at the same time",
+              "The bishop pins the f7-pawn while the rook gives check"
+            ],
+            "answer": 0,
+            "explanation": "The book describes it as a rook and bishop mate: the bishop delivers the check and the rook takes away the g-file escape squares."
+          }
+        },
+        {
+          "num": 155,
+          "pdfPage": 190,
+          "indexOnPage": 1,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in three.",
+          "kind": "puzzle",
+          "bookLine": "1.Qxf6! gxf6 2.Rg1+ Kh8 3.Bxf6#",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The queen takes the f6-bishop, and recapturing with the g-pawn opens the g-file. The rook checks on g1, the king must go to h8, and the b2-bishop captures on f6 to give Morphy's Mate.",
+          "hint": "The g7-pawn shields the g-file. What sacrifice forces it off the file?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "morphys-concealed-mate",
+      "title": "Morphy's Concealed Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [165, 165],
+      "summary": "Practically the same as Morphy's Mate, except that the attacker must first remove a key defensive pawn that could otherwise block the bishop's diagonal. The rook uses discovered checks from the long-diagonal bishop to pick off pawns before returning for the final blow.",
+      "keyPoints": [
+        "The final picture is the normal Morphy's Mate.",
+        "First, a key defensive pawn (here the f-pawn) must be eliminated.",
+        "A rook on the seventh rank backed by the long-diagonal bishop can capture pawns with discovered check.",
+        "Rushing to the g-file check too early lets the defender block the bishop's diagonal with ...f6."
+      ],
+      "diagrams": [
+        {
+          "num": 156,
+          "pdfPage": 191,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in five.",
+          "kind": "puzzle",
+          "bookLine": "1.Rxg7+ Kh8 2.Rxf7+ Kg8 3.Rg7+ Kh8 4.Rg1+ Rf6 5.Bxf6#",
+          "sidelines": [
+            "2.Rxf7+ is the important move: it removes the f-pawn with discovered check",
+            "3.Rg7+ repeats the earlier position, but without Black's f-pawn"
+          ],
+          "wrongMoveNotes": [
+            { "san": "Rg1+", "note": "2.Rg1+?? at once lets Black survive with 2...f6, shutting the b2-bishop out of the attack." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Before going for Morphy's Mate, White snips off the f7-pawn with a discovered check so that Black can no longer block the long diagonal with ...f6. After that the rook returns to the g-file and the bishop mates on f6.",
+          "hint": "Which black pawn could later block your bishop's diagonal? Get rid of it first while keeping the checks coming.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "pillsburys-mate",
+      "title": "Pillsbury's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [165, 166],
+      "summary": "A variation of Morphy's Mate in which the rook, not the bishop, delivers the final check on the g-file while the long-diagonal bishop covers the corner. Big sacrifices are justified to reach it, including a rook clearance sacrifice on g8.",
+      "keyPoints": [
+        "A variant of Morphy's Mate where the rook gives the mate instead of the bishop.",
+        "The bishop on the long diagonal covers h8 so the king cannot hide in the corner.",
+        "Be willing to give up lots of material: if mate is the goal, you can give away your whole army as long as the last unit mates.",
+        "With two rooks, one can sacrifice itself on g8 to clear the g-file for the other (CLEARANCE SACRIFICE).",
+        "Check the defender's resources: a natural-looking capture may allow a counter-sacrifice that eliminates your key bishop with check."
+      ],
+      "diagrams": [
+        {
+          "num": 157,
+          "pdfPage": 192,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black has been mated.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The basic Pillsbury's Mate: the rook on g1 checks down the open g-file, the b2-bishop controls h8 and g7 along the long diagonal, and Black's rook and pawns block the remaining squares.",
+          "hint": "Which white piece gives check here, and which one keeps the king out of the corner?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the b2-bishop's role in this Pillsbury's Mate?",
+            "options": [
+              "It covers h8 (and g7) along the long diagonal so the king cannot escape into the corner",
+              "It gives the mating check",
+              "It protects the rook on g1",
+              "It pins Black's knight to the queen"
+            ],
+            "answer": 0,
+            "explanation": "In Pillsbury's Mate the rook delivers the check, as the book says, while the bishop on the a1-h8 diagonal takes away the corner."
+          }
+        },
+        {
+          "num": 158,
+          "pdfPage": 192,
+          "indexOnPage": 1,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in three.",
+          "kind": "puzzle",
+          "bookLine": "1.Rxg7+ Kh8 2.Rg8+! Kxg8 3.Rg1#",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Rxf7+", "note": "2.Rxf7+ fails to 2...Qxb2+!, removing White's key bishop with check." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "After the first rook takes on g7, it sacrifices itself on g8 to clear the g-file (a clearance sacrifice). The second rook then mates from g1, with the b2-bishop covering h8 and g7.",
+          "hint": "Your first rook is in the way of the second. How can it vacate the g-file while giving check?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "retis-mate",
+      "title": "Réti's Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [167, 168],
+      "summary": "An unusual bishop-and-rook mate made possible because the defender's own pieces have taken away several of its king's squares. In the famous blitz game Réti-Tartakower, a queen sacrifice and a double discovered check forced exactly this picture.",
+      "keyPoints": [
+        "It is an odd mate: the defending side's own pieces rob their king of flight squares.",
+        "A bishop gives the mate, supported by a rook on the open file.",
+        "In the model game a queen sacrifice drew the king forward and a double discovered check finished the job."
+      ],
+      "diagrams": [
+        {
+          "num": 159,
+          "pdfPage": 193,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "c7" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Bishop and rook have wiped out the black king.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The typical Réti's Mate: the d8-bishop checks the king on c7 and is protected by the d1-rook, which also controls the d-file. Black's own knight, bishop and pawns on b8, c8, b7 and c6 block every other exit.",
+          "hint": "Count how many of the king's neighbouring squares are occupied by Black's own pieces.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What makes this bishop-and-rook mate possible?",
+            "options": [
+              "Black's own pieces occupy several of the king's flight squares",
+              "White's king is close enough to help",
+              "The bishop is giving a double check",
+              "Black's queen is pinned"
+            ],
+            "answer": 0,
+            "explanation": "The book calls it an odd mate made possible by Black's own pieces taking squares away from their king."
+          }
+        },
+        {
+          "num": 160,
+          "pdfPage": 193,
+          "indexOnPage": 1,
+          "kings": { "w": "c1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in three.",
+          "kind": "puzzle",
+          "bookLine": "1.Qd8+!! Kxd8 2.Bg5+ Kc7 3.Bd8#",
+          "sidelines": [
+            "2.Bg5+ is a double discovered check (bishop plus the d1-rook)",
+            "2...Ke8 3.Rd8#"
+          ],
+          "reachedBy": null,
+          "wrongMoveNotes": [],
+          "source": "Réti-Tartakower, Vienna 1911",
+          "explanation": "Recognizing the pattern from the previous diagram, Réti (in a blitz game) gave up his queen to pull the king to d8, then unleashed a double check from the bishop and the d-file rook. The king's own pieces block its retreat, and the bishop mates on d8.",
+          "hint": "The d-file and the h4-d8 diagonal both point at d8. What happens if the enemy king is lured there?",
+          "conceptCheck": null
+        }
+      ],
+      "notes": "The book dates Réti-Tartakower as Vienna 1911; most databases give 1910. Recorded exactly as printed."
+    },
+    {
+      "id": "rook-knight-and-pawn-mate",
+      "title": "Rook, Knight and Pawn Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [168, 169],
+      "summary": "A mating team of rook, knight and pawn that turns up often in endgames. The pawn and knight cover the squares around the king and the rook delivers mate on the back rank; the trio is stronger than it looks.",
+      "keyPoints": [
+        "This mate occurs often in endgames and is very useful to know.",
+        "Pawn, knight and rook together are more potent than one might suppose.",
+        "Typical form: the pawn and knight control the king's flight squares while the rook checks on the back rank, mating wherever the king goes.",
+        "Another form: a knight move covers the corner and creates an unstoppable rook mate on the h-file/back rank."
+      ],
+      "diagrams": [
+        {
+          "num": 161,
+          "pdfPage": 194,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in two.",
+          "kind": "puzzle",
+          "bookLine": "1.Rd8+ Kf7 2.Rf8#",
+          "sidelines": [
+            "1...Kh7 2.Rh8# (the book prints '1...Kh8', which is impossible because the g6-knight guards h8; it must mean 1...Kh7)"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The f5-pawn guards g6 and e6, the g6-knight covers e7, f8 and h8. The rook check on d8 leaves only f7 or h7, and in each case the rook follows up with mate on the eighth rank (f8 or h8).",
+          "hint": "Your knight and pawn already control most squares around the king. Where can the rook check so the king's last flights are covered?",
+          "conceptCheck": null,
+          "uncertain": "The book prints the second branch as '1...Kh8 ... 2.Rh8 mate'. With the knight on g6 controlling h8, the move must be 1...Kh7; recorded as 1...Kh7 in the sideline."
+        },
+        {
+          "num": 162,
+          "pdfPage": 195,
+          "indexOnPage": 0,
+          "kings": { "w": "h2", "b": "h7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's king cannot be saved.",
+          "kind": "puzzle",
+          "bookLine": "1.Ng6",
+          "sidelines": [
+            "After 1.Ng6 the threat 2.Rh8# cannot be stopped"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Another form of the rook-knight-pawn mate: the knight lands on g6, protected by the h5-pawn, covering h8 and f8. Nothing can then prevent the rook from mating on h8.",
+          "hint": "Where can the knight, supported by your pawn, take control of the corner square?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "smothered-mate",
+      "title": "Smothered Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [169, 170],
+      "summary": "A knight mates a king that has no legal moves because it is completely hemmed in by its own pieces. It is usually set up by a queen sacrifice that forces a defender onto the king's last free square.",
+      "keyPoints": [
+        "Occurs when the king's own pieces surround it so it has no legal moves.",
+        "A knight sneaks in and gives the mating check.",
+        "One of the most satisfying mates; usually created by a fine queen sacrifice.",
+        "The classic sequence (queen check, knight checks driving the king between g8 and h8, queen sacrifice on g8, knight mate on f7) is worth memorizing; you will likely get to use it."
+      ],
+      "diagrams": [
+        {
+          "num": 163,
+          "pdfPage": 195,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "h8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Being crowded by its own pieces dooms Black's king.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The basic smothered mate: the knight on f7 checks the h8-king, and every neighbouring square (g8, g7, h7) is occupied by Black's own rook and pawns.",
+          "hint": "List the king's neighbouring squares and who stands on them.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why can't Black escape the knight's check?",
+            "options": [
+              "Black's own rook and pawns occupy every square next to the king",
+              "White's queen covers the king's escape squares",
+              "The knight is protected by a white rook",
+              "Black's rook is pinned"
+            ],
+            "answer": 0,
+            "explanation": "That is the definition of a smothered mate: the king is surrounded by its own men, so a single knight check is mate."
+          }
+        },
+        {
+          "num": 164,
+          "pdfPage": 196,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play gives mate in five.",
+          "kind": "puzzle",
+          "bookLine": "1.Qe6+ Kh8 2.Nf7+ Kg8 3.Nh6+ Kh8 4.Qg8+!! Rxg8 5.Nf7#",
+          "sidelines": [
+            "1...Kf8 2.Qf7#"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Queen and knight checks drive the king back and forth between g8 and h8. Then the queen sacrifice on g8 forces Black's rook to sit next to its own king, and the knight returns to f7 for a smothered mate.",
+          "hint": "Drive the king into the corner with checks, then find a way to make one of Black's own pieces block its last free square.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "two-minor-piece-mate",
+      "title": "Two Minor Piece Mate",
+      "part": "middlegame",
+      "parent": "mating-patterns",
+      "bookPages": [171, 174],
+      "summary": "Mates delivered by two minor pieces, usually two bishops or bishop and knight, since two knights cooperate poorly (and king plus two knights cannot even force mate against a lone king). Both pairs need help from other units, including the attacker's own king, and with bishop and knight the defending king must be in a corner of the bishop's colour.",
+      "keyPoints": [
+        "King and two knights cannot force mate against a bare king: driving it to a mating square allows a stalemate.",
+        "In the middlegame many patterns use two minor pieces; because two knights coordinate poorly, most involve two bishops or bishop plus knight.",
+        "Two Bishop Mate: two bishops are a very strong team and can mate the enemy king.",
+        "The bishops still need help (in the example, the pawns on h7 and h6); likewise in the King and two Bishops vs King endgame the king must cooperate with the bishops.",
+        "As in most attacks, bring as many of your pieces as possible into the action.",
+        "Knight and Bishop Mate: weaker than two bishops, but it works when another unit (even an enemy pawn) helps take a square from the king.",
+        "In the King, Bishop and Knight vs King endgame the attacking king must join in.",
+        "Mate can only be forced if the defending king is in a corner of the same colour as the bishop.",
+        "Watch out for stalemate traps when the defending king is nearly boxed in."
+      ],
+      "diagrams": [
+        {
+          "num": 165,
+          "pdfPage": 197,
+          "indexOnPage": 0,
+          "kings": { "w": "e6", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Two pieces ahead yet no way through.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "King and two knights against a lone king cannot force mate: every attempt to herd the king onto a mating square gives the defender a stalemate opportunity.",
+          "hint": "Think about what happens when the lone king runs out of moves without being in check.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why can't White force checkmate in this position?",
+            "options": [
+              "Trying to drive the king to a mating square allows a stalemate",
+              "Knights are unable to give check to a king in the corner",
+              "Black's king can always capture one of the knights",
+              "White would first need to promote a pawn to a queen"
+            ],
+            "answer": 0,
+            "explanation": "The book states that the possibility of stalemate prevents White from forcing the king onto a mating square."
+          }
+        },
+        {
+          "num": 166,
+          "pdfPage": 198,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The two bishops build a mating net.",
+          "kind": "puzzle",
+          "bookLine": "1.Be6! Nb5 2.Bh2",
+          "sidelines": [
+            "1.Be6 stops the king from running to g8",
+            "1...Nb5 is played to stop 2.Bd4#",
+            "After 2.Bh2 nothing can prevent 3.Be5#"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The light-squared bishop seals g8, while the dark-squared bishop aims at the long diagonal. Black can cover d4 with the knight, but cannot cover e5 as well, so the bishop mates there. The pawns on h7 and h6 are essential helpers.",
+          "hint": "First take away the king's only flight square, then find a second route for the other bishop to reach the long diagonal.",
+          "conceptCheck": null
+        },
+        {
+          "num": 167,
+          "pdfPage": 198,
+          "indexOnPage": 1,
+          "kings": { "w": "f5", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Every white piece has to take part.",
+          "kind": "puzzle",
+          "bookLine": "1.Kf6 Kh7 2.Bf4 Kh8 3.Kf7 Kh7 4.Bf5+ Kh8 5.Be5#",
+          "sidelines": [
+            "1.Kf6 takes g7 away from the black king",
+            "2.Bf4 stops the king from going to h6",
+            "3.Kf7 makes White's king control both g8 and g7"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "With king and two bishops against a lone king, the attacking king must work with the bishops. White's king steps up to take g7 and later g8, the bishops cut off h6 and give the final checks, and mate comes on the long diagonal.",
+          "hint": "The bishops cannot do it alone. Which squares can your king take away?",
+          "conceptCheck": null
+        },
+        {
+          "num": 168,
+          "pdfPage": 199,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Mate in two can be given in more than one way.",
+          "kind": "puzzle",
+          "bookLine": "1.Ng6+ Kg8 2.Ne7#",
+          "sidelines": [
+            "1.Nxf7+ Kg8 2.Nh6# also mates in two"
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Knight and bishop mate with help from Black's own pieces: the e5-knight unmasks the b2-bishop's long diagonal with a double check, the king must go to g8, and the knight's second move covers g8 while the bishop guards g7 and h8 and Black's own rook and pawns block the rest.",
+          "hint": "Your knight is blocking the bishop's long diagonal. Move it with check of its own.",
+          "conceptCheck": null
+        },
+        {
+          "num": 169,
+          "pdfPage": 200,
+          "indexOnPage": 0,
+          "kings": { "w": "f7", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's king has been driven into the right corner.",
+          "kind": "puzzle",
+          "bookLine": "1.Nd5 Kh7 2.Bf8 Kh8 3.Bg7+ Kh7 4.Nf6#",
+          "sidelines": [
+            "1.Nd5 heads for f6"
+          ],
+          "wrongMoveNotes": [
+            { "san": "Bg7", "note": "2.Bg7?? (instead of 2.Bf8) is stalemate." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The h8 corner is the same colour as White's bishop, so mate can be forced. The knight heads for f6 while the bishop shuffles along the diagonal without stalemating the king, and the knight mates from f6.",
+          "hint": "Bring the knight toward the square that will cover the king's last flight, and be careful not to take away all of Black's moves too soon.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Mate with bishop and knight is only forced in a corner of the bishop's colour. Click the corner square where it works here.",
+            "squares": ["h8", "a1"],
+            "explanation": "White's bishop moves on dark squares, so the dark corners (h8 and a1) are the ones where mate can be forced; the book notes h8 matches the bishop's colour."
+          }
+        }
+      ]
+    },
+    {
+      "id": "sacrifice",
+      "title": "Sacrifice",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [175, 176],
+      "summary": "A sacrifice is giving up material on purpose to reach some goal, whether tactical/dynamic compensation or a lasting positional edge. Unlike a combination, a pure positional sacrifice often cannot be calculated to the end, which makes it much harder to judge.",
+      "keyPoints": [
+        "A SACRIFICE is deliberately giving up material to achieve a goal (giving material away with no goal is just madness).",
+        "Some sacrifices aim at tactical or dynamic compensation; others aim at positional compensation.",
+        "Every combination contains a sacrifice, but a sacrifice need not be part of a combination; it can stand alone.",
+        "No specific rules tell you whether a pure (non-combinational) sacrifice will work.",
+        "True sacrifices are therefore much harder to judge than combinations, which can be worked out to the end.",
+        "A positional pawn sacrifice can be justified by control of key squares and by burying an enemy piece.",
+        "Recommended reading: The Art of Sacrifice in Chess by Rudolf Spielmann and The Modern Chess Sacrifice by Leonid Shamkovich."
+      ],
+      "diagrams": [
+        {
+          "num": 170,
+          "pdfPage": 201,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A pawn sacrifice made for positional reasons.",
+          "kind": "puzzle",
+          "bookLine": "1.d6! cxd6 2.Na3 a6 3.Nc2 Bxf2+ 4.Ke2! Bc5 5.Nh4 Ne6 6.Nf5 Qf8 7.Bxf6",
+          "sidelines": [
+            "1...Qxd6 is even worse: 2.Qxd6 cxd6 3.Bxf6 gxf6 4.Nh4, and White's control of f5 and d5 leaves Black badly off",
+            "2.Na3 threatens to jump into b5",
+            "3.Nc2 aims for the route Nc2-b4-d5",
+            "After 7.Bxf6 White's grip on f5 and d5 plus pressure on d6 gives him a huge advantage"
+          ],
+          "wrongMoveNotes": [
+            { "san": "Nh4", "note": "At move 2, the tempting 2.Nh4?? fails to 2...Bxf2+! 3.Kxf2 Nxe4+, forking the king and the undefended g5-bishop. (5.Nh4 later in the main line is fine.)" },
+            { "san": "Kxf2", "note": "4.Kxf2?? allows 4...Nxe4+ followed by 5...Nxg5." }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The pawn sacrifice cannot be verified by calculation; it is purely positional. By giving up the d-pawn White gains control of d5 and entombs Black's c8-bishop, and later adds the f5 square and pressure on the backward d6-pawn.",
+          "hint": "Your advanced d-pawn could be worth more as a sacrifice than as a pawn. What squares and pieces would be affected if it disappeared?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "White's pawn sacrifice is meant to win control of one central square. Click it.",
+            "squares": ["d5"],
+            "explanation": "The book says the pawn sacrifice gives White control of the d5-square (and buries the c8-bishop); later White also controls f5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tactical-vision",
+      "title": "Tactical Vision",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [177, 177],
+      "summary": "Tactics are short-term maneuvers that exploit fleeting opportunities, either supporting your own strategy or wrecking your opponent's. Because one missed tactic can ruin a sound plan, the ability to calculate is highly prized, and the book offers a concrete training method for building tactical vision.",
+      "keyPoints": [
+        "TACTICS are maneuvers that exploit short-term opportunities; they can support your strategy and/or destroy your opponent's plans.",
+        "One overlooked tactic can wreck the best plans, so deep calculation is highly valued (tactical and combinational themes must be mastered too).",
+        "Positional ideas can be studied and mastered, but quick tactical vision is much harder to acquire.",
+        "Training method: play through the first 10-15 moves of an annotated master game (e.g. Alekhine's My Best Games of Chess 1908-1937 or Karpov's My Best Games).",
+        "Take the winner's side, cover the moves, and try to guess each next move.",
+        "Write down your positional and tactical thoughts in a notebook and only look at the real move after doing your very best.",
+        "Play the actual move and the opponent's reply on your board, then repeat the process for the next move; also note the time you spend on each decision.",
+        "Work at a comfortable pace so you don't lose concentration, but put real energy into it.",
+        "When the game is over, carefully compare your notes with the master's annotations; repeated sessions turn your mind into a sharp calculating tool.",
+        "Further reading: Alexander Kotov's Think Like a Grandmaster and Dvoretsky's Secrets of Chess Tactics; both are very advanced and may be daunting even for experienced tournament players."
+      ],
+      "diagrams": []
+    }
+  ]
+}

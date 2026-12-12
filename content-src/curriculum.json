@@ -1,0 +1,259 @@
+{
+  "_comment": "Learning-path order. Each course = one part of the book; each unit groups lessons; each lesson = one book section id (from content-src/raw/*.json). 'lichess' lists Lichess puzzle themes (or special filters) used for extra practice in that lesson.",
+  "courses": [
+    {
+      "id": "opening",
+      "title": "The Opening",
+      "blurb": "Principles first, then the ideas behind every major opening system: you play the key moves yourself.",
+      "units": [
+        { "title": "Opening principles", "lessons": [
+          { "section": "basic-opening-strategy" },
+          { "section": "development" },
+          { "section": "castling" },
+          { "section": "fianchetto" },
+          { "section": "opening-systems" },
+          { "section": "preparation" },
+          { "section": "reversed-openings" }
+        ]},
+        { "title": "Open games: 1.e4 e5", "lessons": [
+          { "section": "giuoco-piano" },
+          { "section": "two-knights-defense", "lichess": ["attackingF2F7"] },
+          { "section": "ruy-lopez" },
+          { "section": "scotch-opening" },
+          { "section": "four-knights-opening" },
+          { "section": "petroff-defense" },
+          { "section": "kings-gambit" }
+        ]},
+        { "title": "Semi-open games: 1.e4, other replies", "lessons": [
+          { "section": "sicilian-defense" },
+          { "section": "french-defense" },
+          { "section": "caro-kann-defense" },
+          { "section": "center-counter-defense" },
+          { "section": "alekhines-defense" },
+          { "section": "pirc-defense" }
+        ]},
+        { "title": "Closed games: 1.d4 d5", "lessons": [
+          { "section": "queens-gambit-declined" },
+          { "section": "qgd-capablancas-freeing-maneuver" },
+          { "section": "qgd-tarrasch-defense" },
+          { "section": "queens-gambit-accepted" },
+          { "section": "slav-defense" },
+          { "section": "semi-slav-defense" },
+          { "section": "queens-gambit-chigorin-system" },
+          { "section": "albin-counter-gambit" },
+          { "section": "colle-opening" },
+          { "section": "stonewall-attack" },
+          { "section": "boring-opening-reversed-london-system" },
+          { "section": "torre-attack" },
+          { "section": "veresov-opening" },
+          { "section": "trompowski-opening" }
+        ]},
+        { "title": "Indian defenses: 1.d4 Nf6", "lessons": [
+          { "section": "nimzo-indian-defense" },
+          { "section": "queens-indian-defense" },
+          { "section": "bogo-indian-defense" },
+          { "section": "kings-indian-defense" },
+          { "section": "grunfeld-defense" },
+          { "section": "modern-benoni-defense" },
+          { "section": "czech-benoni" },
+          { "section": "benko-gambit" },
+          { "section": "budapest-gambit" },
+          { "section": "dutch-defense" }
+        ]},
+        { "title": "Flank openings and set-ups", "lessons": [
+          { "section": "english-opening" },
+          { "section": "reti-opening" },
+          { "section": "kings-indian-attack" },
+          { "section": "botvinnik-formation" },
+          { "section": "hedgehog-formation" },
+          { "section": "larsens-opening" },
+          { "section": "orangutan" },
+          { "section": "grob" }
+        ]}
+      ],
+      "quizPart": "opening"
+    },
+    {
+      "id": "middlegame",
+      "title": "The Middlegame",
+      "blurb": "Silman's imbalances: read the position, find the plan, then execute it tactically.",
+      "units": [
+        { "title": "Thinking in imbalances", "lessons": [
+          { "section": "candidate-moves-and-imbalances" },
+          { "section": "static-versus-dynamic-advantages" },
+          { "section": "plan" },
+          { "section": "principle-of-two-weaknesses" }
+        ]},
+        { "title": "Space, squares and support points", "lessons": [
+          { "section": "space" },
+          { "section": "squares" },
+          { "section": "support-points" },
+          { "section": "centralization" },
+          { "section": "restriction" }
+        ]},
+        { "title": "Minor pieces", "lessons": [
+          { "section": "minor-pieces" },
+          { "section": "battle-of-the-minor-pieces" },
+          { "section": "laws-of-bishops" },
+          { "section": "laws-of-knights" },
+          { "section": "two-bishops" },
+          { "section": "two-knights" },
+          { "section": "entombed-pieces", "lichess": ["trappedPiece"] }
+        ]},
+        { "title": "Rooks and open files", "lessons": [
+          { "section": "open-files" },
+          { "section": "who-owns-the-file" },
+          { "section": "opening-a-file" },
+          { "section": "doubled-rooks" },
+          { "section": "alekhines-gun-tripling" },
+          { "section": "no-entrance" },
+          { "section": "the-trading-file" },
+          { "section": "mysterious-rook-moves" }
+        ]},
+        { "title": "The pawn center", "lessons": [
+          { "section": "pawn-center" },
+          { "section": "pawn-chain" },
+          { "section": "pawn-tension" },
+          { "section": "closed-and-open-positions" },
+          { "section": "overprotection" }
+        ]},
+        { "title": "Pawn structure", "lessons": [
+          { "section": "pawn-structure" },
+          { "section": "pawn-islands" },
+          { "section": "doubled-pawns" },
+          { "section": "tripled-pawns" },
+          { "section": "backward-pawns" },
+          { "section": "isolated-pawns" },
+          { "section": "isolated-pawn-couple" },
+          { "section": "hanging-pawns" },
+          { "section": "strategy-white" },
+          { "section": "strategy-black" },
+          { "section": "hanging-squares" },
+          { "section": "passed-pawns", "lichess": ["advancedPawn+middlegame"] },
+          { "section": "blockade" }
+        ]},
+        { "title": "Majorities and wing play", "lessons": [
+          { "section": "queenside-pawn-majority" },
+          { "section": "queenside-majority-versus-kingside-majority" },
+          { "section": "queenside-majority-versus-central-majority" },
+          { "section": "minority-attack" }
+        ]},
+        { "title": "Managing the fight", "lessons": [
+          { "section": "trading-pieces" },
+          { "section": "piece-activity" },
+          { "section": "material-advantage" },
+          { "section": "initiative" },
+          { "section": "compensation" },
+          { "section": "counterplay" },
+          { "section": "prophylaxis" },
+          { "section": "defensive-strategy", "lichess": ["defensiveMove"] },
+          { "section": "perpetual-check" },
+          { "section": "traps" }
+        ]},
+        { "title": "Attacking the king", "lessons": [
+          { "section": "attack-against-the-enemy-king" },
+          { "section": "castling-on-the-same-side" },
+          { "section": "castling-on-opposite-sides", "lichess": ["kingsideAttack", "queensideAttack"] },
+          { "section": "king-in-the-center", "lichess": ["exposedKing"] },
+          { "section": "classic-bishop-sacrifice", "lichess": ["special:greekGift"] },
+          { "section": "kingside-focal-points" },
+          { "section": "attack-against-h7", "lichess": ["special:targetH7"] },
+          { "section": "attack-against-g7", "lichess": ["special:targetG7"] },
+          { "section": "attack-against-f7", "lichess": ["attackingF2F7"] },
+          { "section": "attack-against-g6" },
+          { "section": "attack-against-dark-squared-complex-on-f6-g7-and-h6" },
+          { "section": "mating-net", "lichess": ["mateIn3"] }
+        ]},
+        { "title": "Combinations and tactical themes", "lessons": [
+          { "section": "combination", "lichess": ["sacrifice+middlegame"] },
+          { "section": "sacrifice", "lichess": ["sacrifice"] },
+          { "section": "tactical-vision", "lichess": ["hangingPiece", "capturingDefender"] },
+          { "section": "combination-themes" },
+          { "section": "double-attack", "lichess": ["discoveredAttack"] },
+          { "section": "fork", "lichess": ["fork"] },
+          { "section": "pins-and-skewers", "lichess": ["pin", "skewer"] },
+          { "section": "decoy", "lichess": ["attraction"] },
+          { "section": "deflection", "lichess": ["deflection"] },
+          { "section": "clearance-sacrifice", "lichess": ["clearance"] },
+          { "section": "x-rays", "lichess": ["xRayAttack"] },
+          { "section": "zwischenzug", "lichess": ["intermezzo"] },
+          { "section": "windmill", "lichess": ["doubleCheck"] }
+        ]},
+        { "title": "Mating patterns", "lessons": [
+          { "section": "mating-patterns" },
+          { "section": "back-rank-mate", "lichess": ["backRankMate"] },
+          { "section": "smothered-mate", "lichess": ["smotheredMate"] },
+          { "section": "anastasias-mate", "lichess": ["anastasiaMate"] },
+          { "section": "bodens-mate", "lichess": ["bodenMate"] },
+          { "section": "two-minor-piece-mate", "lichess": ["doubleBishopMate"] },
+          { "section": "blackburnes-mate" },
+          { "section": "damianos-mate" },
+          { "section": "grecos-mate" },
+          { "section": "legals-mate" },
+          { "section": "morphys-mate" },
+          { "section": "morphys-concealed-mate" },
+          { "section": "pillsburys-mate" },
+          { "section": "retis-mate" },
+          { "section": "rook-knight-and-pawn-mate" }
+        ]}
+      ],
+      "quizPart": "middlegame"
+    },
+    {
+      "id": "endgame",
+      "title": "The Endgame",
+      "blurb": "King activity, passed pawns and rook technique: the positions every club player must know.",
+      "units": [
+        { "title": "The active king", "lessons": [
+          { "section": "using-the-king" },
+          { "section": "king-and-pawn-versus-king", "lichess": ["pawnEndgame"] },
+          { "section": "opposition", "lichess": ["pawnEndgame+zugzwang"] },
+          { "section": "square-of-the-pawn", "lichess": ["pawnEndgame+advancedPawn"] },
+          { "section": "triangulation", "lichess": ["zugzwang+endgame"] },
+          { "section": "saving-pawn-moves" }
+        ]},
+        { "title": "Passed pawns", "lessons": [
+          { "section": "passed-pawns-in-the-endgame", "lichess": ["advancedPawn+endgame"] },
+          { "section": "pawn-majority-and-outside-passed-pawn" },
+          { "section": "promotion-and-underpromotion", "lichess": ["promotion", "underPromotion"] },
+          { "section": "passed-pawns-in-a-queen-endgame", "lichess": ["queenEndgame"] }
+        ]},
+        { "title": "Simplifying and minor pieces", "lessons": [
+          { "section": "exchanging" },
+          { "section": "bishop-and-wrong-rook-pawn" },
+          { "section": "minor-pieces-in-the-endgame", "lichess": ["bishopEndgame", "knightEndgame"] },
+          { "section": "cat-and-mouse" },
+          { "section": "queen-and-minor-piece-fights" }
+        ]},
+        { "title": "Rook endgames", "lessons": [
+          { "section": "using-the-rooks" },
+          { "section": "active-rook", "lichess": ["rookEndgame"] },
+          { "section": "rooks-behind-passed-pawns", "lichess": ["rookEndgame+advancedPawn"] },
+          { "section": "lucena-position" },
+          { "section": "philidor-position" },
+          { "section": "short-and-long-side-of-the-board" },
+          { "section": "two-hogs-on-the-seventh" }
+        ]},
+        { "title": "Saving the game", "lessons": [
+          { "section": "stalemate" }
+        ]}
+      ],
+      "quizPart": "endgame"
+    },
+    {
+      "id": "practical",
+      "title": "Practical Matters",
+      "blurb": "Material values, blunders, the clock and the psychology of the fight.",
+      "units": [
+        { "title": "Over the board", "lessons": [
+          { "section": "point-count" },
+          { "section": "blunder", "lichess": ["hangingPiece"] },
+          { "section": "time-pressure" },
+          { "section": "draw-offer" },
+          { "section": "psychology" }
+        ]}
+      ],
+      "quizPart": "practical"
+    }
+  ]
+}

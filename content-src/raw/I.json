@@ -1,0 +1,748 @@
+{
+  "chunk": "I",
+  "pdfPages": [
+    289,
+    306
+  ],
+  "sections": [
+    {
+      "id": "principle-of-two-weaknesses",
+      "title": "Principle of Two Weaknesses",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        263,
+        264
+      ],
+      "summary": "A key aim is to create a target in the enemy camp and aim your whole army at it, but a lone weakness can usually be held because the defender only has one spot to guard. The principle says that adding a second weakness (or a second advantage) elsewhere overloads the defense. It applies in both the middlegame and the endgame.",
+      "keyPoints": [
+        "One of your main goals is to create an attackable weakness in the opponent's position and then bring all your pieces to bear on it.",
+        "A single weakness is often defensible, since the defender can concentrate everything on that one point.",
+        "Creating a second weakness or advantage stretches the defender beyond what he can handle; the idea works in the middlegame and in the endgame.",
+        "The attacker usually has more space and freer piece movement (better 'balance'), so he can switch quickly from one target area to another.",
+        "The defender, short of mobility, cannot shift his forces between two troubled areas fast enough.",
+        "If two targets are not enough, look to create a third (for example, a pawn advance that turns the enemy's pawns on another wing into targets).",
+        "The second 'weakness' need not be a weak pawn: a new advantage such as a threat against the king serves the same purpose."
+      ],
+      "diagrams": [
+        {
+          "num": 256,
+          "pdfPage": 289,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's position contains more weaknesses than he can defend.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "If White needs yet another target, the plan a2-a4-a5 turns Black's queenside pawns into a third weakness."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is already hammering the d6-pawn (target one) and controls the dark squares around Black's king (target two). Those two problem areas should suffice to win; if not, White can manufacture a third by advancing the a-pawn to a5 against Black's queenside pawns.",
+          "hint": "Count how many separate areas Black has to defend at once.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black pawn that is White's first target in this position.",
+            "squares": [
+              "d6"
+            ],
+            "explanation": "The d6-pawn is under pressure from White's rook and queen; the dark squares near Black's king are the second weakness, and the queenside pawns could become a third."
+          }
+        },
+        {
+          "num": 257,
+          "pdfPage": 290,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Overloading the defense.",
+          "kind": "puzzle",
+          "bookLine": "1.h5!",
+          "sidelines": [
+            "The follow-up threat is h5-h6, with mating ideas on g7."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's strong passed d-pawn has Black on the defensive, yet that single plus has not produced a win. 1.h5! creates a second front: Black now also has to worry about his king, since h5-h6 would bring threats of mate on g7. Defending against both problems at once throws Black's game into disarray.",
+          "hint": "Black's forces are busy with the passed pawn. Where else could you give him something to worry about?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What does White's recommended move add to the position?",
+            "options": [
+              "It immediately wins a pawn",
+              "It opens a second front against Black's king, on top of the passed d-pawn",
+              "It forces a queen trade into a won ending",
+              "It defends the d6-pawn"
+            ],
+            "answer": 1,
+            "explanation": "The passed pawn is weakness number one; the h-pawn advance creates a second problem (king safety), stretching Black's defense."
+          }
+        }
+      ]
+    },
+    {
+      "id": "prophylaxis",
+      "title": "Prophylaxis",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        265,
+        266
+      ],
+      "summary": "Prophylaxis, a term coined by Nimzovich, means a move or strategy that prevents the opponent from carrying out an action or plan. It can be very subtle or quite blunt. Typically you identify the freeing break your opponent wants and take it away before it happens.",
+      "keyPoints": [
+        "Prophylaxis (a Nimzovich term; 'prophylactic' means preventive) is any move or plan that stops the opponent from executing some action or plan.",
+        "Prophylactic play ranges from very subtle to brutally direct; even a direct solution can hide some subtlety.",
+        "Ask which freeing pawn break the opponent is aiming for, and remove that option.",
+        "Clamping down on a key square in advance (like e5 in the example) is itself prophylaxis.",
+        "It is acceptable to hand the opponent one square if in return his entire army stays suffocated: one square for one piece does not compensate for a general lack of space.",
+        "Once enemy counterplay is shut down, the side with more space can build an attack at leisure."
+      ],
+      "diagrams": [
+        {
+          "num": 258,
+          "pdfPage": 291,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A moment that calls for prophylaxis.",
+          "kind": "puzzle",
+          "bookLine": "1.c5!",
+          "sidelines": [
+            "White then follows up with Ne5 and builds a kingside attack at leisure."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has much more space and activity. Black's usual freeing tries are ...e6-e5 (already ruled out because White controls e5) and ...c6-c5, which Black is about to play: it would gain space, strike at White's center and wake up the b7-bishop on the long diagonal. 1.c5! stops this break and gains even more space. Black gets the d5-square, but one square for one piece cannot make up for the cramping of his whole army.",
+          "hint": "Which freeing pawn advance is Black about to make, and how can you rule it out permanently?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which Black freeing advance is White's prophylactic move aimed at?",
+            "options": [
+              "...e6-e5",
+              "...c6-c5",
+              "...h7-h5",
+              "...a7-a5"
+            ],
+            "answer": 1,
+            "explanation": "...e6-e5 is already impossible because White controls e5; the remaining freeing break is ...c6-c5, which would also activate the b7-bishop. Pushing the c-pawn first prevents it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "queenside-pawn-majority",
+      "title": "Queenside Pawn Majority",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        267,
+        269
+      ],
+      "summary": "A pawn majority means having more pawns than the opponent in a particular area of the board, which normally implies the opponent has a majority of his own elsewhere. The queenside majority has a strong reputation; this section and its two subsections examine whether, and why, it beats a kingside or central majority.",
+      "keyPoints": [
+        "A PAWN MAJORITY = more pawns than the opponent in a given sector of the board.",
+        "The catch: the opponent normally owns a majority of his own somewhere else, waiting to advance.",
+        "The queenside majority is often praised as especially strong; whether it beats a central or kingside majority, and why, is covered in the two subsections that follow."
+      ],
+      "diagrams": [],
+      "notes": "The parent heading's own text occupies only p.267; its two subsections fill pp.268-269."
+    },
+    {
+      "id": "queenside-majority-versus-kingside-majority",
+      "title": "Queenside Majority Versus Kingside Majority",
+      "part": "middlegame",
+      "parent": "queenside-pawn-majority",
+      "bookPages": [
+        268,
+        268
+      ],
+      "summary": "A queenside majority is usually better than a kingside majority because both kings are normally castled on the kingside. In the endgame, the passed pawn it creates (an outside passed pawn) is far from the kings and therefore a bigger promotion threat. If both sides had castled queenside, the reverse would hold.",
+      "keyPoints": [
+        "With both kings castled kingside, a queenside majority is generally superior to a kingside majority.",
+        "Reason: in an endgame, the passed pawn created by the queenside majority is an 'outside passed pawn', far away from the kings and thus more dangerous.",
+        "A passed pawn produced by the kingside majority stays close to the kings, so the enemy king can stop it easily.",
+        "The judgment depends on where the kings are: if both sides castled queenside, the kingside majority would be the better one."
+      ],
+      "diagrams": [
+        {
+          "num": 259,
+          "pdfPage": 294,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "h7"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The queenside majority comes out on top.",
+          "kind": "puzzle",
+          "bookLine": "1.b5!",
+          "sidelines": [
+            "Black can make a passed pawn with ...e4, but it goes nowhere because White's king is already in that area."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Material is level, but White's two-against-one on the queenside will yield a passed pawn that Black's king, sitting on the kingside, cannot stop. Black's own majority can only create a passer near White's king, which neutralizes it easily.",
+          "hint": "Which side's majority can produce a passed pawn far away from both kings?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is White's majority worth more than Black's in this ending?",
+            "options": [
+              "White has an extra pawn",
+              "Black's pawns are doubled",
+              "White's passed pawn will appear far from the kings, out of reach of Black's king",
+              "White's king is closer to the queenside"
+            ],
+            "answer": 2,
+            "explanation": "Pawns are equal; the point is that the queenside passer is an outside passed pawn the Black king cannot catch, while Black's potential passer is near White's king."
+          }
+        }
+      ],
+      "notes": "Diagram 259: The book gives 1.b5! inside parentheses as the way to create the unstoppable passed pawn."
+    },
+    {
+      "id": "queenside-majority-versus-central-majority",
+      "title": "Queenside Majority Versus Central Majority",
+      "part": "middlegame",
+      "parent": "queenside-pawn-majority",
+      "bookPages": [
+        269,
+        269
+      ],
+      "summary": "In an endgame, a queenside majority is usually better than a central one. In the middlegame, however, the central majority is generally more valuable because its pawns gain space in the most important part of the board.",
+      "keyPoints": [
+        "Endgame: a queenside majority is generally better than a central majority.",
+        "Middlegame: a central majority is usually worth more, because those pawns grab space in the board's most important area.",
+        "A mobile central majority (a pawn roller) can be far more dangerous than a dormant queenside majority, so the side owning it should set it in motion while the middlegame lasts."
+      ],
+      "diagrams": [
+        {
+          "num": 260,
+          "pdfPage": 295,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black's central majority against White's queenside majority; Black moves.",
+          "kind": "puzzle",
+          "bookLine": "1...e5",
+          "sidelines": [
+            "Black follows up with ...f5 on the next move, forming a central pawn roller."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "With pieces still on the board, Black's central pawns matter more than White's idle queenside majority. Advancing ...e5 and then ...f5 sets up a central pawn roller that gains space and poses real threats, while White's queenside pawns are slow to have any effect.",
+          "hint": "This is a middlegame. Which pawns can gain space in the most important part of the board?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black's majority the more valuable one in this position?",
+            "options": [
+              "Black has an extra pawn",
+              "It is still a middlegame, and central pawns gain space in the key area of the board",
+              "Central majorities are always better in endgames",
+              "White's queenside pawns are doubled"
+            ],
+            "answer": 1,
+            "explanation": "In the middlegame a central majority outranks a queenside one because it claims central space; the queenside majority tends to matter more once an endgame arrives."
+          }
+        }
+      ],
+      "notes": "Diagram 260: The book writes '1...e5 followed by 2...f5' without giving White's second move, so only 1...e5 is recorded as bookLine."
+    },
+    {
+      "id": "restriction",
+      "title": "Restriction",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        270,
+        270
+      ],
+      "summary": "Restrictive strategy, popularized by Nimzovich in the early 1900s, is now a normal part of every strong player's game. Restriction, blockade and prophylaxis share one idea: preventing the opponent from carrying out a plan. The example shows Black stopping White's g2-g4 advance in a King's Indian structure.",
+      "keyPoints": [
+        "Restriction was popularized by Nimzovich in the early 1900s and is now a standard ingredient of everyone's play.",
+        "Restriction, blockade and prophylaxis are facets of one idea: stopping the opponent from using a plan or idea.",
+        "First identify the opponent's desired advance and why it matters (in the example, g2-g4 would undermine Black's e4-pawn and gain kingside space).",
+        "Note how the opponent intends to prepare it (h3, Kh2, Rg1, or a knight reroute like Nc3-d1-e3) so you know what you are fighting.",
+        "Restrict the advance by aiming pieces and pawns at the key square (g4).",
+        "Combine restriction with looking for your own counterplay (here along the g-file).",
+        "A piece reroute (...Qd8-e8-g6) can complete a lasting clamp on the critical square."
+      ],
+      "diagrams": [
+        {
+          "num": 261,
+          "pdfPage": 296,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move: restrain White's plans.",
+          "kind": "puzzle",
+          "bookLine": "1...Nf6 2.h3 h5",
+          "sidelines": [
+            "Black continues with ...Qd8-e8-g6, establishing a firm clamp on g4."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A typical King's Indian Defense situation. White wants to prepare g2-g4 (with h3, Kh2, Rg1, or by rerouting a knight via Nc3-d1-e3), which would undermine Black's e4-pawn and win kingside space. Black restricts this by bringing the knight to f6 to hit g4 and meeting h3 with ...h5, then adding the queen via e8 to g6, while aiming for play on the g-file.",
+          "hint": "What pawn advance does White dream of on the kingside, and which square do you need to control to stop it?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that Black's restrictive plan is built around.",
+            "squares": [
+              "g4"
+            ],
+            "explanation": "Everything (...Nf6, ...h5, ...Qe8-g6) targets g4 so that White can never achieve g2-g4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "space",
+      "title": "Space",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        271,
+        271
+      ],
+      "summary": "Pawns work like a fence: the territory behind your pawn line is yours. More space means more room for your pieces to maneuver. Therefore the side with more space should usually avoid exchanges, while the cramped side should seek them.",
+      "keyPoints": [
+        "Think of a pawn chain as a fence: the area behind it is territory you have claimed.",
+        "Extra space is valuable because it gives your pieces more room to move about.",
+        "The side with more space should generally avoid exchanges, since trades give the cramped opponent more breathing room.",
+        "The cramped defender should actively look for trades, which make his restricted position easier to bear."
+      ],
+      "diagrams": [
+        {
+          "num": 262,
+          "pdfPage": 297,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's advanced pawns give him a large space advantage.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's pawns reach deep into Black's half of the board, fencing off a large territory where White's pieces can roam, while Black's pieces are squeezed into the last few ranks. White should keep pieces on the board; Black should welcome exchanges to relieve the congestion.",
+          "hint": "Look at where each side's pawn line stands and how much room each army has behind it.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black is cramped here. What general policy fits his situation?",
+            "options": [
+              "Avoid all exchanges and keep pieces on",
+              "Seek piece exchanges to ease the cramp",
+              "Keep the queens on and wait passively"
+            ],
+            "answer": 1,
+            "explanation": "The side with less space benefits from trades, which free up room; the side with more space (White) should avoid them."
+          }
+        }
+      ]
+    },
+    {
+      "id": "squares",
+      "title": "Squares",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        272,
+        272
+      ],
+      "summary": "Fighting to dominate a single square, rather than for material or an attack, is hard for many amateurs to appreciate but essential to improvement. An undefended square (a hole) is an ideal home for a knight or bishop, and a piece planted there becomes worth more than its counterpart.",
+      "keyPoints": [
+        "Struggling for control of one square, instead of material or attack, is a difficult but crucial concept for improving players.",
+        "An undefended square is also called a HOLE.",
+        "Holes make excellent homes, especially for knights and bishops, though other pieces can profit from them too.",
+        "A piece that reaches such a hole will usually become more valuable than the corresponding enemy piece.",
+        "So winning a square is a form of material gain: your pieces simply become worth more than the opponent's."
+      ],
+      "diagrams": [
+        {
+          "num": 263,
+          "pdfPage": 298,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White controls the d5-square.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The d5-square belongs to White: no Black pawn can ever challenge it, and White's pieces bear down on it. A White knight or bishop settled there would outclass its Black counterpart, which is effectively a material gain.",
+          "hint": "Find a central square that Black's pawns can never contest.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square (hole) that White owns in this position.",
+            "squares": [
+              "d5"
+            ],
+            "explanation": "d5 cannot be attacked by any Black pawn, making it an ideal post for a White knight or bishop."
+          }
+        }
+      ]
+    },
+    {
+      "id": "static-versus-dynamic-advantages",
+      "title": "Static Versus Dynamic Advantages",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        273,
+        275
+      ],
+      "summary": "A static advantage is long-term (pawn structure, material, superior minor pieces) and usually persists into the endgame. A dynamic advantage is temporary (development, initiative, active pieces) and must be cashed in before it disappears. Often one side holds a static plus and the other a dynamic one, which dictates both players' plans.",
+      "keyPoints": [
+        "STATIC advantage: a long-term plus, usually based on pawn structure (weak enemy pawns, strong center, extra space, etc.), extra material, or better minor pieces (e.g., strong knight versus bad bishop).",
+        "Static advantages are highly desirable because they normally last into the endgame: a weak enemy pawn can be attacked through the middlegame and still hounded in the ending.",
+        "DYNAMIC advantage: temporary factors such as a lead in development, the initiative, or more active pieces.",
+        "Use a dynamic plus before it evaporates: before the opponent catches up in development, before your initiative runs dry, or before your active pieces get traded off.",
+        "Many games pit one side's static (long-lasting) edge against the other side's dynamic (short-term) edge.",
+        "The side with the static plus should activate his own pieces, trade his inactive pieces for the opponent's strong ones, or neutralize the enemy's active units; then the structural edge will decide.",
+        "The side with the dynamic plus must go for a quick knockout, or convert his activity into static advantages of his own before the opponent reaches his goals.",
+        "Development versus material (e.g., a pawn sacrificed for a lead in development) is a clash of philosophies: saving material for the endgame versus maximum activity now.",
+        "Either side can win such battles; imagination and steady nerves are the most important qualities in these positions."
+      ],
+      "diagrams": [
+        {
+          "num": 264,
+          "pdfPage": 299,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's weak c-pawn will plague him for the rest of the game.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's plus is static: a structural weakness in Black's camp, the c-pawn, which White's pieces can target throughout the middlegame and keep attacking in any endgame.",
+          "hint": "Look for a Black pawn that will stay weak no matter how many pieces are traded.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the weak Black pawn that gives White a lasting (static) advantage.",
+            "squares": [
+              "c6"
+            ],
+            "explanation": "The c6-pawn sits on the half-open c-file facing White's doubled rooks; this structural weakness will not go away and persists into the endgame."
+          }
+        },
+        {
+          "num": 265,
+          "pdfPage": 300,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e2",
+            "b": "c7"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's active pieces give him a strong dynamic advantage.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's plus lies in piece activity rather than structure: his pieces are aggressively posted against Black's position. Such an advantage is temporary, so White must exploit it before Black untangles or trades off the active pieces.",
+          "hint": "Is White's edge something permanent, or something that could disappear if Black regroups?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What kind of advantage does White have here, and what does it demand?",
+            "options": [
+              "A static edge that will last into the endgame, so White can take his time",
+              "A material edge, so White should trade everything",
+              "A dynamic edge based on active pieces, which must be used before it fades",
+              "No real advantage; the position is balanced"
+            ],
+            "answer": 2,
+            "explanation": "Active pieces are a dynamic (temporary) plus; White must act before Black catches up or exchanges the strong White pieces."
+          }
+        },
+        {
+          "num": 266,
+          "pdfPage": 301,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "e8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Development against material.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is a pawn down, which favors Black in the long run, but White's lead in development and active pieces give him the initiative. Black has stored up material for the endgame while White tries to extract the maximum from the present; either side can prevail, and imagination plus good nerves are what count.",
+          "hint": "Compare what each side has: something for later versus something for right now.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White is a pawn down. What does he have in return?",
+            "options": [
+              "A lead in development and active pieces, a short-term plus",
+              "A superior pawn structure for the endgame",
+              "An extra piece",
+              "A long-term static advantage"
+            ],
+            "answer": 0,
+            "explanation": "Black's extra pawn is a long-term (static) asset; White's compensation is dynamic: better development, active pieces and the initiative."
+          }
+        }
+      ]
+    },
+    {
+      "id": "support-points",
+      "title": "Support Points",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        276,
+        278
+      ],
+      "summary": "Support points are advanced squares (on the fourth, fifth and sixth ranks) that make excellent homes for your pieces; they are also called weak squares or holes. They matter so much that creating one can be the purpose of a whole plan. Guard against giving them to the opponent and work hard to create your own.",
+      "keyPoints": [
+        "SUPPORT POINTS are advanced squares on the 4th, 5th or 6th rank that serve as fine posts for your pieces; they are also known as weak squares or holes (see Squares, p.272).",
+        "A support point can be so important that creating one is the goal of an entire plan.",
+        "Be very careful not to let such a square fall into the opponent's hands.",
+        "Conversely, invest real energy in creating a support point of your own; whatever piece reaches it will be energized.",
+        "Why they are excellent homes, reason 1: a fortified, advanced square raises the activity of the piece standing on it.",
+        "Reason 2: a true support point cannot be attacked by an enemy pawn, so it is a permanent home rather than one the opponent can challenge at will.",
+        "Reason 3: if an enemy pawn can attack the square, advancing that pawn usually costs something serious (it weakens a pawn, another square, etc.)."
+      ],
+      "diagrams": [
+        {
+          "num": 267,
+          "pdfPage": 302,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A support point on c6.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's knight has settled on a strong advanced post on c6, from where it harasses Black's whole army. The fortified square greatly increases the knight's activity.",
+          "hint": "Find the advanced square where a White piece is firmly anchored and dominates Black's forces.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click White's support point in this position.",
+            "squares": [
+              "c6"
+            ],
+            "explanation": "The knight on c6 sits on a fortified advanced square and torments Black's entire position from there."
+          }
+        },
+        {
+          "num": 268,
+          "pdfPage": 303,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g2",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A support point on d6.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's dark-squared bishop occupies d6, a square that no Black pawn can ever attack. The bishop can therefore stay there permanently without being driven away.",
+          "hint": "Which Black pawns could ever challenge White's advanced bishop?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is d6 such a good home for White's bishop?",
+            "options": [
+              "It attacks Black's king directly",
+              "No Black pawn can ever attack it there, so it is a permanent post",
+              "It cannot be attacked by any Black piece",
+              "It defends White's king"
+            ],
+            "answer": 1,
+            "explanation": "A true support point cannot be challenged by an enemy pawn, so the piece on it can stay indefinitely."
+          }
+        },
+        {
+          "num": 269,
+          "pdfPage": 303,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A support point on f5.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Black can evict the knight with ...g7-g6, but that leaves the h6-pawn hanging and the whole kingside weakened."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The White knight is comfortably placed on f5. Black's g-pawn could attack it, but that advance would leave the h6-pawn loose and expose Black's kingside, so chasing the knight carries a heavy price.",
+          "hint": "Black has a pawn that could kick the knight. What would that pawn move cost him?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black could drive the knight from f5 with ...g6. Why is that unattractive?",
+            "options": [
+              "It allows an immediate back-rank mate",
+              "It drops the e5-pawn at once",
+              "It leaves the h6-pawn hanging and weakens the whole kingside",
+              "The knight is not actually attacked by ...g6"
+            ],
+            "answer": 2,
+            "explanation": "When a support point can be hit by an enemy pawn, pushing that pawn creates new weaknesses; here ...g6 abandons h6 and loosens Black's king position."
+          }
+        }
+      ]
+    },
+    {
+      "id": "trading-pieces",
+      "title": "Trading Pieces",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        279,
+        279
+      ],
+      "summary": "Exchanges are a normal part of chess and should not be feared, provided the pieces traded are of equal value. Avoid an equal trade only when your piece is doing a far better job than its counterpart, and actively seek to swap your bad pieces for the opponent's good ones.",
+      "keyPoints": [
+        "Many beginners fear trading, but exchanges are normal and welcome as long as the units are of equal value (see Point Count, p.340).",
+        "Giving a rook for a bishop is not an equal trade, since the rook is stronger, unless other compensating factors exist.",
+        "Trading a rook for a rook is perfectly fine.",
+        "Avoid an equal exchange only if your piece is performing much better than the equivalent enemy piece.",
+        "Conversely, it is highly desirable to trade your bad pieces for the opponent's good ones; always look for such exchanges."
+      ],
+      "diagrams": [
+        {
+          "num": 270,
+          "pdfPage": 305,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move.",
+          "kind": "puzzle",
+          "bookLine": "1...Bg5!",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's e7-bishop is very bad, while White's bishop on h6 is a good, active piece. 1...Bg5! offers to swap the bad bishop for the good one, a bad-for-good exchange that should always be on your radar.",
+          "hint": "Compare your worst piece with White's best one. Can you make them disappear together?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the point of Black's recommended move?",
+            "options": [
+              "To win White's h6-bishop outright",
+              "To trade his own bad bishop for White's good bishop",
+              "To launch a pawn storm on the kingside",
+              "To avoid all exchanges because Black has less space"
+            ],
+            "answer": 1,
+            "explanation": "Exchanging a bad piece for the opponent's good piece is exactly the kind of trade the section recommends."
+          }
+        }
+      ]
+    },
+    {
+      "id": "traps",
+      "title": "Traps",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        280,
+        280
+      ],
+      "summary": "Trying to trick the opponent is justified when you are lost or in trouble, but routinely playing for traps and hoping is a bad habit that hurts your play and results. Always assume your opponent will find the best reply; a move may contain a trap, but it must still improve your position if the trap is seen.",
+      "keyPoints": [
+        "Setting tricks is reasonable when you are completely lost or in real trouble.",
+        "Otherwise, playing for traps and hoping the opponent falls for them is a bad habit that weakens your play and your results.",
+        "ALWAYS expect the best move from your opponent.",
+        "Your moves can carry a trap, but if the opponent sees it (assume he will), the move should still have improved your position.",
+        "The ideal is a move chosen for positional reasons that happens to set a trap as a bonus."
+      ],
+      "diagrams": [
+        {
+          "num": 271,
+          "pdfPage": 306,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move.",
+          "kind": "puzzle",
+          "bookLine": "1...Ne6! 2.Kg2 Ng7!",
+          "sidelines": [
+            "2.f5?? Nxd4! 3.cxd4 Bxd4 wins for Black: this is the trap.",
+            "2.Qe2 is the other sensible way to sidestep the trap, again met by 2...Ng7!"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "1...Ne6! is Black's best move for positional reasons, and it also contains a trap: if White grabs at it with 2.f5?, the sequence 2...Nxd4! 3.cxd4 Bxd4 wins for Black. Black expects White to see this and avoid it with 2.Kg2 or 2.Qe2, after which 2...Ng7! prepares both ...Re8 and ...Nf5 with advantage. The trap is a bonus, not the reason for the move.",
+          "hint": "Look for a knight move that improves Black's position on its own merits, and notice what it might set up if White gets careless.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black's recommended knight move good even if White spots the trap?",
+            "options": [
+              "Because White will probably overlook the trap",
+              "It forces checkmate in a few moves",
+              "It wins the d4-pawn by force",
+              "It is a positionally useful regrouping: the knight heads for g7 to support ...Re8 and ...Nf5"
+            ],
+            "answer": 3,
+            "explanation": "The book stresses that a trap should only be a side benefit; here the knight maneuver improves Black's position whether or not White falls for 2.f5??."
+          }
+        }
+      ]
+    }
+  ]
+}

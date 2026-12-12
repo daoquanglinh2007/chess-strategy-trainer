@@ -1,0 +1,1249 @@
+{
+  "chunk": "H",
+  "pdfPages": [
+    261,
+    288
+  ],
+  "sections": [
+    {
+      "id": "pawn-structure",
+      "title": "Pawn Structure",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        235,
+        254
+      ],
+      "summary": "The pawn skeleton is the most reliable guide to a position: it suggests which plans make sense, whether an endgame would favor you, and whether one side carries a lasting (static) defect. This chapter surveys the basic structures every player should understand.",
+      "keyPoints": [
+        "Philidor's famous dictum: \"Pawns are the soul of chess.\"",
+        "Reading the pawn structure tells you which plan or plans to choose.",
+        "It also tells you when steering toward an endgame is a good idea.",
+        "And it reveals when a position suffers from a permanent, static inferiority.",
+        "Many club players ignore or misread these signals, so time spent on pawn-structure basics pays off handsomely.",
+        "Structures covered: backward, doubled, isolated, isolated pawn couple (hanging pawns and the c3/d4 'hanging squares' case), passed, pawn islands and tripled pawns."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "backward-pawns",
+      "title": "Backward Pawns",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        236,
+        238
+      ],
+      "summary": "A backward pawn has been left behind by its neighbors: they can no longer protect it and it cannot safely step up beside them. Whether it is a real liability depends on the file it stands on, how well it and the square in front of it are covered, what job it is doing, and whether it can still advance.",
+      "keyPoints": [
+        "Definition: a pawn that lags behind the friendly pawns on adjacent files, so they cannot guard it and it cannot safely advance to join them.",
+        "A backward pawn on an open file is a natural target because the enemy rooks can double against it.",
+        "Even if the backward pawn itself is safe, the hole in front of it may become a base for enemy pieces (in diagram 226 the b6-square hosts a White bishop and d5 is weak too).",
+        "Question 1: Is it on an open file? If not, it is unlikely to become a serious weakness (Black's b7-pawn in diagram 226).",
+        "Question 2: How well is it defended? A well-protected backward pawn, even on an open file, can withstand many attacks.",
+        "Question 3: Is the square directly in front of it adequately controlled by pieces? In diagram 226 Black failed to cover those squares; in diagram 227 the 'weak' square is not weak at all.",
+        "Question 4: Is it doing useful work, such as supporting the pawns that advanced past it? In diagram 228 the d6-pawn makes e5 rock-solid, which blunts White's b2-bishop and gives Black control of d4.",
+        "Question 5: Can it advance safely and so shed its backward status? In diagram 228 Black can play ...d5."
+      ],
+      "diagrams": [
+        {
+          "num": 226,
+          "pdfPage": 262,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's backward pawns on b7 and d6 leave White in control of two weak squares.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black has two backward pawns. The b7-pawn is not on an open file, so it is not a big weakness in itself, though the hole on b6 in front of it already houses a White bishop. The d6-pawn is more serious: it stands on a file where White's rooks can line up against it, and the square in front of it, d5, is also weak.",
+          "hint": "Compare Black's two backward pawns: which one can White's rooks reach along a file?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the backward Black pawn that White's rooks can pile up against.",
+            "squares": [
+              "d6"
+            ],
+            "explanation": "The d6-pawn sits on the d-file where White's rooks can double against it; the b7-pawn is not on an open file, so it is not a real target (the b6 hole is the problem there)."
+          }
+        },
+        {
+          "num": 227,
+          "pdfPage": 263,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Here both the d6-pawn and the d5-square are well covered.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "1...d5 is a threat: Black is ready to advance the backward pawn.",
+            "1.Nd5 Bxd5 obliges White to recapture with the e-pawn, so no White piece settles on d5."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's backward d6-pawn is well protected and in no danger. The square in front of it is not a genuine hole either: Black is threatening to break with ...d5 himself, and if a White knight lands on d5 Black captures it with the bishop so that White has to retake with a pawn and cannot keep a piece there.",
+          "hint": "Before calling a backward pawn weak, check who really controls the square in front of it.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black's backward d6-pawn not a liability in this position?",
+            "options": [
+              "It is well defended and Black firmly controls d5, even threatening ...d5",
+              "It is a passed pawn",
+              "It stands on a closed file that White can never open",
+              "White's pieces are unable to approach d5 at all"
+            ],
+            "answer": 0,
+            "explanation": "Both the pawn and the square in front of it are adequately covered: ...d5 is on the cards, and Nd5 can be met by ...Bxd5, forcing White to occupy d5 with a pawn instead of a piece."
+          }
+        },
+        {
+          "num": 228,
+          "pdfPage": 264,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "h1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "The d6-pawn only looks backward.",
+          "kind": "puzzle",
+          "bookLine": "1...d5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The d6-pawn is backward in name only. It props up the e5-pawn, which shuts in White's b2-bishop and gives Black a grip on d4, and it can also advance at once to d5 safely, after which it is no longer backward.",
+          "hint": "Can the 'weak' pawn simply move forward without coming to harm?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Which square does the d6-pawn (via its support of e5) help Black control? Click it.",
+            "squares": [
+              "d4"
+            ],
+            "explanation": "By keeping e5 solid, the d6-pawn blocks White's b2-bishop and gives Black control of d4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "doubled-pawns",
+      "title": "Doubled Pawns",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        239,
+        240
+      ],
+      "summary": "Doubled pawns are not automatically bad: they hand their owner an extra file for the rooks and, when central, can cover squares that a normal structure could not. Their drawbacks are inflexibility and, in the worst case, plain weakness, with the front pawn usually becoming the target.",
+      "keyPoints": [
+        "Doubled pawns are widely disliked, yet they are often harmless and sometimes a real asset.",
+        "Plus 1: the doubling gives the owner an extra open file for the rooks.",
+        "Plus 2: central doubled pawns can control critical squares that undoubled pawns could not (in diagram 229 the e3/e4 pair covers d4, f4, d5 and f5, and White gets the f-file).",
+        "Minus: they can be inflexible and, at worst, simply weak.",
+        "As a rule, the front (leading) pawn of the doubled pair is the one that gets attacked (in diagram 230 Black targets c4 with ...Ba6 and ...Nb8-c6-a5)."
+      ],
+      "diagrams": [
+        {
+          "num": 229,
+          "pdfPage": 265,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A doubled pawn that serves its owner well.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's doubled e-pawns (e3 and e4) cover d4, f4, d5 and f5, squares an ordinary structure could not control together, and the doubling has also given White the f-file for the rooks.",
+          "hint": "Count the squares White's e-pawns guard and look at which file the doubling handed to White's rook.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What does White get from the doubled e-pawns in this position?",
+            "options": [
+              "Control of d4, f4, d5 and f5 plus the f-file for the rooks",
+              "A protected passed pawn on the e-file",
+              "Nothing: they are weak and must be traded off quickly",
+              "An open h-file for a kingside attack"
+            ],
+            "answer": 0,
+            "explanation": "The book stresses that the e3/e4 pair controls d4, f4, d5 and f5, and the f-file is an extra benefit of the structure."
+          }
+        },
+        {
+          "num": 230,
+          "pdfPage": 266,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White's c4-pawn is exposed to attack.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Black's plan: ...Ba6 and ...Nb8-c6-a5 to gang up on c4."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's doubled c-pawns are a liability here: the front pawn on c4 cannot be guarded by another pawn, so Black aims his pieces at it with ...Ba6 and the knight maneuver ...Nb8-c6-a5.",
+          "hint": "Which of White's doubled pawns stands in front, where no pawn can defend it?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the doubled White pawn Black should aim at.",
+            "squares": [
+              "c4"
+            ],
+            "explanation": "The lead pawn of the doubled pair, c4, is the usual target; ...Ba6 and ...Nc6-a5 both hit it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "isolated-pawns",
+      "title": "Isolated Pawns",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        241,
+        244
+      ],
+      "summary": "An isolated pawn has no friendly pawn on either neighboring file, so only pieces can defend it. It is not automatically weak: it may be a dangerous passer, control key central squares, smash the enemy structure or give the rooks two half-open files. The side playing against it should blockade it, exchange minor pieces and pile heavy pieces on it.",
+      "keyPoints": [
+        "Definition: a pawn with no friendly pawn on the adjacent files; its fellow pawns can never protect it, so it is exposed to attack by enemy pieces.",
+        "It is a myth that an isolated pawn is always a weakness.",
+        "It may be an unstoppable passed pawn (diagram 231).",
+        "Placed in the center, it can guard important central squares (diagram 232: White's d4-pawn controls c5 and e5).",
+        "It can act as a battering ram that breaks up the opponent's healthier structure (diagram 233: ...a4 and ...axb3 leaves White with an isolated pawn).",
+        "Even when it is going nowhere, the half-open files on both sides of it can make your rooks more active than the opponent's (diagram 232).",
+        "Against an isolated pawn, step 1: stop it moving by controlling the square directly in front of it; a fixed target is much easier to hit than a moving one.",
+        "Step 2: the square in front of it can never be covered by a pawn, so it makes an ideal support point for one of your pieces (see Blockade, page 178).",
+        "Step 3: an advanced isolani (White pawn on d4, Black pawn on d5) gains space and activates its side's pieces, so the defender should swap off all the minor pieces, put a rook in front of the pawn to immobilize it, and place the queen behind the rook to double against it.",
+        "Diagram 235 shows the formula completed: blockade square controlled, minor pieces gone, heavy pieces doubled; White then wins the pawn with 1.e4."
+      ],
+      "diagrams": [
+        {
+          "num": 231,
+          "pdfPage": 267,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Here the isolated pawn is a valuable passed pawn.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's d6-pawn has no neighbors, yet it is far advanced, passed, and backed by White's queen, bishop and rooks on the d-file. Far from being a weakness, it is a major asset.",
+          "hint": "Ask what the pawn can do rather than whether it has neighbors.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is White's isolated d6-pawn a strength here?",
+            "options": [
+              "It is an advanced passed pawn supported by White's pieces",
+              "It can be defended by White's c-pawn",
+              "It shelters White's king",
+              "It is doubled, which gives White an extra file"
+            ],
+            "answer": 0,
+            "explanation": "The book's point is that an isolated pawn may also be a strong passed pawn, as d6 is here."
+          }
+        },
+        {
+          "num": 232,
+          "pdfPage": 268,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The isolated d-pawn gives White control of c5 and e5.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's isolated d4-pawn supports the c5- and e5-squares, where both White knights are planted. The half-open c- and e-files on either side of it also give White's rooks more activity than Black's.",
+          "hint": "Look at the two squares diagonally in front of White's isolated pawn.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click a square where White's isolated d-pawn gives a knight a secure post.",
+            "squares": [
+              "c5",
+              "e5"
+            ],
+            "explanation": "The d4-pawn guards c5 and e5, and White's knights sit on both of them."
+          }
+        },
+        {
+          "num": 233,
+          "pdfPage": 268,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "The isolated a-pawn strikes at b3 and wrecks White's structure.",
+          "kind": "puzzle",
+          "bookLine": "1...a4",
+          "sidelines": [
+            "Black follows with the trade ...axb3, turning White's queenside majority into a lone weak pawn."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black uses the isolated a-pawn as a battering ram: after ...a4 and the pawn exchange ...axb3, Black is rid of his own isolated pawn and White's 'healthy' queenside majority has been reduced to a weak isolated pawn.",
+          "hint": "Your lonely a-pawn can be put to work against White's queenside pawns.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the strategic point of advancing Black's isolated a-pawn here?",
+            "options": [
+              "To exchange it and leave White with an isolated queenside pawn",
+              "To create a passed pawn and promote on a1",
+              "To open the h-file for an attack",
+              "To free the e8-bishop via the a4-square"
+            ],
+            "answer": 0,
+            "explanation": "After ...a4 and ...axb3 Black's isolani disappears while White's b-pawn ends up isolated."
+          }
+        },
+        {
+          "num": 234,
+          "pdfPage": 269,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's hold on d4 halts the isolated d-pawn and gives the White knight a fine home.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The square directly in front of Black's isolated d5-pawn can never be guarded by a Black pawn. White controls it, so the pawn is frozen, and d4 becomes an excellent support point for White's knight.",
+          "hint": "Where does an isolated pawn want to go, and who decides whether it can?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the blockade square White must control against Black's isolated pawn.",
+            "squares": [
+              "d4"
+            ],
+            "explanation": "d4 lies directly in front of the d5-pawn; controlling it immobilizes the pawn and gives White's knight a secure post."
+          }
+        },
+        {
+          "num": 235,
+          "pdfPage": 270,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White wins the isolated pawn by following a clear formula.",
+          "kind": "puzzle",
+          "bookLine": "1.e4",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has carried out every step: he controls the square in front of the pawn, all minor pieces are gone, and his rook and queen are doubled against d5 while Black's pieces are tied to defense. Now 1.e4 adds one more attacker, and the pin along the d-file leaves Black no way to save the pawn.",
+          "hint": "Your heavy pieces are already doubled against the pinned pawn; can another unit join the attack?",
+          "conceptCheck": null
+        }
+      ],
+      "notes": "The printed heading reads 'Isolated Pawn' (singular); the table of contents lists 'Isolated Pawns'."
+    },
+    {
+      "id": "isolated-pawn-couple",
+      "title": "Isolated Pawn Couple",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        245,
+        250
+      ],
+      "summary": "An isolated pawn couple is a pair of adjacent pawns cut off from the rest of their army. The two usual forms (from White's side) are c4+d4, the hanging pawns, and c3+d4, which is treated under hanging squares.",
+      "keyPoints": [
+        "Definition: two side-by-side pawns separated from the rest of their pawn structure.",
+        "Most common forms, seen from White's side: pawns on c3 and d4, or pawns on c4 and d4.",
+        "The c4/d4 version is covered under Hanging Pawns; the c3/d4 version under Hanging Squares."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "hanging-pawns",
+      "title": "Hanging Pawns",
+      "part": "middlegame",
+      "parent": "isolated-pawn-couple",
+      "bookPages": [
+        245,
+        249
+      ],
+      "summary": "Hanging pawns are two adjacent pawns on the fourth rank (almost always the c- and d-pawns) with no friendly pawns beside them. Despite the gloomy name they carry a lot of dynamic potential, and the battle around them is rich: the owner uses their space and central control, while the opponent tries to make them targets.",
+      "keyPoints": [
+        "Definition: two neighboring pawns on the fourth rank (nearly always c- and d-pawns) with no friendly pawns on either side.",
+        "The name sounds like a weakness, but the structure has considerable dynamic potential.",
+        "The strategic problems are complex; the book treats them from White's side (owner of the pawns) and Black's side (playing against them)."
+      ],
+      "diagrams": [
+        {
+          "num": 236,
+          "pdfPage": 271,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's c- and d-pawns form hanging pawns.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's pawns on c4 and d4 stand side by side on the fourth rank with no White pawns on the b- or e-files: a textbook pair of hanging pawns. They give White space and take key squares away from Black's pieces.",
+          "hint": "Look at White's two central pawns and which neighbors they lack.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which squares do White's hanging pawns take away from Black's pieces?",
+            "options": [
+              "b5, c5, d5 and e5",
+              "c3 and d3",
+              "b6 and e6",
+              "a5 and f5"
+            ],
+            "answer": 0,
+            "explanation": "Pawns on c4 and d4 cover b5, c5, d5 and e5, which is the main source of their strength."
+          }
+        }
+      ]
+    },
+    {
+      "id": "strategy-white",
+      "title": "Strategy (White)",
+      "part": "middlegame",
+      "parent": "hanging-pawns",
+      "bookPages": [
+        246,
+        247
+      ],
+      "summary": "The side with hanging pawns enjoys extra space and denies b5, c5, d5 and e5 to the enemy. After giving the pawns solid support, White normally chooses one of three plans: a knight on e5 backed by f2-f4, a pawn advance to create a passed pawn, or a2-a4-a5 to induce a weakness.",
+      "keyPoints": [
+        "Hanging pawns give White extra space and keep enemy pieces off b5, c5, d5 and e5.",
+        "First give the pawns plenty of support, then pursue one of three plans.",
+        "Plan 1: make e5 a home for a knight; following up with f2-f4 can bring a big space advantage and good kingside attacking chances (diagram 237).",
+        "Plan 2: create a passed pawn with c4-c5 or d4-d5; either push also tends to activate White's pieces (diagram 238).",
+        "Each push concedes a square: d4-d5 gives up c5, and c4-c5 gives up d5.",
+        "Plan 3: advance a2-a4-a5 to provoke a weakness in Black's pawn structure (diagram 239)."
+      ],
+      "diagrams": [
+        {
+          "num": 237,
+          "pdfPage": 272,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White has a very strong attacking setup.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "This is the first of White's plans with hanging pawns: a knight has settled on e5 and the f-pawn has come to f4, giving White lots of space and strong chances against Black's king.",
+          "hint": "Which central square did the hanging pawns make available to White's knight?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square White's hanging pawns turned into a knight outpost.",
+            "squares": [
+              "e5"
+            ],
+            "explanation": "With pawns on c4 and d4, e5 is a secure home for a knight, and f2-f4 then reinforces it for a kingside attack."
+          }
+        },
+        {
+          "num": 238,
+          "pdfPage": 273,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "1.d5 activates White's pieces and creates a passed pawn.",
+          "kind": "puzzle",
+          "bookLine": "1.d5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White carries out the second plan: the d-pawn advances, creating a passed pawn and opening lines for White's pieces. The price is that c5 is no longer controlled by a White pawn.",
+          "hint": "One of your hanging pawns can move forward to free your pieces and become passed.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What square does White hand over by advancing d4-d5?",
+            "options": [
+              "c5",
+              "e5",
+              "b5",
+              "Nothing at all"
+            ],
+            "answer": 0,
+            "explanation": "The book notes that d4-d5 weakens c5 (while c4-c5 would weaken d5)."
+          }
+        },
+        {
+          "num": 239,
+          "pdfPage": 273,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The pawn on a5 forces a weakening in Black's structure.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "This illustrates White's third plan: the a-pawn has marched a2-a4-a5 to prod Black's queenside pawns and provoke a weakness there.",
+          "hint": "Think about what a pawn arriving on a5 does to Black's queenside pawns.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the purpose of White's a-pawn advance in this hanging-pawn position?",
+            "options": [
+              "To provoke a weakness in Black's queenside pawns",
+              "To create a quick passed pawn",
+              "To defend the c4-pawn",
+              "To prepare castling queenside"
+            ],
+            "answer": 0,
+            "explanation": "The third plan for the owner of hanging pawns is a2-a4-a5, aimed at creating a pawn weakness in the enemy camp."
+          }
+        }
+      ]
+    },
+    {
+      "id": "strategy-black",
+      "title": "Strategy (Black)",
+      "part": "middlegame",
+      "parent": "hanging-pawns",
+      "bookPages": [
+        248,
+        249
+      ],
+      "summary": "The side facing hanging pawns must put them under pressure; otherwise he may be left cramped and without play. The two active methods are piling pieces on one pawn and breaking with ...b5 or ...e5 to force White into an unpleasant choice between an isolated pawn and a blockaded passer plus a backward pawn.",
+      "keyPoints": [
+        "Black must put pressure on the hanging pawns; if they cannot be branded as weaknesses, Black may end up passive and short of space.",
+        "Idea 1: aim several pieces at one of the pawns, either winning it or forcing White into defensive tasks (diagram 240).",
+        "Idea 2: create holes with a ...b6-b5 or ...e6-e5 advance.",
+        "White then either exchanges pawns, which leaves a weak isolated pawn, or pushes past, which creates a passed pawn.",
+        "The flaw in pushing: the new passed pawn can be blockaded and the pawn left behind becomes backward and attackable.",
+        "Diagram 241 (...b5): 1.cxb5 axb5 leaves White an isolated d-pawn; 1.c5 gives Black d5 and makes d4 a backward target.",
+        "Diagram 242 (...e5): 1.dxe5 Nxe5 is unattractive for White; 1.d5 gives a Black knight c5 and leaves c4 backward and weak."
+      ],
+      "diagrams": [
+        {
+          "num": 240,
+          "pdfPage": 274,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's pieces are eyeing both c4 and d4.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black follows the first anti-hanging-pawn plan: the a6-bishop and a5-knight hit c4 while the g7-bishop and d8-rook bear on d4. Either White loses a pawn or he is tied down to defense.",
+          "hint": "Count Black's attackers on each of White's hanging pawns.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the hanging pawn that Black's a6-bishop and a5-knight are attacking.",
+            "squares": [
+              "c4"
+            ],
+            "explanation": "Both the bishop on a6 and the knight on a5 target c4; the g7-bishop and d8-rook add pressure on d4."
+          }
+        },
+        {
+          "num": 241,
+          "pdfPage": 275,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "Black's ...b6-b5 forces White to commit.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "1.cxb5 axb5 leaves White with an isolated d-pawn.",
+            "1.c5 gives Black the d5-square and leaves d4 backward and vulnerable."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "After Black's ...b5 break White has to choose. Taking on b5 leaves an isolated d-pawn; pushing c5 gives Black the d5-square and turns d4 into a backward pawn that is an easy target. Either way the hanging pawns lose their dynamism.",
+          "hint": "Whatever White does with the c-pawn, look at what happens to the d-pawn and the d5-square.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "After ...b5, what does 1.c5 cost White?",
+            "options": [
+              "d5 falls to Black and the d4-pawn becomes a backward target",
+              "White immediately loses the c5-pawn",
+              "White ends up with an isolated d-pawn",
+              "Nothing: it simply gains space"
+            ],
+            "answer": 0,
+            "explanation": "The book says 1.c5 hands d5 to Black and leaves d4 as a backward pawn that is a sitting target; 1.cxb5 axb5 is the line that leaves an isolated d-pawn."
+          }
+        },
+        {
+          "num": 242,
+          "pdfPage": 275,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "Black's ...e6-e5 advance is awkward for White.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "1.dxe5 Nxe5 does not look attractive for White.",
+            "1.d5 gives Black's knight c5 and leaves the c4-pawn backward and weak."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The ...e5 break poses the same dilemma from the other side. Capturing with dxe5 lets Black recapture with the knight and leaves White poorly placed; advancing with d5 hands c5 to a Black knight and leaves c4 backward and weak.",
+          "hint": "If White advances the attacked pawn, which square loses its pawn guard?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "If White answers with 1.d5, click the square a Black knight will happily occupy.",
+            "squares": [
+              "c5"
+            ],
+            "explanation": "After d4-d5 nothing can drive a Black knight from c5, and the c4-pawn behind it is backward."
+          }
+        }
+      ]
+    },
+    {
+      "id": "hanging-squares",
+      "title": "Hanging Squares",
+      "part": "middlegame",
+      "parent": "isolated-pawn-couple",
+      "bookPages": [
+        250,
+        250
+      ],
+      "summary": "With pawns on c3 and d4 instead of c4 and d4, the couple is far less attractive: if the opponent plants pieces on c4 and d5, the pawns are blockaded and White can be strategically lost. White must either push c3-c4 to reach real hanging pawns or use d4's space for a kingside attack, much like an isolated d4-pawn position.",
+      "keyPoints": [
+        "Hanging pawns (c4/d4) can be very useful because they control b5, c5, d5 and e5.",
+        "The frequent c3/d4 formation is much less appealing.",
+        "If the opponent occupies c4 and d5 with pieces, blockading the pawns, the owner's game often becomes strategically lost (diagram 243).",
+        "Remedy 1: advance c3-c4 to obtain the favorable version, true hanging pawns.",
+        "Remedy 2: use the extra space from the d4-pawn to set up a strong attack, much as with an isolated d4-pawn (diagram 244)."
+      ],
+      "diagrams": [
+        {
+          "num": 243,
+          "pdfPage": 276,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g7"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's position is dreadful.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black has blockaded White's c3/d4 couple with the queen on c4 and the knight on d5. The pawns can no longer advance, they offer White no dynamic play, and White is strategically busted.",
+          "hint": "Look at the squares directly in front of White's two pawns and who occupies them.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click a blockading square Black has occupied in front of White's c3/d4 pawns.",
+            "squares": [
+              "c4",
+              "d5"
+            ],
+            "explanation": "Black's pieces on c4 and d5 blockade the pawn couple, which is exactly the scenario that makes the c3/d4 structure lose."
+          }
+        },
+        {
+          "num": 244,
+          "pdfPage": 276,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "All of White's pieces point at Black's king.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Rather than waiting to be blockaded, White uses the space provided by the d4-pawn to aim everything at the kingside: knight on e5, bishop on d3, knight on f3, queen on e2. This mirrors the attacking strategy used with an isolated d4-pawn.",
+          "hint": "If you cannot get your c-pawn to c4, what can the d4-pawn's space be used for?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "With pawns on c3 and d4, which approach is White following here?",
+            "options": [
+              "Using the space from d4 to build a kingside attack, as with an isolated d-pawn",
+              "Trading all minor pieces to reach an endgame",
+              "Pushing a2-a4-a5 to weaken Black's queenside",
+              "Advancing d4-d5 at once to create a passed pawn"
+            ],
+            "answer": 0,
+            "explanation": "The book offers two cures for the c3/d4 couple: c3-c4, or an attacking setup based on d4's space, similar to isolated-pawn play; this diagram shows the latter."
+          }
+        }
+      ]
+    },
+    {
+      "id": "passed-pawns",
+      "title": "Passed Pawns",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        251,
+        252
+      ],
+      "summary": "Passed pawns are usually an asset, especially in the endgame, but they can also be a burden. Two questions decide which: does the passer offer endgame insurance while play goes on elsewhere, and can it be firmly blockaded? A blockaded passer can hamper its own side; one that cannot be stopped spreads panic.",
+      "keyPoints": [
+        "Passed pawns are often but not always an advantage; they can also be a disadvantage.",
+        "Question 1: if both sides have play elsewhere, even an idle passed pawn is valuable as insurance for the endgame (diagram 245).",
+        "Question 2: can it be firmly blockaded? If so, the pawn may work against its owner.",
+        "A blockaded passer can block its own side's files and diagonals (and so its own rooks and bishops).",
+        "It also hands the opponent a key square, the one in front of the pawn, that would not be available if the pawn did not exist (diagram 246; see Blockade, page 178).",
+        "If the passed pawn cannot be blockaded, it can run up the board and cause chaos; once it gets safely past the fifth rank the defender is in for a hard time (diagram 247)."
+      ],
+      "diagrams": [
+        {
+          "num": 245,
+          "pdfPage": 277,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's passed pawn makes any endgame very unpleasant for Black.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's c4-pawn is passed and protected by the b3-pawn. It is not doing much right now, but while the fight goes on elsewhere it acts as an insurance policy: whenever the game simplifies, Black will suffer.",
+          "hint": "Imagine the queens and rooks coming off: which pawn would decide the game?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is White's passed pawn valuable even though it is not advancing?",
+            "options": [
+              "It guarantees White a favorable endgame whenever the game simplifies",
+              "It is about to promote by force",
+              "It shields White's king from attack",
+              "It opens the c-file for White's rooks"
+            ],
+            "answer": 0,
+            "explanation": "The first question about a passer: when both sides have play elsewhere, even a quiet passed pawn works as endgame insurance."
+          }
+        },
+        {
+          "num": 246,
+          "pdfPage": 278,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A bad passed pawn.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's d5-pawn is passed but firmly blockaded by Black's knight on d6, an ideal post the knight could not hold if the pawn were not there. The pawn also blocks the d-file, neutralizing White's doubled rooks, and takes d5 away from White's knight.",
+          "hint": "Which Black piece owes its excellent square to White's passed pawn?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the blockade square that White's passed pawn has handed to Black's knight.",
+            "squares": [
+              "d6"
+            ],
+            "explanation": "The knight on d6 blockades the passer; without the d5-pawn it could not stay there comfortably."
+          }
+        },
+        {
+          "num": 247,
+          "pdfPage": 278,
+          "indexOnPage": 1,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The passed pawn is tormenting Black.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Here the passed pawn could not be blockaded and has already reached d7, far beyond the fifth rank. Backed by White's rooks and queen it ties Black's pieces down completely.",
+          "hint": "Compare this passer with the blockaded one in the previous diagram.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What makes this passed pawn so strong compared with a blockaded one?",
+            "options": [
+              "It cannot be blockaded and has advanced well past the fifth rank",
+              "It is defended by another pawn",
+              "It is a rook's pawn that is hard to catch",
+              "Black has no pieces left to defend"
+            ],
+            "answer": 0,
+            "explanation": "A passer that cannot be blockaded can run, and once it is safely past the fifth rank the defender is in serious trouble."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pawn-islands",
+      "title": "Pawn Islands",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        253,
+        253
+      ],
+      "summary": "A pawn island is a group of pawns separated from the other pawn groups. Since each island may need separate defense, the side with fewer islands is generally considered to have the better structure.",
+      "keyPoints": [
+        "Definition: a group of pawns separated from the other pawn groups.",
+        "The side with fewer pawn islands generally has the better structure, because each island can become an individual target.",
+        "Diagram 248: White has three islands (a4+b2, d5+e4, g2+h2); Black has only one.",
+        "White's g- and h-pawns are potentially weak and e4 needs protection; White's queenside pawns may be attacked later but are currently fixed by Black's a5-pawn.",
+        "Black's connected pawns form a compact chain whose only attackable member is c7.",
+        "Moves such as ...Qg6 followed by ...Rag8, hitting targets in two different islands, would give Black firm control."
+      ],
+      "diagrams": [
+        {
+          "num": 248,
+          "pdfPage": 279,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e7"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White has three pawn islands, Black only one.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "...Qg6 followed by ...Rag8 targets points in two different White islands."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's pawns are split into three groups (a4/b2, d5/e4, g2/h2), each of which needs looking after, while Black's pawns form one connected chain. Black can play ...Qg6 and ...Rag8, hitting targets in two different White islands at once.",
+          "hint": "Count each side's pawn groups and look for the one Black pawn that is not covered by another pawn.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the only Black pawn that the book considers attackable.",
+            "squares": [
+              "c7"
+            ],
+            "explanation": "Black's chain a5-b6-c7-d6-e5-f4 is tight; only c7 can be attacked, whereas White has three separate islands to defend."
+          }
+        }
+      ]
+    },
+    {
+      "id": "tripled-pawns",
+      "title": "Tripled Pawns",
+      "part": "middlegame",
+      "parent": "pawn-structure",
+      "bookPages": [
+        254,
+        254
+      ],
+      "summary": "Tripled pawns have nothing to recommend them in themselves. Unless their owner has some compensation, such as an attack, extra material or very active pieces, the position will almost surely go downhill.",
+      "keyPoints": [
+        "Tripled pawns have no intrinsic merit.",
+        "Without compensation (an attack, a material advantage, very active pieces, etc.) your position will very likely deteriorate.",
+        "Diagram 249: White's e3, e4 and e5 are three weak targets lined up on one file."
+      ],
+      "diagrams": [
+        {
+          "num": 249,
+          "pdfPage": 280,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Three weak targets in a row.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's tripled e-pawns on e3, e4 and e5 cannot protect one another and give Black three fixed targets. Nothing in White's position compensates for this.",
+          "hint": "Can any of White's e-pawns be defended by another pawn?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "When can a player live with tripled pawns like White's?",
+            "options": [
+              "Only with compensation such as an attack, extra material or very active pieces",
+              "Always, since they control many squares",
+              "Whenever they are on a central file",
+              "Whenever the queens are still on the board"
+            ],
+            "answer": 0,
+            "explanation": "Tripled pawns have no value of their own; without some form of compensation the position tends to go downhill."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pawn-tension",
+      "title": "Pawn Tension",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        255,
+        256
+      ],
+      "summary": "When opposing pawns can capture each other, it usually pays to leave the tension in place: the capture can be made later at a time of your choosing, while capturing early throws away options and often hands the opponent gifts. Only exchange pawns when the exchange gains you something.",
+      "keyPoints": [
+        "If pawns face each other with mutual captures possible, keeping the tension is often best unless capturing brings a clear gain.",
+        "Capturing early gives up your options; you can always take later when it suits you.",
+        "Diagram 250: 1.dxc5 bxc5 (1...Nxc5 is also fine) gives Black the half-open b-file and a central pawn majority.",
+        "That capture only looks like d-pawn for c-pawn; really it trades White's dynamic d4-pawn for Black's passive b6-pawn, because ...bxc5 brings that pawn to c5.",
+        "With Black to move, 1...cxd4 2.exd4 would open the e-file for White and swap Black's space-gaining c-pawn for White's passive e3-pawn.",
+        "Rule of thumb: trade pawns only when you gain something by it."
+      ],
+      "diagrams": [
+        {
+          "num": 250,
+          "pdfPage": 281,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Nobody wants to capture.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "1.dxc5 bxc5 (1...Nxc5 is also good) gives Black the half-open b-file and a central pawn majority.",
+            "If Black were to move, 1...cxd4 2.exd4 would open the e-file for White and trade Black's c-pawn for the passive e3-pawn."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "dxc5",
+              "note": "Releasing the tension lets Black recapture with the b-pawn, gaining the half-open b-file and extra central pawns; it effectively trades White's dynamic d-pawn for Black's passive b-pawn."
+            }
+          ],
+          "source": null,
+          "explanation": "The d4- and c5-pawns attack each other, yet neither side should capture. If White takes on c5, Black recaptures with the b-pawn (or the knight), gaining the half-open b-file and more central pawns; in effect White's active d-pawn has been swapped for Black's passive b-pawn. If Black takes on d4, exd4 opens the e-file for White and swaps Black's useful c-pawn for White's passive e3-pawn.",
+          "hint": "Before capturing, ask which pawn you are really giving up and which one the opponent gets to improve.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the best general approach to the d4/c5 tension in this position?",
+            "options": [
+              "Keep the tension and capture only when the exchange gains something",
+              "Capture at once to seize the initiative",
+              "Always push the pawn past the enemy pawn",
+              "Exchange pawns to simplify whenever possible"
+            ],
+            "answer": 0,
+            "explanation": "Either capture helps the opponent here, so both sides leave the tension; the guiding rule is to trade pawns only for a concrete gain."
+          }
+        }
+      ]
+    },
+    {
+      "id": "perpetual-check",
+      "title": "Perpetual Check",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        257,
+        258
+      ],
+      "summary": "Perpetual check is an endless series of non-mating checks the enemy king cannot escape, and it ends the game in a draw. It is a lifeline when an attack runs out of steam or when you are being outplayed, and it is worth sacrificing material to reach. It can also be combined with other drawing devices such as stalemate.",
+      "keyPoints": [
+        "An attack sometimes falls short of mate after material has been invested, leaving you in trouble as your initiative fades.",
+        "Other times you are simply being outplayed positionally, strategically or tactically.",
+        "In both cases a perpetual check (the enemy king cannot get away from continuous non-fatal checks, so the game is drawn) gives you something to play for.",
+        "Sacrifices are fully justified if they force a perpetual check.",
+        "Perpetual check can be combined with other themes, notably stalemate (diagram 252).",
+        "Even grandmasters lose concentration in winning positions; always check whether your move leaves the opponent stalemate tricks."
+      ],
+      "diagrams": [
+        {
+          "num": 251,
+          "pdfPage": 283,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and draw.",
+          "kind": "puzzle",
+          "bookLine": "1.Qh5 g6 2.Bxg6! hxg6 3.Qxg6+ Kh8 4.Qh6+ Kg8 5.Qg6+",
+          "sidelines": [
+            "1...h6, the only other way to guard h7, runs into 2.Bxh6!, which is unpleasant for Black.",
+            "4.Bh6 Rg8 5.Qh5 Rg7! 6.Bxg7+ Kxg7 is a failed winning attempt that leaves Black with two pieces for a rook.",
+            "After 5.Qg6+ the players agreed a draw."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is two pawns down and would normally lose, but a last-ditch attack saves the game. After Qh5 forces a weakening, the bishop sacrifice on g6 strips Black's king, and the queen then checks endlessly from g6 and h6. Trying for more is risky: with 4.Bh6 Rg8 5.Qh5 Rg7! 6.Bxg7+ Kxg7 Black ends up with two pieces for a rook.",
+          "hint": "You are losing on material; can you rip open the king's cover so that your queen never has to stop checking?",
+          "conceptCheck": null
+        },
+        {
+          "num": 252,
+          "pdfPage": 284,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "h1",
+            "b": "h7"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black throws away his win.",
+          "kind": "illustration",
+          "bookLine": "1...Qxg3?? 2.Qg8+! Kxg8 3.Rxg7+!",
+          "sidelines": [
+            "3...Kxg7 or 3...Qxg7 is immediate stalemate.",
+            "3...Kf8 4.Rf7+ Ke8 5.Re7+ is a perpetual check."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "Qxg3",
+              "note": "Takes all the squares from White's king, allowing White to sacrifice his remaining pieces for a stalemate/perpetual-check draw in a won position."
+            }
+          ],
+          "source": "Evans-Reshevsky, U.S. Championship 1964",
+          "explanation": "Black is a piece up and has many winning routes, but Reshevsky played 1...Qxg3??, which takes away every square from White's king. White then gives away his only mobile pieces: the queen sacrifice on g8 and the rook check on g7 leave Black the choice between capturing into stalemate and allowing a perpetual check.",
+          "hint": "Before grabbing material, ask whether your move leaves the opponent's king without any squares.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is 1...Qxg3 a blunder in this position?",
+            "options": [
+              "It leaves White's king with no moves, so White can throw away queen and rook to reach stalemate or perpetual check",
+              "It hangs the queen to a knight fork",
+              "It lets White's b-pawn promote",
+              "It allows a back-rank mate"
+            ],
+            "answer": 0,
+            "explanation": "After ...Qxg3 White's king is boxed in; 2.Qg8+ Kxg8 3.Rxg7+ forces either stalemate (...Kxg7 or ...Qxg7) or a perpetual check (...Kf8 Rf7+ Ke8 Re7+)."
+          },
+          "uncertain": "Board as printed shows White's h-pawn on h3 with h4 empty, which would leave White the move h3-h4 after 3...Kxg7 and so contradict the stalemate claim. The actual game position may differ slightly (e.g. the h-pawn on h4); please verify the board before using the stalemate line."
+        }
+      ]
+    },
+    {
+      "id": "piece-activity",
+      "title": "Piece Activity",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        259,
+        260
+      ],
+      "summary": "Strong players constantly look for ways to make every piece as active as possible: knights want advanced support points, bishops open diagonals, rooks open files. All pieces should cooperate toward one goal, and each deserves its best square, even if reaching it takes several moves.",
+      "keyPoints": [
+        "Good players always seek to make their pieces as active as possible.",
+        "Knights need advanced support points, bishops need open diagonals, and rooks need open files created for them.",
+        "Amateurs often use one or two pieces and leave the rest idle and unproductive.",
+        "Pieces must work as a team, complementing each other and pursuing the same goal; a coordinated, active army brings many wins.",
+        "Do not start aggressive operations (such as 1.d4 or 1.g4 in diagram 253) before your forces are fully mobilized.",
+        "Do not park a piece on any square and forget it; look for its very best square, even if it takes a few moves to get there.",
+        "Example route in diagram 253: Nb1-d2-f1-g3. On g3 the knight stops blocking its colleagues, keeps the enemy knight off h5, prepares a jump to f5, and guards e4 ahead of the space-gaining d3-d4."
+      ],
+      "diagrams": [
+        {
+          "num": 253,
+          "pdfPage": 285,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "Find an active post for your b1-knight.",
+          "kind": "puzzle",
+          "bookLine": "1.Nbd2",
+          "sidelines": [
+            "White follows with 2.Nf1 and 3.Ng3, rerouting the knight to its best square."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "d4",
+              "note": "Immediate central expansion is premature while White's queenside pieces are undeveloped."
+            },
+            {
+              "san": "g4",
+              "note": "A kingside lunge before the army is mobilized is the same mistake."
+            }
+          ],
+          "source": null,
+          "explanation": "White's queenside pieces are still undeveloped, and neither side's pieces stand impressively. Rather than lashing out with d4 or g4 before mobilizing, White starts a knight tour: d2 is only a transit square, and the knight is headed via f1 to g3, where it unblocks the other pieces, denies h5 to Black's knight, eyes f5, and supports e4 for a later d3-d4.",
+          "hint": "Which White piece is still asleep, and what is the best square it could eventually reach, not just the nearest one?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Where is White's knight ultimately heading after 1.Nbd2?",
+            "options": [
+              "g3, via f1",
+              "c4, via d2",
+              "b5, via a3",
+              "d2 is its final square"
+            ],
+            "answer": 0,
+            "explanation": "The book stresses that d2 is not the final destination: the knight goes Nf1 and Ng3, where it covers h5, eyes f5 and defends e4."
+          }
+        }
+      ]
+    },
+    {
+      "id": "plan",
+      "title": "Plan",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [
+        261,
+        262
+      ],
+      "summary": "A plan is a short- or long-range goal that shapes a player's moves; it may last a couple of moves or the whole game. Long-range plans often have a clear aim but a vague method, are common at the highest level, and usually start in the opening.",
+      "keyPoints": [
+        "A plan is a goal, short or long range, on which a player bases his moves; some last a couple of moves, others the whole game.",
+        "Diagram 254 (isolated d-pawn): White plans to build pressure against the Black king, based on the e5 outpost and pieces pointed at the kingside.",
+        "Black's plan there is to prove the isolated pawn weak: exchange minor pieces to kill White's attack and keep a firm grip on d5 so the pawn cannot advance.",
+        "Carrying out such a plan may take dozens of moves and many maneuvers, but everything both sides do is guided by their long-range plans.",
+        "Broad plans with a clear outline but a vague method of execution are common among top players, and most begin in the opening.",
+        "Diagram 255: after just 1.c4 White already knows the aim, control of d5, pursued with 2.Nc3, 3.g3 and 4.Bg2; further plans depend on Black's setup."
+      ],
+      "diagrams": [
+        {
+          "num": 254,
+          "pdfPage": 287,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "g1",
+            "b": "g8"
+          },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A long-range plan.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A typical isolated d-pawn position. White's plan is a kingside attack built on the e5 outpost with all his pieces aimed at Black's king. Black's plan is to show the d4-pawn is weak by exchanging minor pieces (which kills the attack) and keeping a firm hold on d5 so the pawn cannot rush forward.",
+          "hint": "Think about what each side wants from White's isolated d-pawn in the long run.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square Black must keep firmly under control to stop White's isolated pawn from advancing.",
+            "squares": [
+              "d5"
+            ],
+            "explanation": "Black's long-range plan includes a tight grip on d5, the square in front of the isolated d4-pawn."
+          }
+        },
+        {
+          "num": 255,
+          "pdfPage": 288,
+          "indexOnPage": 0,
+          "kings": {
+            "w": "e1",
+            "b": "e8"
+          },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "A clear plan after only one move.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "White's intended setup: 2.Nc3, 3.g3 and 4.Bg2, all aimed at d5, with Black's replies left open."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.c4",
+          "source": null,
+          "explanation": "After 1.c4 White already has a plan for the next few moves: control of d5. Nc3 develops and hits d5, g3 prepares Bg2, which develops and also hits d5. Later plans will depend on how Black chooses to develop.",
+          "hint": "Which central square does 1.c4 already influence?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that 1.c4 and White's planned Nc3, g3 and Bg2 are all aimed at.",
+            "squares": [
+              "d5"
+            ],
+            "explanation": "Each of White's planned moves (c4, Nc3, Bg2 after g3) adds control over d5."
+          }
+        }
+      ]
+    }
+  ]
+}

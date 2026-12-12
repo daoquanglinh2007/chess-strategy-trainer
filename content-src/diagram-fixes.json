@@ -1,0 +1,14 @@
+{
+  "_comment": "Square-level corrections to content-src/diagrams.json, keyed by 'pdfPage:boardIndex'. Each was checked by eye against the scan. '.' clears a square (used for arrows and digits drawn on the diagram).",
+  "37:0": { "a6": "b" },
+  "154:0": { "a5": "r" },
+  "171:1": { "d5": ".", "e6": "." },
+  "181:0": { "e5": "R" },
+  "208:0": { "a5": "R" },
+  "231:0": { "g4": "b" },
+  "250:0": { "d2": "R" },
+  "275:0": { "g8": "k", "g7": "b" },
+  "301:0": { "h8": "r" },
+  "336:0": { "c2": ".", "c3": ".", "c4": ".", "c5": ".", "c6": ".", "c7": "." },
+  "336:1": { "b2": ".", "c3": ".", "d4": ".", "e5": ".", "f6": ".", "g7": "." }
+}

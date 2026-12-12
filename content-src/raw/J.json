@@ -1,0 +1,624 @@
+{
+  "chunk": "J",
+  "pdfPages": [309, 331],
+  "sections": [
+    {
+      "id": "part-three-the-endgame",
+      "title": "Part Three: The Endgame",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [283, 283],
+      "summary": "The opening page of the book's endgame part. Silman observes that amateurs often neglect the endgame because memorizing positions feels dull, hoping instead to win before it arrives, and he strongly urges them to master the basics because it pays off in every phase of the game.",
+      "keyPoints": [
+        "Many amateurs skip endgame study because memorizing positions is tedious and they hope to win quickly in the middlegame.",
+        "Learning endgame fundamentals is extremely important; repair this weakness instead of ignoring it.",
+        "Endgame knowledge also improves your opening and middlegame play and opens up new strategic plans.",
+        "Being comfortable in endgames gives you the confidence to steer into them even against strong opponents."
+      ],
+      "diagrams": [],
+      "notes": "Part title page (printed as 'Part Three - The End-Game'). Book page 284 is blank."
+    },
+    {
+      "id": "bishop-and-wrong-rook-pawn",
+      "title": "Bishop and Wrong Rook Pawn",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [285, 286],
+      "summary": "King, bishop and pawn against a lone king normally wins easily, but an a- or h-pawn whose promotion square is the opposite color from the bishop is a famous exception: once the defending king reaches that corner, the game is drawn. The defender should treat this 'wrong rook pawn' as a drawing resource, even giving up material to reach it.",
+      "keyPoints": [
+        "K+B+P vs K is usually a straightforward win, but rook pawns (a- and h-pawns) can be an exception.",
+        "A 'wrong rook pawn' is a rook pawn whose queening square is the opposite color from the squares its bishop travels on.",
+        "Once the defending king occupies the queening square in such an ending, the game is drawn wherever the attacker's pieces stand.",
+        "Whenever a wrong rook pawn could appear, treat it as a strong signal that a draw is available for the defender.",
+        "The defender may sacrifice a piece to reach it: removing the attacker's other pawn can leave only a wrong rook pawn, so even being two pawns down may not lose."
+      ],
+      "diagrams": [
+        {
+          "num": 272,
+          "pdfPage": 311,
+          "indexOnPage": 0,
+          "kings": { "w": "e5", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's h-pawn can never get to queen on h8.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's bishop moves on light squares while the h-pawn would promote on the dark h8-square. The bishop can never control h8 or drive the Black king out of the corner, so with Black's king already in front of the pawn the position is a dead draw, however White arranges his pieces.",
+          "hint": "Compare the color of the pawn's promotion square with the squares White's bishop can reach.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White has an extra bishop and h-pawn, but Black's king sits on h8. What is the correct verdict?",
+            "options": [
+              "White wins by escorting the pawn with king and bishop",
+              "Draw: the light-squared bishop can never control the dark h8-square, so Black's king cannot be evicted",
+              "White wins as soon as his king reaches g6",
+              "Black wins because the pawn will be lost"
+            ],
+            "answer": 1,
+            "explanation": "This is the wrong rook pawn: the promotion square h8 is not the bishop's color, so the bishop can never help remove the Black king from the corner. With the king on the queening square, it is a draw."
+          }
+        },
+        {
+          "num": 273,
+          "pdfPage": 312,
+          "indexOnPage": 0,
+          "kings": { "w": "f5", "b": "c8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Even two extra pawns are not enough here.",
+          "kind": "puzzle",
+          "bookLine": "1...Bxg5 2.Kxg5 Kb7",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White seems about to be two pawns up, but Black gives his bishop for the g-pawn. What remains for White is an a-pawn plus a dark-squared bishop, while the a-pawn queens on the light a8-square: a wrong rook pawn. Black's king heads via b7 to the corner and the game is drawn.",
+          "hint": "Which of White's pawns would be harmless if it were the only one left, given the color of White's bishop?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "After Black gives up his bishop, click the square Black's king must reach to secure the draw.",
+            "squares": ["a8"],
+            "explanation": "a8 is the a-pawn's queening square, and it is light while White's bishop is dark-squared. Once Black's king gets there, the wrong rook pawn cannot win."
+          }
+        }
+      ]
+    },
+    {
+      "id": "cat-and-mouse",
+      "title": "Cat and Mouse",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [287, 291],
+      "summary": "A psychological weapon, used mainly in endgames but sometimes in middlegames, against an opponent who has no counterplay. Instead of rushing, you take many moves to do what could be done in a few: perfect your position, repeat moves and keep setting problems, so the defender relaxes, tires or slips. It is never aimless play, and it must be abandoned the moment concrete action is needed.",
+      "keyPoints": [
+        "Use it when the opponent is helpless and no obvious win is in sight; do not panic and try to force the decision.",
+        "Taking your time is not the same as playing without a plan.",
+        "Before carrying out your main break or plan, make your position as perfect as possible: tighten your pawns, improve your king and put every piece on its best square.",
+        "This only works when the opponent is passive. If he can strike back you cannot afford to dawdle; if he can only watch, set up your ideal position before going for the kill.",
+        "Spending many moves on a short task disguises your plans, may convince the opponent that you don't know how to proceed (so he relaxes), and in a long game wears him out as he searches for meaning in your moves.",
+        "Against a helpless opponent, repeating the position once or twice is fine if it gives him more chances to go wrong.",
+        "Test your opponent whenever you can and make him show that he understands the position.",
+        "Patience is a key endgame virtue; work at developing it.",
+        "Stay alert: if the situation changes and aggressive play becomes necessary, drop the cat-and-mouse approach and act at once.",
+        "The side with more space should avoid unnecessary exchanges; keeping a capture in reserve keeps the opponent uncomfortable, in line with Nimzovich's maxim that the threat is stronger than its execution.",
+        "Expect the opponent to find the best moves, but make him prove it; trying for a win in a drawn position costs nothing if your play stays sound.",
+        "In diagram 274 White's trumps are: more kingside space, the possible hxg5 breakthrough, the better minor piece, more active heavy pieces and a support point on d5."
+      ],
+      "diagrams": [
+        {
+          "num": 274,
+          "pdfPage": 314,
+          "indexOnPage": 0,
+          "kings": { "w": "f2", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play and begin a slow squeeze.",
+          "kind": "puzzle",
+          "bookLine": "1.Nf1 Qc6 2.b3 Qa8 3.Qf3 Qe8 4.Ne3 Bd8 5.R1h2 Be7 6.Nd5 Bd8 7.Qh1 Qg8 8.Kf3 gxh4 9.Rxh4",
+          "sidelines": [
+            "2.b3 firms up the a4 and c4 pawns.",
+            "3.Qf3 brings the queen to the kingside, eyeing g4 and h5 and preparing more pressure on the h-file.",
+            "5.R1h2 frees h1 for the queen; 7.Qh1 sets up Alekhine's Gun (queen behind doubled rooks), making hxg5 a real threat.",
+            "8.Kf3 adds support to g4; the king could just as well have walked to the queenside.",
+            "After 9.Rxh4 White keeps building with Rh5, Qh1-c1-d2 (hitting the d-file and h6) and Nd5-e3-g2-h4-g6."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "hxg5",
+              "note": "Premature: after 1.hxg5 hxg5 the h-file opens and Black's passive rooks suddenly get to trade off. The side with more space should avoid easing exchanges, and keeping the capture in reserve torments Black more than executing it."
+            }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black is completely passive, so White need not hurry. Rather than cashing in with hxg5, White improves every piece first: the knight heads for e3 and d5, the queen swings to the kingside, the rooks double and the queen lines up behind them, and the king even steps up to f3. Only when everything is optimal does the h-file opening come, and Black's suffering is just beginning.",
+          "hint": "Black can do nothing active. Which of White's pieces is contributing least right now?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black has no counterplay here. What does the cat-and-mouse approach recommend for White?",
+            "options": [
+              "Open the h-file immediately with hxg5",
+              "Improve all the pieces first and keep hxg5 in reserve as a standing threat",
+              "Offer a queen trade to reach an endgame",
+              "Repeat moves and agree to a draw"
+            ],
+            "answer": 1,
+            "explanation": "With the opponent helpless there is no rush. Opening the h-file at once would let Black swap rooks; it is stronger to perfect every piece while the threat of hxg5 keeps Black tied up."
+          }
+        },
+        {
+          "num": 275,
+          "pdfPage": 316,
+          "indexOnPage": 0,
+          "kings": { "w": "d5", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and put the defender to the test.",
+          "kind": "illustration",
+          "bookLine": "1.Kd6 Re1! 2.Ke6 Kf8 3.Ra8+ Kg7 4.Kd6 Kf7! 5.Ra7+ Ke8 6.Ke6 Kf8 7.Ra8+ Kg7 8.Re8 Ra1! 9.Rd8 Re1! 10.Kd6 Kf7!",
+          "sidelines": [
+            "1...Rh6+?? 2.e6 wins for White.",
+            "1...Rd1+?? 2.Ke6 also wins for White.",
+            "2...Kf8 sends the king to the short side of the board, the correct defensive setup.",
+            "4.Re8 is White's main winning attempt; inserting 4.Kd6 first costs nothing, since if Black defends correctly the position simply repeats.",
+            "4...Kf7! stops e5-e6; 4...Rd1+?? 5.Ke7 would lose.",
+            "5.Ra7+ calmly forces a repetition of an earlier position.",
+            "8.Re8 threatens 9.Kd7, because the e5-pawn is now protected.",
+            "8...Ra1! takes the rook to the long side to gain checking distance; the threat of ...Ra6+ makes White change plans.",
+            "9.Rd8 prepares to block lateral checks; 9...Re1! keeps White's king out of d7 and e7 and stops e5-e6."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The position is a theoretical draw, yet White patiently probes for errors, repeating positions and trying each winning idea in turn. Black passes every test (king to the short side, rook checking from the long side, rook on the e-file to hold the pawn back), so White makes no progress. The point is White's attitude: assume the opponent will find the best move, but make him prove it.",
+          "hint": "There is no forced win here. How can White still give Black chances to go wrong?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "This rook ending is a theoretical draw. Why does the book still have White play on, even repeating the position?",
+            "options": [
+              "Because White actually has a forced win",
+              "To give Black as many chances as possible to go wrong: expect the best move, but make him prove he knows it",
+              "Because repeating moves is the only way to avoid losing",
+              "To trade the rooks and reach a won pawn ending"
+            ],
+            "answer": 1,
+            "explanation": "Cat-and-mouse play tests the defender again and again at no risk. Here Black defends perfectly and draws, but that does not make White's patient testing wrong."
+          }
+        }
+      ],
+      "notes": "Book prints '5.Rh1h2' (long form); the bookLine writes it as standard SAN 'R1h2'. Small typo in the intro ('can also be see')."
+    },
+    {
+      "id": "exchanging",
+      "title": "Exchanging",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [292, 294],
+      "summary": "A supplement to Trading Pieces (Middlegame, page 279). Winning a pawn or getting a better structure does not win by itself, and swapping pieces mindlessly stops you from creating new targets. Treat your advantage as 'endgame odds' that limit the opponent's freedom to trade, and keep piling up new advantages in the middlegame.",
+      "keyPoints": [
+        "Many players think that once they win a pawn they only need to trade pieces to win; that is a misconception.",
+        "A large structural or material edge may give you a won game, but you still have to actually win it.",
+        "Trading pieces mindlessly is an error because you stop creating new targets in the enemy camp.",
+        "Treat an advantage that would win almost any endgame as 'endgame odds': it means the opponent can no longer exchange pieces freely.",
+        "With endgame odds in hand, keep playing for the win in the middlegame: build new advantages in structure and piece activity, saddle the opponent with new weaknesses and improve your position in every way.",
+        "Never trade a good piece for a bad one.",
+        "Put the extra pawn to work (for example by advancing it in the center) and try to create new targets such as weak enemy pawns.",
+        "The extra pawn will make the opponent nervous, but winning still takes a middlegame plan and strong moves; stay alert until he resigns."
+      ],
+      "diagrams": [
+        {
+          "num": 276,
+          "pdfPage": 319,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move: a typical dilemma for the side with an extra pawn.",
+          "kind": "illustration",
+          "bookLine": "1.Nxf6+ Nxf6 2.Be2 Bf5 3.Bd3 Bxd3 4.Qxd3 O-O 5.O-O c6 6.b4 a6 7.Bb2 b5 8.a4 bxa4 9.Rxa4",
+          "sidelines": [
+            "1.Bd3 was much better, e.g. 1...Nxe4 2.Bxe4 f5 3.Bd3 Bxd4?? 4.Nd5 winning at once for White.",
+            "2.Be2 was odd; 2.Bd3 looked more natural.",
+            "After 5...c6, 6.e4 was a natural way to use the extra central pawn; the game went 6.b4 instead, gaining queenside space.",
+            "8.a4 is the book's recommendation (not what was played): 8...bxa4 9.Rxa4 followed by Rfa1 gives heavy pressure on a6.",
+            "8...bxc4 9.Qxc4 makes the c6-pawn a lasting weakness."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "Nxf6+",
+              "note": "White swaps his strong e4-knight for Black's passive d7-knight and also frees the c8-h3 diagonal for Black's bishop, breaking the rule of not trading a good piece for a bad one."
+            }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "From an amateur game between two class-B players. White, a pawn up, decides to trade everything and starts with 1.Nxf6+, giving away his best minor piece. The extra pawn already gives him endgame odds, so the right approach is to keep pieces that matter and create new advantages: central expansion with e3-e4, queenside space, and new targets on a6 or c6.",
+          "hint": "Being a pawn up is a lasting plus. Which White piece is better than its Black counterpart, and should it be traded?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White is a pawn up. Which plan matches the book's advice?",
+            "options": [
+              "Trade pieces at every opportunity, starting with 1.Nxf6+",
+              "Keep the strong e4-knight (e.g. 1.Bd3) and keep creating new advantages: central play, queenside space, new targets",
+              "Rush the kingside pawns forward against Black's king",
+              "Settle for a draw, since one pawn is rarely enough"
+            ],
+            "answer": 1,
+            "explanation": "The extra pawn gives White endgame odds, so Black cannot trade freely, but White still has to win. Swapping his best piece for Black's worst only helps Black; White should keep improving and creating targets."
+          }
+        }
+      ],
+      "notes": "Cross-reference to Trading Pieces (Middlegame section, p.279). Some moves in the text are printed without a dot ('4 Nd5', '2 Bd3', '6 e4'). The game moves end at 7...b5; 8.a4 and what follows are the book's recommendation."
+    },
+    {
+      "id": "minor-pieces-in-the-endgame",
+      "title": "Minor Pieces in the Endgame",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [295, 296],
+      "summary": "Some minor-piece principles hold in every phase, but others reverse once the endgame arrives. Pawn placement against an enemy bishop, the value of passed pawns on both wings, and pawns confined to one wing all change how bishops and knights should be judged.",
+      "keyPoints": [
+        "Rules valid in both middlegame and endgame: (1) bishops need open positions to show their full power.",
+        "(2) A knight's ability to jump over other units shows best in closed positions.",
+        "(3) Two knights cooperate poorly; they do the same job and get in each other's way.",
+        "(4) Two bishops complement each other because each controls diagonals of a different color.",
+        "Rule that changes in the endgame: in the middlegame put your pawns on the same color as the enemy bishop to restrict it; in the endgame put them on the opposite color so the bishop cannot attack them.",
+        "In diagram 277, Black's light-square pawns are safe from White's dark-squared bishop in the endgame, but with queens and other pieces on the board the same setup would leave Black's king exposed on the dark squares (a White queen on f6 would be deadly); in a middlegame f6/g7/h7 would be better, blocking the b2-bishop.",
+        "Endgame rule: positions with passed pawns on both wings strongly favor the side with a bishop against a knight (see Minor Pieces, diagram 204, page 212).",
+        "Endgame rule: with pawns on only one side of the board a knight is better than a bishop, since the bishop's long range is useless and the knight can attack squares of either color (see Minor Pieces, diagram 211, page 217)."
+      ],
+      "diagrams": [
+        {
+          "num": 277,
+          "pdfPage": 322,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A good structure for the endgame that would be bad in a middlegame.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "All of Black's pawns stand on light squares, so White's dark-squared bishop on b2 can never attack them. In a middlegame with more pieces, the same formation would hand White's bishop the dark squares around Black's king; then Black would prefer pawns on f6, g7 and h7 to block the bishop.",
+          "hint": "Compare the color of the squares Black's pawns stand on with the color of White's bishop.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black's pawn formation good in this endgame?",
+            "options": [
+              "All of Black's pawns are on light squares, out of reach of White's dark-squared bishop",
+              "The pawns stand on dark squares and restrict White's bishop",
+              "Black's pawns are all passed",
+              "The pawns form a dark-square shield around Black's king"
+            ],
+            "answer": 0,
+            "explanation": "In the endgame you place pawns on the opposite color of the enemy bishop so it cannot attack them. Black's pawns are all on light squares; White's bishop moves only on dark ones."
+          }
+        }
+      ]
+    },
+    {
+      "id": "passed-pawns-in-the-endgame",
+      "title": "Passed Pawns in the Endgame",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [297, 301],
+      "summary": "Players usually assume a passed pawn is a big endgame plus. That is often true, especially in queen and pawn endings, but a passer can mean little if it is weak, if the enemy king dominates, or if the opponent's pieces are more active. You also have to compare your passer with the opponent's.",
+      "keyPoints": [
+        "Passed pawns are not automatically an asset in the middlegame (covered earlier in the book).",
+        "In endgames the belief in passed pawns is often justified, and they are especially strong in queen and pawn endings.",
+        "A passed pawn can be unimportant if it is weak, if the enemy king occupies a dominating position, or if the opponent's remaining pieces are more active.",
+        "Always check whether your passed pawn is somehow inferior to the opponent's.",
+        "The subsections cover passed pawns in queen endings, outside majorities and passers, and promotion and underpromotion."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "passed-pawns-in-a-queen-endgame",
+      "title": "Passed Pawns in a Queen Endgame",
+      "part": "endgame",
+      "parent": "passed-pawns-in-the-endgame",
+      "bookPages": [298, 298],
+      "summary": "Outside of pawn endings, passed pawns are strongest when queens remain. A queen and passer against a lone queen usually cannot be stopped unless the defender gets help from another piece or finds a perpetual check, so the most advanced passer often matters more than material.",
+      "keyPoints": [
+        "Passed pawns are valuable in king and pawn endings, but among other endings they show their power best when queens are on the board.",
+        "Most pieces cannot force a lone passed pawn to promotion on their own (there are exceptions).",
+        "Queen plus passed pawn against a queen is unstoppable unless the defender gets help from another piece or can give perpetual check while the pawn advances.",
+        "In queen endings, material often counts for less than owning the pawn closest to promotion.",
+        "Escort technique: place the queen where it protects the pawn and controls the squares in front of it.",
+        "The defending side's main resource is perpetual check."
+      ],
+      "diagrams": [
+        {
+          "num": 278,
+          "pdfPage": 324,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black, despite extra pawns, is the one fighting for a draw.",
+          "kind": "puzzle",
+          "bookLine": "1.Qb7 Qd8 2.a7 Qd1+",
+          "sidelines": [
+            "After 2...Qd1+ White's king cannot escape the checks, so the game ends in a draw (1/2-1/2)."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White is three pawns down, but his a-pawn is so far advanced that Black must scramble for a perpetual. 1.Qb7 shows how a queen escorts a passer: it defends the pawn and controls a7 and a8. Black is reduced to seeking checks with ...Qd8, and after 2.a7 Qd1+ the White king finds no shelter: draw.",
+          "hint": "Find a queen move that both protects the passed pawn and covers the squares in front of it.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black, three pawns up, the side trying to draw?",
+            "options": [
+              "Black's king is about to be mated",
+              "In queen endings the most advanced passer outweighs material, and queen plus passer can only be stopped by perpetual check",
+              "White can force a queen trade into a won pawn ending",
+              "Black's extra pawns are all doubled"
+            ],
+            "answer": 1,
+            "explanation": "With queens on, a far-advanced passed pawn is worth more than several pawns elsewhere; Black's only hope is a perpetual check, which he finds."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pawn-majority-and-outside-passed-pawn",
+      "title": "Pawn Majority and Outside Passed Pawn",
+      "part": "endgame",
+      "parent": "passed-pawns-in-the-endgame",
+      "bookPages": [299, 299],
+      "summary": "In an endgame, the pawn majority farthest from the kings is very valuable because it turns into an outside passed pawn. That passer lures the enemy king away to one side, letting your king invade the other wing and collect the pawns there.",
+      "keyPoints": [
+        "In an endgame, the majority farthest from the kings is extremely valuable.",
+        "That 'outside' majority will eventually produce an outside passed pawn, one that is far from the remaining pawns.",
+        "The natural way to use an outside passer: push it (and in the end sacrifice it) to drag the enemy king to the far side of the board.",
+        "Once the enemy king has left its own pawns, march your king in and capture everything you can.",
+        "Even if you end up with only a rook pawn, careful counting can still bring the win; in the example White wins by a single tempo."
+      ],
+      "diagrams": [
+        {
+          "num": 279,
+          "pdfPage": 325,
+          "indexOnPage": 0,
+          "kings": { "w": "f3", "b": "e6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White's queenside majority decides the game.",
+          "kind": "puzzle",
+          "bookLine": "1.b5 Kd6 2.a6 bxa6 3.bxa6 Kc6 4.Ke4 f6 5.a7 Kb7 6.Kd5 Kxa7 7.Ke6 g5 8.Kxf6 gxh4 9.gxh4 Kb7 10.Kg6 Kc7 11.Kxh5 Kd7 12.Kg6 Ke7 13.Kg7",
+          "sidelines": [
+            "5.a7 pulls Black's king away from d5, opening the road for White's king.",
+            "7...g5 leaves White with only an h-pawn, but White still wins by one tempo: after 13.Kg7 the pawn will queen."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White's two queenside pawns against one quickly create an outside passed pawn. Pushing it to a7 drags Black's king to the corner, and meanwhile White's king walks to e6 and f6 and devours Black's kingside pawns. Even though only an h-pawn remains, White's king shields it and it promotes.",
+          "hint": "Where do you have more pawns than your opponent, far away from the kings? Turn that into a decoy.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the main job of White's outside passed pawn in this ending?",
+            "options": [
+              "To promote by itself with the king's escort",
+              "To lure Black's king to the queenside so White's king can raid the kingside pawns",
+              "To be traded for Black's f-pawn",
+              "To stop Black's h-pawn from advancing"
+            ],
+            "answer": 1,
+            "explanation": "The outside passer is a decoy: Black's king must go after it, and the White king then invades the other wing and eats the Black pawns there."
+          }
+        }
+      ],
+      "notes": "The printed subheading reads 'Pawn Majorities and Outside Passed Pawns'; the title here follows the table-of-contents wording supplied with the task."
+    },
+    {
+      "id": "promotion-and-underpromotion",
+      "title": "Promotion and Underpromotion",
+      "part": "endgame",
+      "parent": "passed-pawns-in-the-endgame",
+      "bookPages": [300, 301],
+      "summary": "A pawn may promote to any piece except a king, and players almost always pick a queen because it is the strongest. Underpromotion is used when queening would allow an enemy fork, skewer or mate, or when a queen would stalemate the opponent.",
+      "keyPoints": [
+        "The rules let a pawn become any piece except a king; the queen is almost always chosen because it is the strongest.",
+        "Underpromotion means promoting to something other than a queen.",
+        "Underpromotion usually comes up when the opponent would otherwise have a fork, skewer or mate.",
+        "A knight promotion can itself give check while forking enemy pieces.",
+        "The stronger side may also underpromote (for example to a rook) to avoid stalemating the opponent.",
+        "Before promoting automatically, check what the opponent can do against the new piece and whether the enemy king would have any legal moves."
+      ],
+      "diagrams": [
+        {
+          "num": 280,
+          "pdfPage": 326,
+          "indexOnPage": 0,
+          "kings": { "w": "e7", "b": "b7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A knight comes to the rescue.",
+          "kind": "puzzle",
+          "bookLine": "1.d8=N+!",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            {
+              "san": "d8=Q",
+              "note": "The automatic queen promotion loses: 1...Bg5+ skewers White's king on e7 and the new queen on d8."
+            }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Queening runs into a skewer along the d8-h4 diagonal. Promoting to a knight instead gives check and forks Black's king on b7 and queen on c6, and the resulting position is a draw.",
+          "hint": "Before promoting, look at the diagonal running through e7 and d8. Is there a promotion that also gives check and attacks two pieces at once?",
+          "conceptCheck": null
+        },
+        {
+          "num": 281,
+          "pdfPage": 327,
+          "indexOnPage": 0,
+          "kings": { "w": "f6", "b": "h7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and mate in two.",
+          "kind": "puzzle",
+          "bookLine": "1.f8=R Kh6 2.Rh8#",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            {
+              "san": "f8=Q",
+              "note": "Queening leaves Black's king with no legal move while not in check: stalemate, and the win is thrown away."
+            }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "A new queen on f8 would cover h6 as well as g7, g8 and h8, stalemating Black. A rook controls only the eighth rank, leaving h6 free; after 1...Kh6 the rook slides to h8 for mate, with White's king covering g5, g6 and g7.",
+          "hint": "Make sure Black's king still has a legal move after you promote. Which piece covers the back rank but not the diagonals?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "queen-and-minor-piece-fights",
+      "title": "Queen and Minor Piece Fights",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [302, 303],
+      "summary": "In endgames, queen and knight usually work together better than queen and bishop. Queen and bishop share the same diagonal power, while a knight adds a different, complementary way of moving, letting the pair attack squares of either color.",
+      "keyPoints": [
+        "In the endgame, queen and knight generally cooperate better than queen and bishop.",
+        "A bishop adds nothing new to the queen: both move along diagonals.",
+        "Queen and knight have different powers that complement each other well.",
+        "Queen plus knight can gang up on squares of either color, while queen plus bishop is limited by the bishop being stuck on one color.",
+        "A knight can break a blockade by attacking the blockading piece, letting a passed pawn advance."
+      ],
+      "diagrams": [
+        {
+          "num": 282,
+          "pdfPage": 328,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White's agile knight chases the enemy queen around.",
+          "kind": "puzzle",
+          "bookLine": "1.Nb4 Qe8 2.c6",
+          "sidelines": [
+            "After 2.c6 the knight returns to d5 to hit the c7-bishop; together with the queen coming to b7, Black cannot keep the blockade."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "Black's queen blockades the c-pawn from c6. 1.Nb4 attacks the blockader and breaks the blockade; after 1...Qe8 2.c6 the pawn advances and the knight heads back to d5 to attack the c7-bishop, with White's queen going to b7. Queen and knight can combine on squares of any color, while Black's queen and bishop are hampered by the bishop being confined to dark squares.",
+          "hint": "Your passed pawn is blocked. Which of your pieces can attack the blockading piece on its square?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why does White's queen and knight outplay Black's queen and bishop here?",
+            "options": [
+              "The knight adds a different kind of move, so the pair can attack squares of either color, while the bishop only duplicates the queen's diagonals on dark squares",
+              "Bishops are always worse than knights",
+              "White has more pawns on the kingside",
+              "Black's king is in a mating net"
+            ],
+            "answer": 0,
+            "explanation": "Queen and knight complement each other and can double up on any color square; Black's bishop shares the queen's diagonal movement and is restricted to dark squares."
+          }
+        }
+      ]
+    },
+    {
+      "id": "stalemate",
+      "title": "Stalemate",
+      "part": "endgame",
+      "parent": null,
+      "bookPages": [304, 305],
+      "summary": "An unexpected stalemate is a classic punishment for overconfidence. Because stalemate can save even a hopeless position, defenders should always look for it, and a player who is winning easily must stay alert to avoid it.",
+      "keyPoints": [
+        "A surprise stalemate often punishes overconfidence.",
+        "Since stalemate can save positions with a huge material deficit, many players keep playing to the end instead of resigning (IM Saidy's counterpoint: resigning a lost game at least saves time and agony).",
+        "The most basic stalemates occur in trivial endings such as king and queen against king.",
+        "Subtler stalemate tricks can trip up even very strong players.",
+        "When defending, always look for stalemate possibilities.",
+        "When winning, watch for stalemate especially when the win seems so easy that your concentration starts to slip.",
+        "If the defender's king has no legal moves, his last piece can be offered with checks; if taking it gives stalemate, the game is drawn."
+      ],
+      "diagrams": [
+        {
+          "num": 283,
+          "pdfPage": 330,
+          "indexOnPage": 0,
+          "kings": { "w": "d5", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move, and a chance to throw away the win.",
+          "kind": "puzzle",
+          "bookLine": "1.Qg7 Kd8 2.Kd6 Kc8 3.Qc7#",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            {
+              "san": "Ke6",
+              "note": "A common blunder: Black's king has no legal move and is not in check, so it is stalemate and a draw."
+            }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "White is a full queen up and mates in three by first fencing Black's king onto the back rank with 1.Qg7, then bringing the king up. Careless king moves can leave Black without a legal move and not in check, which is stalemate.",
+          "hint": "Before each move, count the squares Black's king will still have.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why would 1.Ke6 be a disaster for White?",
+            "options": [
+              "It lets Black's king escape to the queenside",
+              "Black has no legal move and is not in check: stalemate, so the game is drawn",
+              "It allows a perpetual check",
+              "It loses the queen"
+            ],
+            "answer": 1,
+            "explanation": "After 1.Ke6 every square around Black's king is covered by White's king or queen, but Black is not in check, so it is stalemate."
+          }
+        },
+        {
+          "num": 284,
+          "pdfPage": 331,
+          "indexOnPage": 0,
+          "kings": { "w": "g5", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move, and a chance to give away half a point.",
+          "kind": "illustration",
+          "bookLine": "1.h7?? Re5+ 2.Kf6 Re6+! 3.Kf7 Rxg6!",
+          "sidelines": [
+            "1.h7 threatens 2.Kh6 followed by 3.g7 mate, but it takes away the Black king's last moves.",
+            "3.Kxe6 is stalemate at once.",
+            "3...Rxg6! draws because 4.Kxg6 is stalemate (1/2-1/2)."
+          ],
+          "wrongMoveNotes": [
+            {
+              "san": "h7",
+              "note": "Leaves Black's king without legal moves, so Black's rook can sacrifice itself with checks; capturing it gives stalemate and the easy win becomes a draw."
+            }
+          ],
+          "reachedBy": null,
+          "source": null,
+          "explanation": "The position is an easy win, but 1.h7?? stalemates the Black king in all but name. Black's only piece, the rook, then hurls itself at White's king with checks (...Re5+, ...Re6+) and finally takes on g6; any capture of the rook leaves Black without a legal move, so the game is drawn.",
+          "hint": "Before playing a threatening pawn move, check how many squares Black's king would have left.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is 1.h7 a blunder in this position?",
+            "options": [
+              "It simply loses the h-pawn",
+              "Black's king is left with no moves, so the rook can be sacrificed with checks and capturing it gives stalemate",
+              "It allows Black's rook to trap White's rook",
+              "It lets Black's king escape to the queenside"
+            ],
+            "answer": 1,
+            "explanation": "With the Black king immobile, Black only needs to give away the rook; as soon as White captures it, Black has no legal move and it is stalemate."
+          }
+        }
+      ],
+      "notes": "Verified with a move checker: in diagram 283, 1.Kd6 and 1.Kc6 would also stalemate (the book mentions only 1.Ke6), so an app should not accept those king moves as solutions."
+    }
+  ]
+}

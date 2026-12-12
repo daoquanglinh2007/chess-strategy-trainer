@@ -1,0 +1,909 @@
+{
+  "chunk": "F",
+  "pdfPages": [204, 231],
+  "sections": [
+    {
+      "id": "blockade",
+      "title": "Blockade",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [178, 180],
+      "summary": "A blockade means stopping an enemy pawn in its tracks when its advance would cause you problems. Knights are usually the best blockaders because they jump, so the pawn in front of them costs them no mobility. Bishops, kings and other pieces can also do the job, and the side that owns the pawn must stop or break the blockade.",
+      "keyPoints": [
+        "Blockading means immobilizing an enemy pawn whose further advance would create problems for you.",
+        "Knights are generally the ideal blockaders: because they hop over pieces, the pawn they stand in front of does not reduce their mobility.",
+        "A blockading knight can do two jobs at once, freezing the passed pawn while also hitting nearby enemy pawns (see Passed Pawns, page 251).",
+        "In endgames the king is often an excellent blockader.",
+        "Any piece can take on blockading duty when needed, in any phase of the game.",
+        "A bishop can blockade too, for example by fixing an enemy pawn on its home square so it can never gain space and stays a passive target.",
+        "Do not let a weak enemy pawn take even one step toward freedom if you can stop it.",
+        "If you own a pawn that needs to advance, prevent the blockade from being set up; if that is impossible, break the blockade down once the opponent establishes it."
+      ],
+      "diagrams": [
+        {
+          "num": 171,
+          "pdfPage": 204,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The knight as the perfect blockader.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's passed d5-pawn is going nowhere: the black knight on d6 sits right in front of it. From that post the knight also keeps White's c4- and e4-pawns under pressure, so it blockades and attacks at the same time without losing any of its own mobility.",
+          "hint": "Which piece stands directly in front of White's passed pawn, and what else can it reach from there?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square where Black's ideal blockader is posted.",
+            "squares": ["d6"],
+            "explanation": "The knight on d6 stops the d5-pawn cold and, because knights jump, still attacks c4 and e4."
+          }
+        },
+        {
+          "num": 172,
+          "pdfPage": 205,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and set up a blockade.",
+          "kind": "puzzle",
+          "bookLine": "1.Ba6!",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": "Nimzovich-Vidmar, Carlsbad 1907",
+          "explanation": "This is a bishop blockade. By planting the bishop on a6, White fixes Black's a-pawn on a7 so it can never advance to a5 and win space on the queenside. The a7-pawn is already a passive target, so there is no reason to let it take a step toward freedom.",
+          "hint": "Black's a-pawn would like to advance and gain queenside space. Which of your pieces can freeze it on its starting square?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the black pawn that White wants to fix in place with the blockade.",
+            "squares": ["a7"],
+            "explanation": "After Ba6 the a7-pawn cannot advance to a5; it stays a passive, fixed target."
+          }
+        },
+        {
+          "num": 173,
+          "pdfPage": 205,
+          "indexOnPage": 1,
+          "kings": { "w": "d4", "b": "h7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move. Black cannot hold this blockade.",
+          "kind": "puzzle",
+          "bookLine": "1.Nd3 Kg7 2.Nc5",
+          "sidelines": [
+            "2...Nb6 abandons the blockade and allows 3.d7.",
+            "2...Nxc5 3.Kxc5 is a complete disaster for Black."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's knight on d7 is blockading White's passed d6-pawn. White dismantles the blockade by bringing the knight to c5 to challenge the blockader. If the black knight steps away the d-pawn advances, and if it trades on c5 the white king recaptures and breaks into Black's position.",
+          "hint": "The blockader is a knight. Can your own knight attack it so that Black must either move it or trade it?",
+          "conceptCheck": null
+        }
+      ],
+      "notes": "Cross-reference in the text: Passed Pawns, page 251."
+    },
+    {
+      "id": "candidate-moves-and-imbalances",
+      "title": "Candidate Moves and Imbalances",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [181, 182],
+      "summary": "Candidate moves are the few moves you choose to analyze because they serve a plan. Since you cannot calculate everything, you narrow your choices by identifying the imbalances, meaning every difference between the two positions, and building a plan around your favorable ones. Good candidate moves then suggest themselves.",
+      "keyPoints": [
+        "Candidate moves are the moves you decide to analyze because they serve a specific goal or plan.",
+        "Nobody can analyze every possible move during a game; you must trim your options.",
+        "Trim your options by studying the imbalances on the board and trying to make use of them.",
+        "An imbalance is any difference between the two sides' positions.",
+        "The imbalances: 1) material; 2) space; 3) pawn structure; 4) superior minor pieces; 5) lead in development; 6) initiative.",
+        "Listing the imbalances usually leads to a logical plan based on the positive features of your position; concrete candidate moves are then easy to find.",
+        "Any move you consider should relate to the facts you identified (where your space is, which pieces are better, which enemy weaknesses exist).",
+        "After listing your candidate moves, analyze each of them and play the one you judge best.",
+        "In most positions you should have no more than three or four candidate moves."
+      ],
+      "diagrams": [
+        {
+          "num": 174,
+          "pdfPage": 208,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move.",
+          "kind": "illustration",
+          "bookLine": "1.Rfa1",
+          "sidelines": [
+            "1.Na4, heading for the excellent b6-square, is the other candidate move the book names; it does not choose between the two."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The imbalances are easy to read: White has extra space on the queenside, better minor pieces (Black's bishops are unhappy in the closed position), and pressure against the weak a6-pawn. Since most White pieces already aim at the queenside, only moves that exploit these facts deserve attention: 1.Rfa1, adding pressure to a6, and 1.Na4, bringing the knight to b6. White would analyze both and pick the better one.",
+          "hint": "List the imbalances first: where does White have space, whose minor pieces are better, and which black pawn is a target?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Based on the imbalances, which pair of candidate moves deserves White's attention?",
+            "options": [
+              "Moves that pile up on a6 or head for b6, such as Rfa1 and Na4",
+              "Kingside pawn advances such as g4 and h4",
+              "Trading moves in the center such as exd6",
+              "Waiting moves such as h3 and Kh1"
+            ],
+            "answer": 0,
+            "explanation": "White's space, better minor pieces and the target on a6 are all on the queenside, so the candidates are 1.Rfa1 (more pressure on a6) and 1.Na4 (knight to b6)."
+          }
+        }
+      ]
+    },
+    {
+      "id": "centralization",
+      "title": "Centralization",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [183, 183],
+      "summary": "Strong players constantly try to put their pieces on central squares, because a centralized piece influences both wings and controls more of the center. Amateurs tend to drift toward the flanks, especially toward the enemy king, which holds back their progress. If there is any play to be had in the center, go for it.",
+      "keyPoints": [
+        "Strong players are almost obsessed with posting their pieces on central squares.",
+        "A centrally placed piece watches both sides of the board and controls more central squares.",
+        "Amateurs focus too much on the wings, especially the side where the enemy king lives; this slows their development as players and leaves them puzzled about why stronger opponents beat them so easily.",
+        "The center is the most important area of the board; whenever play is possible there, pursue it.",
+        "Simple centralizing moves can be enough to make an existing advantage obvious by maximizing piece activity."
+      ],
+      "diagrams": [
+        {
+          "num": 175,
+          "pdfPage": 209,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Bring those pieces to the center!",
+          "kind": "puzzle",
+          "bookLine": "1...Qd5! 2.a3 Nf5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Two plain centralizing moves bring out Black's edge by making the queen and knight as active as possible. The queen on d5 attacks a2 and pins the f3-knight against the king, and after 2.a3 the knight jumps to f5, leaving White uncomfortable.",
+          "hint": "Your queen and knight are not yet on central squares. What would each attack from a central post?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "closed-and-open-positions",
+      "title": "Closed and Open Positions",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [184, 187],
+      "summary": "Where the center pawns stand decides whether a position is open or closed. Open centers have free files and diagonals, so piece activity, time and quick castling matter most. Closed centers are jammed with locked pawns, so play shifts to the wings and is led by pawn advances in the direction the pawns point.",
+      "keyPoints": [
+        "The placement of the center pawns determines whether a position is closed or open.",
+        "Open position: the center is not blocked by pawns, so files and diagonals are open.",
+        "Closed position: the center is filled with interlocked pawns that block files and diagonals and restrict most pieces.",
+        "Open center rule 1: piece activity is everywhere; attacks are mostly carried out by pieces, and pawns play a secondary role.",
+        "Open center rule 2: aim your play toward the center.",
+        "Open center rule 3: time is critical; pieces can jump into the enemy camp in one move, so every tempo counts and falling behind in development is very dangerous.",
+        "Open center rule 4: not castling quickly when the center is open is suicidal.",
+        "Closed center rule 1: pieces move slowly and awkwardly because the pawns are in their way.",
+        "Closed center rule 2: direct your play toward the wings.",
+        "Closed center rule 3: attacks should mostly be started by pawns; pushing wing pawns gains space there and helps open files for your rooks.",
+        "Closed center rule 4: play on the wing your pawns point to; that is where your space advantage lies.",
+        "Closed center rule 5: development and castling can be postponed, because the locked pawns separate the armies and quick strikes are rare.",
+        "A lead in development against an uncastled king in an open position can outweigh a material deficit."
+      ],
+      "diagrams": [
+        {
+          "num": 176,
+          "pdfPage": 210,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A completely open center.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "No pawns stand in the center, so files and diagonals are open. In such positions pieces rule, development speed and tempi are vital, and both kings should castle quickly.",
+          "hint": "With nothing blocking the center, ask yourself whether time or pawn structure matters more.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "With the center this open, what should both sides prioritize according to the open-center rules?",
+            "options": [
+              "Delaying castling to keep options open",
+              "Fast development and castling quickly, using pieces rather than pawns",
+              "Slow pawn advances on the wings",
+              "Locking the center with pawn moves"
+            ],
+            "answer": 1,
+            "explanation": "In open positions pieces lead the play, every tempo matters, and leaving the king uncastled is suicidal."
+          }
+        },
+        {
+          "num": 177,
+          "pdfPage": 211,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "A closed center.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The central pawns are locked together, blocking files and diagonals. Piece play is slow, so both sides will seek play on the wings, mainly with pawn advances, and neither side needs to rush to castle.",
+          "hint": "The center is jammed with pawns. Where will the real fight take place?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "In a closed center like this, where should the play be directed?",
+            "options": [
+              "Toward the center with piece sacrifices",
+              "Toward the wings, led by pawn advances",
+              "Nowhere; both sides should just shuffle pieces",
+              "Toward an immediate attack on the uncastled king"
+            ],
+            "answer": 1,
+            "explanation": "When the center is closed, play goes to the wings and attacks are usually started by pawns that gain space and open files."
+          }
+        },
+        {
+          "num": 178,
+          "pdfPage": 211,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's king, stuck in the center, will be his downfall.",
+          "kind": "puzzle",
+          "bookLine": "1.Ng5 Ne5 2.Re1 Qxd1+ 3.Raxd1 Nfd7 4.Nxf7",
+          "sidelines": [
+            "1.Re1+ Be7 2.Qe2 is also crushing, keeping Black's king stuck in the center.",
+            "1.Qb3, winning the f7-pawn, is also crushing.",
+            "The final 4.Nxf7 leads to wholesale destruction of Black's position."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is ahead in development and Black's king is still uncastled in an open position. These factors count for far more than Black's extra pawn. White strikes at once with the knight jump toward f7 and soon brings a rook to the e-file, wrecking Black's position.",
+          "hint": "Black's king is still in the middle and White has more pieces out. Which piece can hit the weak f7-square immediately?",
+          "conceptCheck": null,
+          "uncertain": "The book prints 2...Qxd1+ with a check sign, but with White's rook already on e1 the capture on d1 does not appear to give check. Kept as printed."
+        },
+        {
+          "num": 179,
+          "pdfPage": 212,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Time for some traditional wing expansion!",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Black's plan: ...Nd7 and ...f7-f5, gaining kingside space and activating the f8-rook.",
+            "White's plan: b2-b4 followed by c4-c5 to open lines on the queenside."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The center is closed. Black's pawn chain points toward the kingside and White's toward the queenside, so each side expands on the wing its pawns point to: Black with ...Nd7 and ...f5, White with b4 and c5.",
+          "hint": "Look at which direction each side's pawn chain points.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Following the closed-center rules, which plans fit each side here?",
+            "options": [
+              "White attacks on the kingside with f4; Black attacks on the queenside with ...b5",
+              "White expands on the queenside with b4 and c5; Black expands on the kingside with ...Nd7 and ...f5",
+              "Both sides should open the center immediately",
+              "Both sides should play on the queenside"
+            ],
+            "answer": 1,
+            "explanation": "Each side plays on the wing its pawns point to: White's chain points to the queenside, Black's to the kingside."
+          }
+        }
+      ]
+    },
+    {
+      "id": "compensation",
+      "title": "Compensation",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [188, 188],
+      "summary": "Compensation means getting a different kind of advantage in return for something you gave up, such as space, structure, squares or material. Giving something away for nothing simply leaves you worse. Trading one imbalance for another, like a pawn for a development lead, is what players mean when they claim compensation.",
+      "keyPoints": [
+        "Players often claim to have compensation, but many do not really understand the term.",
+        "If you concede something (space, structural soundness, squares, material, etc.) and get nothing back, you are in trouble.",
+        "If you give up one imbalance in return for a different type of imbalance, you have compensation for what you gave up.",
+        "Examples: trading kingside space for a better pawn structure, or sacrificing a pawn for a lead in development.",
+        "A closed position can make a knight stronger than rooks that have no open files, so an exchange sacrifice can be more than justified."
+      ],
+      "diagrams": [
+        {
+          "num": 180,
+          "pdfPage": 214,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "h6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A superhorse.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black has given up the exchange for a pawn, yet holds all the chances. The position is closed, which favors the knight and leaves White's rooks without files, and Black's dominant knight plus his mobile queenside pawns give far more than enough compensation.",
+          "hint": "Count the material, then ask which pieces actually have something to do in this closed position.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black is down the exchange for a pawn. Why does the book say Black has more than enough compensation?",
+            "options": [
+              "Black has a forced mate against White's king",
+              "The closed position favors Black's powerful knight over White's file-less rooks, and Black's queenside pawns are dynamic",
+              "Black is actually ahead in material",
+              "White's queen is trapped"
+            ],
+            "answer": 1,
+            "explanation": "Black traded material for other imbalances: a dominant knight in a closed position where the rooks have no files, plus active queenside pawns."
+          }
+        }
+      ]
+    },
+    {
+      "id": "counterplay",
+      "title": "Counterplay",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [189, 190],
+      "summary": "When the opponent starts pushing you around, look for counterplay: active play of your own, often by opening a new front. It may take a few preparatory moves or even a sacrifice, but it is worth the cost. Conversely, the side with the initiative should stamp out the opponent's counterplay before it starts.",
+      "keyPoints": [
+        "When you sense you are about to be pushed around, look hard for counterplay, meaning your own aggressive action.",
+        "Some positions call for patient defense, but always keep in mind the idea of opening a new front in a different area of the board.",
+        "Counterplay sometimes needs only a few preparatory moves; other times it requires a sacrifice.",
+        "Either way, the tempi spent or the material given up to set your own plans in motion are well worth it.",
+        "Against a central bind with pawns on c4 and e4, Black must break out with ...b7-b5 or ...d6-d5 to get active play.",
+        "If you are the side with all the play, you must prevent the opponent's counterplay by any means.",
+        "Rather than slugging it out every time, act like a spider: tie the opponent up, leave him helpless and pick him apart at leisure.",
+        "Conceding a square can be a small price to pay if it stops the opponent from freeing his game."
+      ],
+      "diagrams": [
+        {
+          "num": 181,
+          "pdfPage": 215,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black gets ready to break free.",
+          "kind": "puzzle",
+          "bookLine": "1...a6 2.O-O b5! 3.Nd5 Qxd2 4.Bxd2 Nxd5",
+          "sidelines": [
+            "1...a6 prepares the ...b7-b5 break.",
+            "3.cxb5 axb5 4.Bxb5? is poor for White because of 4...Rxc3!",
+            "After 4...Nxd5 the game is level."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's pawns on c4 and e4 form a central bind. To free himself Black must strike with ...b5 or ...d5. Here he prepares ...b5 with ...a6, then carries it out, forcing White to react; after the trades the position is equal.",
+          "hint": "White's c4- and e4-pawns cramp you. Which pawn break hits that bind, and what small move prepares it?",
+          "conceptCheck": null
+        },
+        {
+          "num": 182,
+          "pdfPage": 216,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Freedom denied!",
+          "kind": "puzzle",
+          "bookLine": "1...b6 2.c5!",
+          "sidelines": [
+            "Black's idea is 1...b6 followed by 2...Bb7 and 3...c5, freeing his game in the center.",
+            "2.c5! ends Black's hopes of ...c6-c5 and grabs more space; it hands over the d5-square, a small price for stopping Black's liberation."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has more space and more active pieces. Instead of waiting to be overrun, Black should seek central counterplay with ...b6, intending ...Bb7 and ...c5. White, as the side with the play, must not allow that, and 2.c5! shuts the door on Black's freeing break at the cost of the d5-square.",
+          "hint": "You are cramped. Which pawn break would challenge White's center, and what move gets it ready?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "After 1...b6, why does the book like White's reply 2.c5!?",
+            "options": [
+              "It wins a pawn by force",
+              "It stops Black's freeing ...c6-c5 break and gains space, even though it gives up d5",
+              "It opens the c-file for White's rooks",
+              "It prepares an immediate kingside mating attack"
+            ],
+            "answer": 1,
+            "explanation": "The side with all the play should prevent counterplay; c4-c5 kills the ...c5 idea and grabs space, and conceding d5 is a minor cost."
+          }
+        }
+      ]
+    },
+    {
+      "id": "defensive-strategy",
+      "title": "Defensive Strategy",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [191, 191],
+      "summary": "Even though having the initiative is preferable, every player sometimes has to defend a difficult position. The section gives three rules for those moments: never lose heart, trust that defensive resources exist and find them, and choose stubborn defense over cheap traps so the opponent must earn the win. It also recommends books on defense.",
+      "keyPoints": [
+        "Having the initiative is always better, but sometimes you will be forced to defend a difficult position.",
+        "Rule 1: do not lose heart; resolve to fight to the very last piece.",
+        "Rule 2: nearly every position contains defensive resources; believe this, treat finding them as a challenge, and hang on to your opponent tenaciously.",
+        "Rule 3: do not play a cheap one-move trap and then resign if the opponent sees it.",
+        "Instead, play the move you would least want to face if you were in the opponent's shoes, usually a dogged defensive move that forces him to work for the point.",
+        "Make the opponent prove his accuracy at every step; many lost positions can be saved, or even won, this way.",
+        "Chess literature on defense is scarce; recommended reading: The Art of the Middle Game by Paul Keres and Alexander Kotov (Keres's section on defending difficult positions) and Andrew Soltis's The Art of Defense in Chess."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "entombed-pieces",
+      "title": "Entombed Pieces",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [192, 194],
+      "summary": "An entombed piece has no mobility and no influence on the rest of its army, so its true value is far below its point count. Rooks, knights, bishops and even kings can be buried by pawns and enemy pieces. Avoid letting your own pieces get stuck, and look for chances to imprison the opponent's.",
+      "keyPoints": [
+        "An entombed piece has absolutely no mobility and no influence on the rest of its army.",
+        "An entombed bishop or knight may be worth three points on paper, but its real value is far lower.",
+        "Entombed rook: usually happens when an enemy bishop and pawn tie it down to a back-rank square.",
+        "Entombed knight: can be buried by pawns (yours or the opponent's) while enemy pieces dominate it by covering its safe squares.",
+        "Entombed bishop: happens when pawns (yours or the opponent's) block its diagonals; it can make an endgame hopeless even when you are a piece up.",
+        "Entombed king, form 1: a stalemated king, where any check will be mate.",
+        "Entombed king, form 2: an imprisoned king that can only shuffle between a couple of squares.",
+        "Never let your own pieces get stuck like this, and always look for ways to imprison enemy units."
+      ],
+      "diagrams": [
+        {
+          "num": 183,
+          "pdfPage": 218,
+          "indexOnPage": 0,
+          "kings": { "w": "f4", "b": "f6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "An entombed rook.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's rook on b8 is buried: the white pawn on b7 blocks it and covers a8 and c8, and the white bishop on c8 is protected by that pawn. The rook cannot move without being lost, so it plays no part in the game.",
+          "hint": "Which piece has no safe move at all?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the entombed piece.",
+            "squares": ["b8"],
+            "explanation": "The rook on b8 is tied to the back rank by White's b7-pawn and c8-bishop."
+          }
+        },
+        {
+          "num": 184,
+          "pdfPage": 219,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "f6" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Two entombed knights.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Both white knights are in miserable shape. The knight on h2 is trapped inside a kingside box of pawns, and the knight on b1 is dominated by the bishop on b4, which makes its flight squares a3 and c3 unusable.",
+          "hint": "Check every square each knight could jump to. Which are blocked by pawns or covered by the enemy?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click one of White's entombed knights.",
+            "squares": ["b1", "h2"],
+            "explanation": "The h2-knight is boxed in by pawns, and the b1-knight is dominated by the b4-bishop, which covers a3 and c3."
+          }
+        },
+        {
+          "num": 185,
+          "pdfPage": 219,
+          "indexOnPage": 1,
+          "kings": { "w": "b2", "b": "d5" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "An entombed bishop.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The white bishop is shut in by pawns blocking its diagonals and will never escape its box. Even though White is a piece up on paper, the endgame is hopeless for him.",
+          "hint": "Follow every diagonal the white bishop could use. Where does each one run into a pawn?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the piece that is entombed.",
+            "squares": ["h2"],
+            "explanation": "The bishop on h2 is walled in by pawns on its diagonals, so White's extra piece is worthless and the ending is lost."
+          },
+          "uncertain": "Bishop square read as h2 (the board's empty top two ranks make row counting slightly uncertain); with the bishop on h2 it is fully boxed in, which matches the text."
+        },
+        {
+          "num": 186,
+          "pdfPage": 220,
+          "indexOnPage": 0,
+          "kings": { "w": "b1", "b": "h7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Both kings are entombed.",
+          "kind": "illustration",
+          "bookLine": "1.Nc5 a2+! 2.Kxb2 Bc3+! 3.Kxc3 a1=Q+",
+          "sidelines": [
+            "If Black is to move, 1...Bc3 followed by 2...a2 is mate."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's king is imprisoned by the white knights and can only shuffle between h8 and h7. White's king is stalemated, so any check against it will be mate. White's king is the more vulnerable: with Black to move ...Bc3 and ...a2 mates, and even with White to move Black wins by force.",
+          "hint": "Both kings are boxed in. Which one is in danger of a check that is also mate?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Both kings are entombed. Which one is in greater danger, according to the book?",
+            "options": [
+              "Black's king, because the knights will deliver mate",
+              "White's king, because it is stalemated and Black wins whoever moves",
+              "Neither; the position is a draw",
+              "Both equally"
+            ],
+            "answer": 1,
+            "explanation": "White's king has no moves, so ...Bc3 and ...a2 is mate if Black moves, and with White to move 1.Nc5 a2+ 2.Kxb2 Bc3+ 3.Kxc3 a1=Q+ still wins for Black."
+          },
+          "uncertain": "Black king read as h7 (it might be h8; the text says it shuffles between h8 and h7)."
+        }
+      ]
+    },
+    {
+      "id": "initiative",
+      "title": "Initiative",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [195, 196],
+      "summary": "The initiative belongs to the side that forces its ideas on an opponent who can only react. It can rest on a lasting static plus, which allows calm play, or on a fleeting dynamic plus such as a development lead, which must be used at once. Both players fight for it from the first move, so avoid passively reacting to every threat.",
+      "keyPoints": [
+        "The side that imposes its ideas on a reacting opponent has the initiative.",
+        "The initiative can be based on static or dynamic factors.",
+        "Static initiative example: you attack a weak pawn while the opponent is busy defending it; since static advantages last, you can often play slowly and calmly.",
+        "Dynamic initiative example: you use a lead in development to play for mate; you must act for immediate effect because dynamic advantages tend to fade over time.",
+        "In top-level chess both sides fight for the initiative right from the opening.",
+        "Ways to get it: gambits (though the price often proves too high), a sudden attack, or simple positional pressure that can hold it for the whole game.",
+        "Do not react mindlessly to every threat or hint your opponent makes; one step back can easily turn into a full retreat.",
+        "Avoid a purely reactive game: work hard to turn your own ideas into reality and do not take no for an answer."
+      ],
+      "diagrams": [
+        {
+          "num": 187,
+          "pdfPage": 221,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's initiative is overwhelming in return for the two pawns he invested.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is two pawns down, yet he controls the game: his pieces are developed and active while most of Black's are still on their starting squares and Black's king is uncastled. This is an initiative built on dynamic factors.",
+          "hint": "Count how many pieces each side has developed and look at where Black's king is.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White's initiative here rests on a lead in development, a dynamic factor. How should White handle it according to the section?",
+            "options": [
+              "Play slowly, since the advantage is permanent",
+              "Act quickly for immediate effect, because dynamic advantages fade with time",
+              "Trade queens and head for an endgame",
+              "Retreat pieces to win back the pawns safely"
+            ],
+            "answer": 1,
+            "explanation": "An initiative based on a dynamic plus like a development lead must be used at once, before Black catches up."
+          }
+        }
+      ]
+    },
+    {
+      "id": "material-advantage",
+      "title": "Material Advantage",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [197, 201],
+      "summary": "Extra material helps in every phase: more force in the opening and middlegame, and a likely winning endgame, which in turn limits the defender's options early on. The section gives four guidelines for the side with extra material and explains that the side behind in material needs compensation such as activity, development, initiative or space.",
+      "keyPoints": [
+        "A material advantage influences every phase of the game.",
+        "In the opening and middlegame the side with extra material simply has more fighting units.",
+        "In the endgame the side with less material usually suffers; this fear is already felt in the middlegame, since the defender is effectively giving endgame odds, which sharply limits his options.",
+        "Point 1: most endgames will favor you, so trading pieces is an option your opponent will not enjoy.",
+        "Every trade brings the defender closer to a lost endgame; once all pieces are gone an extra pawn can be decisive.",
+        "Point 2: if you can make use of your extra unit of force, do so; bring an idle extra piece back into play.",
+        "Point 3: if you cannot use the material plus right away, do not worry; the extra pawn acts as insurance, threatening the opponent's endgame chances for the rest of the game, so just play normally.",
+        "Point 4: after a plan that wins material, immediately bring your pieces to squares where they cooperate and cover your weak points; do not keep lashing out with an unbalanced army.",
+        "If you are behind in material, you must look for compensation to justify the deficit.",
+        "Common forms of compensation: more active pieces, a lead in development, the initiative, and extra space."
+      ],
+      "diagrams": [
+        {
+          "num": 188,
+          "pdfPage": 223,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Each trade moves Black closer to defeat.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has an extra pawn. Black is in trouble but can still make White work hard for the win while pieces remain. Every exchange, however, brings Black nearer to a lost endgame.",
+          "hint": "With a pawn more, would you rather keep pieces on the board or swap them off?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White is a pawn up. What does the book recommend as a basic strategy?",
+            "options": [
+              "Avoid trades and keep the position complicated",
+              "Trade pieces, since most endgames will favor the side with the extra pawn",
+              "Give the pawn back to speed up development",
+              "Launch an all-out pawn storm on the king"
+            ],
+            "answer": 1,
+            "explanation": "Most endgames favor the side with more material, so exchanges are something the defender will not enjoy."
+          }
+        },
+        {
+          "num": 189,
+          "pdfPage": 224,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black is lost.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "This is the previous position after exchanges have removed all the pieces. With only pawns left, White's extra pawn decides and Black is completely lost.",
+          "hint": "Picture the pure pawn ending. What does the extra pawn turn into?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Compared with diagram 188, why is Black now completely lost?",
+            "options": [
+              "Black's king is in a mating net",
+              "All the pieces have been traded, so White's extra pawn is decisive in the pawn ending",
+              "White has gained an extra piece",
+              "Black's pawns are all doubled"
+            ],
+            "answer": 1,
+            "explanation": "The exchanges removed Black's chances to fight; in a pure pawn ending the extra pawn wins."
+          }
+        },
+        {
+          "num": 190,
+          "pdfPage": 224,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Send the knight on a nostalgic trip.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Plan given by the book (route only, no Black moves): Nb1-d2-f1-e3-d5."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has a piece for two pawns, but the extra knight sits uselessly on b1. Bring it back into play via d2, f1 and e3 to d5; once it lands on d5 the game is practically decided.",
+          "hint": "Which white piece is doing nothing? Find the central square where it would dominate.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square where White's idle b1-knight should end its journey.",
+            "squares": ["d5"],
+            "explanation": "Via d2, f1 and e3 the knight reaches d5, and once it gets there the game is virtually decided."
+          }
+        },
+        {
+          "num": 191,
+          "pdfPage": 225,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The extra pawn will not play a direct role for a long time.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's extra pawn is not useful right now, but it will become a real threat in the endgame. White should simply play a normal game and enjoy knowing that every endgame will favor him.",
+          "hint": "Can the extra pawn do anything soon? If not, what role does it play for later?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White's extra pawn can't be used right now. What does the book advise?",
+            "options": [
+              "Sacrifice it back to activate pieces",
+              "Force matters immediately before the opponent consolidates",
+              "Play a normal game; the extra pawn is insurance that makes every endgame favorable",
+              "Offer a draw"
+            ],
+            "answer": 2,
+            "explanation": "A material plus that cannot be used at once still threatens the opponent's endgame chances for the rest of the game."
+          }
+        },
+        {
+          "num": 192,
+          "pdfPage": 226,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's pieces need to regroup.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Black's to-do list before any aggression: ...f7-f6 to cover the dark squares, finish development, move the queen to a more comfortable square, and find a safer spot for the king."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's pieces are not cooperating. Before attacking, Black should cover the dark-square weaknesses with ...f6, catch up in development, relocate the queen and secure his king. Only after solving those problems should he think about a more aggressive plan.",
+          "hint": "Before attacking, look at Black's dark squares, undeveloped pieces, exposed queen and king.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What should Black do before undertaking any aggressive action?",
+            "options": [
+              "Launch an immediate attack with the queen",
+              "Consolidate: shore up the dark squares with ...f6, develop, improve the queen and secure the king",
+              "Trade the extra pawn back for activity",
+              "Push the kingside pawns at once"
+            ],
+            "answer": 1,
+            "explanation": "After netting material, bring the pieces together and cover weaknesses first; lashing out with an unbalanced army is a mistake."
+          }
+        },
+        {
+          "num": 193,
+          "pdfPage": 227,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's development lead and grip on the d4 hole give him plenty of compensation for the pawn he sacrificed.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black is a pawn down, but he is well ahead in development and controls the hole on d4. These imbalances amply justify the material deficit, an example of the compensation the side behind in material should seek.",
+          "hint": "Count developed pieces for each side and find the central square White's pawns can no longer guard.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the hole in White's camp that forms part of Black's compensation.",
+            "squares": ["d4"],
+            "explanation": "Together with his lead in development, Black's control of the d4 hole gives ample compensation for the pawn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "minority-attack",
+      "title": "Minority Attack",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [202, 205],
+      "summary": "A minority attack uses fewer pawns to attack the opponent's pawn majority on a wing, aiming to create weaknesses, holes and open files. The classic case is White's b-pawn advance in the Queen's Gambit Exchange structure, which leaves Black with a weak c-pawn into the endgame. Either side can use it, and the defender must choose between passive defense and a kingside counterattack.",
+      "keyPoints": [
+        "A minority attack is an attack on a pawn majority by a smaller group of pawns, aiming to create weaknesses, holes and open files.",
+        "Classic example: in the Queen's Gambit Exchange structure White plays Rab1 and advances the b-pawn to b5 to exchange on c6.",
+        "Typical result: Black is left with a weak c-pawn for the rest of the game, c5 becomes a fine square for White's pieces, and the b-file gives White a way into Black's camp.",
+        "It works because the defensive problems last into the endgame; the backward c-pawn remains a target until the pieces go back in the box.",
+        "Either side can play a minority attack, as long as the pawn structure calls for it (e.g., Black in the Caro-Kann Exchange structure with ...Rb8 and ...b7-b5-b4).",
+        "Play where your pawns point: in that structure White's pawns point to the kingside and Black's to the queenside.",
+        "To get queenside play, the attacker must open files and create targets.",
+        "Goal 1 of the attacker: create an attackable weak pawn on the queenside.",
+        "Goal 2: create holes that your pieces can later occupy.",
+        "Goal 3: open files so your rooks can penetrate the enemy position.",
+        "Goal 4: gain long-term static winning chances that last into the endgame.",
+        "The defender must decide between two approaches: passive defense, hoping to draw a long and painful game, or a counterattack against the enemy king.",
+        "Counterattack tip 1: avoid unnecessary exchanges; keep as many attacking units as possible.",
+        "Counterattack tip 2: the g2- and h2-squares are your main targets.",
+        "Counterattack tip 3: bring a knight to h4 (via ...Nb8-d7-f8-g6-h4) to pressure g2; add ...Qg5 and ...Bh3 to intensify.",
+        "Counterattack tip 4: lift a rook via ...Ra8-d8-d6-g6 (or h6), or via ...Rf8-e8-e6-g6 (or h6); these maneuvers attack the king and defend c6 at the same time.",
+        "When the opponent is clearly ahead on the queenside, the defender must react sharply on the other wing."
+      ],
+      "diagrams": [
+        {
+          "num": 194,
+          "pdfPage": 228,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move.",
+          "kind": "puzzle",
+          "bookLine": "1.Rab1! Ne4 2.Bxe7 Qxe7 3.b4 a6 4.a4 Bd7? 5.b5 axb5 6.axb5 Ng6 7.bxc6 bxc6",
+          "sidelines": [
+            "4...Bd7? is too passive; Black should launch an immediate kingside counterattack with 4...Ng6 followed by ...Bg4, ...Nh4 and ...Ra8-d8-d6-g6.",
+            "After 7...bxc6 Black's c-pawn is weak for the rest of the game, c5 is a fine square for White's pieces, and the b-file lets White penetrate."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.d4 d5 2.c4 e6 3.Nc3 Nf6 4.cxd5 exd5 5.Bg5 Be7 6.e3 O-O 7.Bd3 c6 8.Qc2 Nbd7 9.Nf3 Re8 10.O-O Nf8",
+          "source": null,
+          "explanation": "This is a standard starting point for the minority attack. The rook move to b1 may look odd, but it supports the advance of the b-pawn to b5 to exchange on c6. White's two queenside pawns attack Black's three, and the result is a weak black c-pawn, a strong c5-square for White, and an open b-file.",
+          "hint": "White wants to use the b-pawn against Black's queenside pawn majority. Which rook belongs behind it?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the main goal of White's b4-b5 advance in this structure?",
+            "options": [
+              "To mate Black's king on the kingside",
+              "To exchange on c6 and leave Black a weak c-pawn, with holes and an open b-file",
+              "To gain a passed a-pawn",
+              "To trap Black's queen"
+            ],
+            "answer": 1,
+            "explanation": "The minority attack aims to create a weak pawn, holes to occupy and open files, giving lasting static chances."
+          }
+        },
+        {
+          "num": 195,
+          "pdfPage": 229,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "What should each side be planning?",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "On move 4, both 4.c4 and 4.Bd3 are better than the 4.c3 played to reach this position.",
+            "Black's plan: finish kingside development with ...Nf6, ...Be7 and ...O-O, then start the minority attack with ...Rb8 and ...b7-b5(-b4).",
+            "White's pawns point to the kingside, so that is where White should concentrate his forces."
+          ],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 c6 2.d4 d5 3.exd5 cxd5 4.c3 Bf5 5.Nf3 Nc6 6.Bd3 Bxd3 7.Qxd3 e6",
+          "source": null,
+          "explanation": "The minority attack can be carried out by either side. With little action in the center, both sides turn to the flanks: White's pawns point toward the kingside, Black's toward the queenside. To get play Black must open queenside files and create targets, so after completing development he will push ...b5 and ...b4.",
+          "hint": "Which way do each side's pawns point, and which wing has a majority that can be attacked by a minority?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "After finishing development, what plan should Black adopt here?",
+            "options": [
+              "A kingside pawn storm with ...g5 and ...h5",
+              "A minority attack with ...Rb8 and ...b7-b5-b4",
+              "Opening the center with ...e5",
+              "Trading queens immediately and waiting"
+            ],
+            "answer": 1,
+            "explanation": "Black's pawns point to the queenside, where he can open files and create targets with the minority attack."
+          }
+        },
+        {
+          "num": 196,
+          "pdfPage": 231,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black starts hammering away at g2.",
+          "kind": "puzzle",
+          "bookLine": "1...Nh4! 2.Rfe1? Bh3! 3.Bf1 Qg5 4.f4 Nf3+ 5.Kh1 Nxd2 6.fxg5 Nxb1",
+          "sidelines": [
+            "2...Bf3 was also good: 3.Bf1 Nxg2! 4.Bxg2 Qg5 is crushing, so after 2...Bf3 White must play 3.g3.",
+            "Instead of 3.Bf1, both 3.g3 and 3.gxh3 lose to 3...Nf3+, forking White's king and queen.",
+            "After 6...Nxb1 Black has a decisive material advantage."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is clearly ahead on the queenside, so Black must react sharply on the other wing. The knight jump to h4 creates immediate pressure on g2, the main target in this kind of counterattack, and Black keeps striking at that square with the bishop and queen until White's position collapses.",
+          "hint": "White is winning on the queenside. Which square near White's king is your main target, and which piece can hit it fastest?",
+          "conceptCheck": null,
+          "uncertain": "On the printed board Black's queen stands on d7, from which ...Qg5 (move 3 of the main line and move 4 of the 2...Bf3 sideline) is not a legal move; the queen probably belongs on d8 or e7 in the diagram, or the text has a misprint. Moves kept exactly as printed."
+        }
+      ]
+    }
+  ]
+}

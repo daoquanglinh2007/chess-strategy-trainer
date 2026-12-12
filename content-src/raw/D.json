@@ -1,0 +1,948 @@
+{
+  "chunk": "D",
+  "pdfPages": [135, 161],
+  "sections": [
+    {
+      "id": "the-middlegame",
+      "title": "The Middlegame",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [109, 109],
+      "summary": "Part Two opens the middlegame: the phase where king hunts, deep strategic plans and the quiet groundwork for the endgame all take place. Many games never get past it, so the author treats this part as the most important in the book and suggests using it as a reference whenever a middlegame idea feels unclear.",
+      "keyPoints": [
+        "The middlegame is where attacks on the king are built, strategic plans are carried out, and preparations for a favorable endgame are (often discreetly) begun.",
+        "A large share of games are decided before the endgame: by checkmate, by a big material loss that prompts resignation, or because a lost endgame is clearly on the horizon.",
+        "Because this phase tests most of a player's knowledge, the author considers Part Two the most important section of the book.",
+        "Study the material closely; whenever a middlegame concept feels vague, look up the matching section for a quick fix."
+      ],
+      "diagrams": [],
+      "notes": "Part title page (PDF 135, book 109). Tarrasch is cited for a remark that the middlegame precedes the endgame. PDF 136 is blank. Offset confirmed: PDF page = book page + 26."
+    },
+    {
+      "id": "attack-against-the-enemy-king",
+      "title": "Attack Against the Enemy King",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [111, 111],
+      "summary": "Attacking the king must be justified by the position, not by enthusiasm. Before going after the enemy king you should understand the attacking concepts covered in the following sections; if favorable versions of them are not present, the attack is only a mirage.",
+      "keyPoints": [
+        "You do not simply decide to attack a king; you need sufficient strategic justification for it.",
+        "Desire and personal style must give way to logic and an accurate reading of the board.",
+        "Learn the attacking concepts in the subsections that follow (opposite-side and same-side castling, the classic bishop sacrifice, combinations and tactical themes) before launching an assault.",
+        "If favorable forms of these factors are absent, the hoped-for attack is an illusion."
+      ],
+      "diagrams": [],
+      "notes": "bookPages covers only the heading's own introduction (p.111); its subsections run from p.112 onward (King in the Center on p.136 is outside this chunk)."
+    },
+    {
+      "id": "castling-on-opposite-sides",
+      "title": "Castling on Opposite Sides",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [112, 113],
+      "summary": "When the kings castle on opposite wings, both players usually race to attack the enemy king, normally by advancing pawns to gain space and open files for the rooks. These positions are sharp, the initiative is paramount, and whoever strikes first is often well on the way to winning.",
+      "keyPoints": [
+        "Kings castled on opposite sides usually signal mutual aggressive action against the enemy king.",
+        "Both sides generally start their attacks with pawns (in diagram 87, White aims for h4-h5 on the kingside, Black for ...b7-b5 on the queenside).",
+        "Pawn storms gain space and pry open files for the rooks.",
+        "These sharp positions call for energetic play; the initiative is extremely important.",
+        "Sacrificing a pawn or two to force the opponent onto the defensive is routine for experienced players.",
+        "Speed matters: the player who strikes first is usually well on the road to victory (diagram 88).",
+        "Further reading recommended by the author: The Art of Attack by Keres and Kotov."
+      ],
+      "diagrams": [
+        {
+          "num": 87,
+          "pdfPage": 138,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White will attack on the kingside while Black plays on the queenside.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "With the kings on opposite wings, each side throws its pawns at the enemy king. The book gives White's plan as h4-h5 to open kingside files and Black's as ...b7-b5 to open lines on the queenside; the pawns gain space and open files for the rooks.",
+          "hint": "Which wing is the enemy king on, and which of your pawns can advance there without exposing your own king?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Kings are castled on opposite sides. According to the book, how does White typically begin the attack here?",
+            "options": [
+              "With the h-pawn advance h4-h5 to open kingside files",
+              "With b2-b4 to gain queenside space",
+              "By trading queens to reach an endgame",
+              "By castling into safety on the other wing"
+            ],
+            "answer": 0,
+            "explanation": "In opposite-side castling positions both sides attack with pawns; the book names h4-h5 for White (and ...b7-b5 for Black) to open files against the enemy king."
+          }
+        },
+        {
+          "num": 88,
+          "pdfPage": 139,
+          "indexOnPage": 0,
+          "kings": { "w": "c1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The side that strikes first will be well on the way to winning.",
+          "kind": "puzzle",
+          "bookLine": "1.g6! hxg6 2.h5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black is ready to roll with ...b5-b4, opening queenside files against White's king. But White has the move and gets there first: the g-pawn is offered to tear open lines toward Black's king, and after ...hxg6 h5 keeps the files opening, so Black is forced into the role of defender.",
+          "hint": "Both sides are racing. Can you open lines against the black king before Black's queenside pawns arrive, even at the cost of a pawn?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "castling-on-the-same-side",
+      "title": "Castling on the Same Side",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [114, 115],
+      "summary": "When both kings sit on the same wing, pushing pawns there loosens your own king, so attacks are normally carried out with pieces. Before attacking, ask whether the position justifies it: a fluid or open center argues against wing play, while central control or a locked center can even permit a pawn storm in front of your own king.",
+      "keyPoints": [
+        "With both kings on the same side, advancing pawns on that wing weakens your own king (although such pawn attacks still occur now and then).",
+        "So the normal way to start a kingside attack in these positions is with pieces.",
+        "Before attacking, ask what justifies it.",
+        "Rule 1: if the center is wide open or unsettled, a wing attack has little chance of success; both sides should concentrate on the center (diagram 90).",
+        "Rule 2: if you control the center or the center is closed, a pawn storm may be possible, even when it means pushing the pawns directly in front of your own king (diagram 91).",
+        "Warning example: in diagram 89 White's g2-g4 harmed his own king more than Black's."
+      ],
+      "diagrams": [
+        {
+          "num": 89,
+          "pdfPage": 140,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White's g2-g4 hurt his own king more than it hurt Black's.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Both sides have castled kingside, so a pawn advance on that wing loosens the pusher's own king position. White's g-pawn push did more damage to his own king's shelter than to Black's position.",
+          "hint": "When both kings live on the same wing, whose king really suffers when the pawns in front of it advance?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Both kings are castled kingside. What did White's g2-g4 mainly accomplish, according to the book?",
+            "options": [
+              "It weakened White's own king more than Black's",
+              "It started a decisive attack on Black's king",
+              "It won control of the center",
+              "It prepared a safe queenside castle"
+            ],
+            "answer": 0,
+            "explanation": "With same-side castling, pawn pushes on that wing expose your own king; the caption says g2-g4 did more harm to White's king than to Black's."
+          }
+        },
+        {
+          "num": 90,
+          "pdfPage": 141,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Both players belong in the center here, not on the flanks.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The central pawns are still in contact and the center could open at any moment. In such a fluid center a wing attack has little chance, so both sides should focus their play on the center.",
+          "hint": "Is the center settled, or could it burst open at any moment? What does that mean for an attack on the wing?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "The center here is still in flux. Where does the book say both sides should be playing?",
+            "options": [
+              "On the kingside with a pawn storm",
+              "In the center",
+              "On the queenside with a minority attack",
+              "Nowhere in particular: they should simply wait"
+            ],
+            "answer": 1,
+            "explanation": "Rule 1: when the center is open or unsettled, wing attacks rarely succeed, so both sides should concentrate on the center."
+          }
+        },
+        {
+          "num": 91,
+          "pdfPage": 141,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "The center is locked, so the advance 1.g4 is quite acceptable.",
+          "kind": "illustration",
+          "bookLine": "1.g4",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "With the central pawn chains blocked, White can start a kingside pawn storm with g2-g4 even though those pawns shield his own king. A closed center is one of the conditions that justify such an advance.",
+          "hint": "Look at the central pawns: can the center open up quickly? If not, what does that allow on the wing?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is a pawn storm starting with g2-g4 acceptable here, even though it advances pawns in front of White's own king?",
+            "options": [
+              "Because White is ahead in material",
+              "Because Black's king has already lost its pawn cover",
+              "Because the center is closed",
+              "Because the kings are castled on opposite sides"
+            ],
+            "answer": 2,
+            "explanation": "Rule 2: with central control or a closed center, a pawn storm becomes possible even in front of your own king. Here the center is locked."
+          }
+        }
+      ]
+    },
+    {
+      "id": "classic-bishop-sacrifice",
+      "title": "Classic Bishop Sacrifice",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [116, 118],
+      "summary": "The classic Bxh7+ sacrifice, first recorded by Greco in 1619, drags the castled king out with the bishop sacrifice on h7, follows up with Ng5+ and brings the queen to h5 or g4. It is elementary but essential; whether it works depends on a checklist of attacking ingredients and on whether the defender can cover h7.",
+      "keyPoints": [
+        "First recorded in Greco's handbook (1619); it has been played thousands of times and is a basic weapon for every tournament player.",
+        "Basic pattern: Bxh7+ Kxh7, Ng5+ and the queen jumps to h5 (or g4) to hunt the exposed king.",
+        "Favorable factor 1: a white bishop on the b1-h7 diagonal ready to sacrifice itself on h7.",
+        "Favorable factor 2: a white knight on f3 that can leap to g5.",
+        "Favorable factor 3: the white queen on d1, ready to follow the knight to g4 or h5.",
+        "Favorable factor 4: the dark-squared bishop on c1 covering g5 so the knight can land there safely; it also makes h6 a poor flight square for the black king.",
+        "Favorable factor 5: a white pawn on e5 that keeps black defenders (and the king) away from f6.",
+        "If all these factors are present, the sacrifice has an excellent chance of working.",
+        "The sacrifice is dubious if Black has a knight that can safely reach f6 or f8 (diagram 93).",
+        "It is also dubious if Black's bishop or queen can get to the b1-h7 diagonal (diagram 94).",
+        "General rule: the sacrifice usually fails when the defender can protect h7.",
+        "Further reading recommended by the author: Vukovic's The Art of Attack in Chess."
+      ],
+      "diagrams": [
+        {
+          "num": 92,
+          "pdfPage": 142,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and enjoy the attack.",
+          "kind": "puzzle",
+          "bookLine": "1.Bxh7+! Kxh7 2.Ng5+ Kg8 3.Qh5 Re8 4.Qxf7+ Kh8 5.Qh5+ Kg8 6.Qh7+ Kf8 7.Qh8+ Ke7 8.Qxg7#",
+          "sidelines": [
+            "2...Kg6 runs into 3.h5+, which is decisive.",
+            "3...Qxg5 was Black's best try, but after 4.Bxg5 Black is hopelessly behind in material.",
+            "After 3.Qh5 Black can no longer avoid either mate or losing the queen."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Every ingredient of the classic sacrifice is present: bishop on the b1-h7 diagonal, knight on f3 ready for g5, queen on d1 ready for h5, the c1-bishop guarding g5, and the e5-pawn keeping Black's defenders off f6. Bxh7+ rips the king out of its shelter, Ng5+ and Qh5 follow, and Black cannot cope.",
+          "hint": "Count how many of your pieces can reach h7 and g5 within a couple of moves, and look at what is guarding Black's king.",
+          "conceptCheck": null
+        },
+        {
+          "num": 93,
+          "pdfPage": 143,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Here the sacrifice does not work.",
+          "kind": "illustration",
+          "bookLine": "1.Bxh7+? Kxh7 2.Ng5+ Kg8 3.Qh5 Nf6",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Bxh7+", "note": "Tempting but unsound: after Ng5+ and Qh5, Black's d7-knight comes to f6 and h7 is solidly defended (there is no white pawn on e5 to deny it f6)." }
+          ],
+          "source": null,
+          "explanation": "This position illustrates the first defensive resource: a black knight that can safely reach f6 (or f8). Once ...Nf6 covers h7, White's attack runs dry and the bishop is simply lost.",
+          "hint": "Before sacrificing on h7, ask which black pieces could rush back to defend that square.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Is the bishop sacrifice on h7 sound in this position?",
+            "options": [
+              "Yes, it leads to a forced mate",
+              "Yes, it wins Black's queen",
+              "No, because Black's knight can reach f6 and guard h7",
+              "No, because White's knight cannot reach g5"
+            ],
+            "answer": 2,
+            "explanation": "The book shows 1.Bxh7+? Kxh7 2.Ng5+ Kg8 3.Qh5 Nf6, after which h7 is well defended and White has given up a bishop for nothing."
+          }
+        },
+        {
+          "num": 94,
+          "pdfPage": 144,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Once again the sacrifice is bound to fail.",
+          "kind": "illustration",
+          "bookLine": "1.Bxh7+ Kxh7 2.Ng5+ Kg8 3.Qh5",
+          "sidelines": [
+            "3...Bf5 covers h7 and Black holds.",
+            "3...Qd3 also defends h7 along the b1-h7 diagonal."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Bxh7+", "note": "White gets nowhere: after 3.Qh5 Black defends h7 with either 3...Bf5 or 3...Qd3." }
+          ],
+          "source": null,
+          "explanation": "This shows the second defensive resource: Black's light-squared bishop or queen can reach the b1-h7 diagonal and protect h7. When the defender can guard h7, the classic sacrifice usually fails.",
+          "hint": "After the sacrifice, which black pieces could slide onto the diagonal leading to h7?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why does the classic bishop sacrifice fail here?",
+            "options": [
+              "Black's king can escape safely to h6",
+              "Black's bishop or queen can reach the b1-h7 diagonal to defend h7",
+              "Black can capture the knight on g5 with a pawn",
+              "White's queen cannot reach h5"
+            ],
+            "answer": 1,
+            "explanation": "After 1.Bxh7+ Kxh7 2.Ng5+ Kg8 3.Qh5, both 3...Bf5 and 3...Qd3 guard h7, so the attack fizzles."
+          }
+        }
+      ]
+    },
+    {
+      "id": "combination",
+      "title": "Combination",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [119, 120],
+      "summary": "A combination is a sacrifice tied to a forced sequence that exploits particular features of a position to reach a goal. Instead of hunting blindly, check whether the conditions that make combinations possible are present; if none are, don't waste time searching.",
+      "keyPoints": [
+        "Definition: a sacrifice combined with a forced sequence of moves that exploits specific peculiarities of the position in pursuit of a goal.",
+        "Knowing the definition doesn't make combinations easier to find; in real games they often go unnoticed, unlike in puzzle books that announce 'White to play and mate'.",
+        "A working knowledge of basic tactical themes and mating patterns is critically important.",
+        "The author's four laws: a combination can only exist if (1) the enemy king is vulnerable (lost pawn cover or stuck in the center),",
+        "(2) the enemy king is stalemated, i.e. has no moves,",
+        "(3) enemy pieces (not pawns) are undefended, or",
+        "(4) enemy pieces (not pawns) are inadequately defended.",
+        "Grandmaster Yuri Averbakh's rule: every combination is built on some kind of double attack.",
+        "If you see one or more of these factors, you have grounds to look for a combination; if none are present, don't search for something that has no right to exist.",
+        "For recommended books on combinations, see Combination Themes."
+      ],
+      "diagrams": [
+        {
+          "num": 95,
+          "pdfPage": 146,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White has two different ways to win.",
+          "kind": "puzzle",
+          "bookLine": "1.Bxf7+! Kxf7 2.Ng5+ Kg8 3.Qxg4",
+          "sidelines": [
+            "Second solution: 1.Nxe5! double-attacks the undefended g4-bishop and the weakly protected f7-pawn; 1...Bxd1?? allows 2.Bxf7#.",
+            "1.Nxe5 dxe5 2.Qxg4 leaves White a pawn up.",
+            "1.Nxe5 Be6 2.Bxe6 fxe6 3.Nf3 also leaves White a pawn up."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Two laws of combination are present: Black's g4-bishop is undefended (law 3) and Black's king is still in the center (law 1). 1.Bxf7+ wins a clean pawn because 2.Ng5+ creates a double attack on the king and the g4-bishop.",
+          "hint": "Look for a black piece with no defender and a king that hasn't castled. Can one forcing move create two threats at once?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "combination-themes",
+      "title": "Combination Themes",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [121, 121],
+      "summary": "The tactical themes in the following subsections underlie every combination and tactical operation. Knowing them thoroughly is essential, not optional.",
+      "keyPoints": [
+        "These themes form the basis of all combinative and tactical play; mastering them is imperative.",
+        "Themes covered: clearance sacrifice, decoy, deflection, double attack, fork, pins and skewers, windmill, x-rays and zwischenzug.",
+        "Many books help with in-depth tactical study; the author's favorites are Chess Tactics For Advanced Players by Averbakh, Chess Combinations as Fine Art by Golz and Keres, and Winning Chess Tactics by Seirawan and Silman."
+      ],
+      "diagrams": [],
+      "notes": "bookPages covers only the heading's own introduction (p.121); its subsections run through p.135."
+    },
+    {
+      "id": "clearance-sacrifice",
+      "title": "Clearance Sacrifice",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [121, 122],
+      "summary": "Sometimes a crushing move is impossible only because one of your own pieces is in the way. A clearance sacrifice gives up that blocking piece, ideally with gain of time, to open the square or line for the decisive blow.",
+      "keyPoints": [
+        "A powerful move may be blocked by one of your own pieces.",
+        "The cure is to sacrifice the obstructing piece to clear the way.",
+        "Do it with gain of time (for example with check) so the opponent has no chance to recover.",
+        "Whenever something looks impossible because your own piece is in the way, look for a clearance sacrifice."
+      ],
+      "diagrams": [
+        {
+          "num": 96,
+          "pdfPage": 147,
+          "indexOnPage": 0,
+          "kings": { "w": "h1", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A clearance sacrifice brings Black back down to earth.",
+          "kind": "puzzle",
+          "bookLine": "1.Rh7+! Kxh7 2.Qg7#",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Rg8+", "note": "Loses to 1...Rxg8." },
+            { "san": "Re7", "note": "1...Bxg3 leaves White just as lost." },
+            { "san": "Qg4", "note": "1...Qxg4 2.fxg4 Bxf5 loses for White, since the g7-rook is left unprotected." }
+          ],
+          "source": null,
+          "explanation": "White's queen is attacked and the f5-knight is hanging twice, yet Qg7 would be mate if White's own rook were not sitting on g7. Rh7+ clears g7 with check, so Black has no time to regroup, and the queen mates on g7.",
+          "hint": "Which mating move is blocked only by your own piece? Can you move that piece away with check?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "decoy",
+      "title": "Decoy",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [122, 124],
+      "summary": "A decoy sacrifice forces an enemy piece onto a square it would rather avoid. Sometimes that square is a tactical death trap; other times the decoy drags a key defender away from its duties and the defense collapses, which is typical when a piece is overworked.",
+      "keyPoints": [
+        "Decoy sacrifices force enemy pieces onto squares they would prefer not to occupy.",
+        "One type lures a piece onto a square where it meets its doom, e.g. a queen pulled into a knight fork (diagrams 97-98).",
+        "Another type pulls a key defender away from its job, causing the whole defense to fall apart.",
+        "Overworked defenders (one piece guarding several things at once) are prime targets for decoys (diagram 99)."
+      ],
+      "diagrams": [
+        {
+          "num": 97,
+          "pdfPage": 148,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move and ruin himself.",
+          "kind": "illustration",
+          "bookLine": "1...Qb5?? 2.Nc7+",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Qb5", "note": "2.Nc7+ forks the king and queen (and the a8-rook too), winning decisive material." }
+          ],
+          "source": null,
+          "explanation": "The b5-square is poison for Black's queen because the d5-knight can fork from c7. Black would never go there voluntarily; the next diagram shows how a decoy forces the queen onto that square anyway.",
+          "hint": "Find the square where the white knight would attack the king and queen at once if the queen stepped onto the wrong square.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "If Black's queen goes to b5, onto which square does White's knight jump to fork king, queen and rook?",
+            "squares": ["c7"],
+            "explanation": "From c7 the knight checks the e8-king and also hits the queen on b5 and the rook on a8."
+          }
+        },
+        {
+          "num": 98,
+          "pdfPage": 149,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and win.",
+          "kind": "puzzle",
+          "bookLine": "1.Bb5! Qxb5 2.Nc7+",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "1.Bb5 pins the queen to the king, so it must capture on b5: exactly the square where the knight fork lands. After Nc7+ the queen is lost and Black can resign. The bishop is a decoy that pulls the queen to its doom.",
+          "hint": "Black's queen has one fatal square. How can you force it to go there?",
+          "conceptCheck": null
+        },
+        {
+          "num": 99,
+          "pdfPage": 149,
+          "indexOnPage": 1,
+          "kings": { "w": "h1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's queen is guarding d6, d8 and g7.",
+          "kind": "puzzle",
+          "bookLine": "1.Rxd6! Qxd6 2.Qxg7#",
+          "sidelines": [
+            "1...Qe7 2.Rxd8+ Qxd8 3.Qxg7# is the same mate one move later."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's queen is overworked: it protects d6, d8 and the key g7-pawn. The rook offer on d6 drags the queen away from g7, and the queen (backed by the b2-bishop) mates there.",
+          "hint": "One black piece is doing three jobs. Give it a reason to abandon the most important one.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "deflection",
+      "title": "Deflection",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [124, 125],
+      "summary": "Often a single heroic piece holds the defense together. Deflection forces that key defender away from its post, and once it is chased off, the defender's position can fall apart completely.",
+      "keyPoints": [
+        "Defenses often hinge on one brave piece.",
+        "Deflection means forcing that critical defender away from its duties.",
+        "Removing that one piece can wreck the defender's whole game.",
+        "Identify the 'glue' piece first, e.g. a rook that guards both the back rank and the queen (diagram 100).",
+        "Persistence pays: the attacker may offer material again and again, at any price, until a defender is pulled off the vital square (diagram 101)."
+      ],
+      "diagrams": [
+        {
+          "num": 100,
+          "pdfPage": 150,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black is not as safe as he looks.",
+          "kind": "puzzle",
+          "bookLine": "1.Re8+! Rxe8 2.Qxd6",
+          "sidelines": [
+            "1...Kg7 2.Rxd8! wins by an x-ray."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The position looks drawish, but Black's d8-rook does two jobs: it guards the back rank and protects the queen. Re8+ deflects it from the queen's defense, and Qxd6 leaves White with a winning material advantage.",
+          "hint": "Which black piece holds everything together? Find a forcing way to pull it off one of its duties.",
+          "conceptCheck": null
+        },
+        {
+          "num": 101,
+          "pdfPage": 151,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "Adams-Torre, New Orleans 1920. White to move.",
+          "kind": "puzzle",
+          "bookLine": "1.Qg4! Qb5 2.Qc4!! Qd7 3.Qc7!! Qb5 4.a4! Qxa4 5.Re4! Qb5 6.Qxb7!",
+          "sidelines": [
+            "1.Qg4 attacks the queen and prepares 1...Qxg4?? 2.Rxe8+ Rxe8 3.Rxe8#.",
+            "2...Qxc4?? or 2...Rxc4?? fails to 3.Rxe8+ with mate to follow.",
+            "4...Rxc7?? 5.Rxe8+ leads to mate.",
+            "5.Re4 threatens 6.Qxc8 Rxc8 7.Rxa4, leaving White a rook up in the endgame.",
+            "After 6.Qxb7 Black resigned (1-0): 6...Rxe4 7.Qxc8+ (7.Qxb5 also wins) Qe8 8.Qxe8+ mates.",
+            "6...Qxb7 7.Rxe8+ Rxe8 8.Rxe8#."
+          ],
+          "wrongMoveNotes": [],
+          "source": "Adams-Torre, New Orleans 1920",
+          "explanation": "White's doubled rooks would mate with Rxe8+ if either Black's c8-rook or the queen stopped guarding e8. White keeps offering the queen on squares where taking it costs Black the e8-square, harassing the black queen until Qxb7 finally breaks the defense.",
+          "hint": "Your rooks are lined up against e8. Which two black pieces guard it, and how can you lure one of them away?",
+          "conceptCheck": null,
+          "uncertain": "Book prints '7.. Qe8' in the closing note; read as 7...Qe8."
+        }
+      ]
+    },
+    {
+      "id": "double-attack",
+      "title": "Double Attack",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [126, 127],
+      "summary": "A pure double attack uses two different attacking pieces to threaten two separate targets at the same moment, unlike a fork, where one piece does both jobs. It can come with check, often through a discovered attack, or as a quiet move.",
+      "keyPoints": [
+        "A pure double attack: two different attackers simultaneously threaten two different enemy pieces.",
+        "Contrast with a fork, where a single piece attacks two targets.",
+        "A double attack combined with check is especially forceful (diagram 102: a pawn advance uncovers a bishop check while the pawn hits the queen).",
+        "Double attacks need not involve check; a quiet move can create two threats at once (diagram 103: the king attacks a knight while unmasking a rook against a bishop)."
+      ],
+      "diagrams": [
+        {
+          "num": 102,
+          "pdfPage": 152,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to move and win Black's queen.",
+          "kind": "puzzle",
+          "bookLine": "1.c4+",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The c-pawn's advance opens the b2-bishop's diagonal, giving check to the g7-king, while the pawn itself attacks the queen on b5. Black must answer the check and loses the queen.",
+          "hint": "One pawn move can do two jobs: unmask a long-range piece and attack something valuable.",
+          "conceptCheck": null
+        },
+        {
+          "num": 103,
+          "pdfPage": 152,
+          "indexOnPage": 1,
+          "kings": { "w": "e2", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White's king and rook do the damage.",
+          "kind": "puzzle",
+          "bookLine": "1.Kd3!",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A quiet but powerful double threat: the king steps up to attack the c4-knight and, by leaving the e-file, lets the e1-rook hit the e8-bishop. Black cannot save both and loses a piece.",
+          "hint": "Your king is blocking one of your own lines. Where can it go to make a threat of its own at the same time?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "fork",
+      "title": "Fork",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [127, 128],
+      "summary": "A fork is a single piece attacking two or more enemy units at once. Knights are famous for it, but practically any piece, pawns included, can fork.",
+      "keyPoints": [
+        "A fork happens when one piece attacks two or more enemy units at the same time.",
+        "Beginners often think only knights fork, but virtually any piece, including pawns, can do it.",
+        "The 'family fork': a knight hitting king, queen and both rooks at once (diagram 104).",
+        "Forks can exist for both sides in the same position, e.g. a pawn fork and a bishop fork side by side (diagram 105)."
+      ],
+      "diagrams": [
+        {
+          "num": 104,
+          "pdfPage": 153,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "The family fork.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Everyone's favorite fork: White's knight on c7 attacks the black king, the queen on a8 and both rooks on a6 and e6 simultaneously.",
+          "hint": "Trace every square the c7-knight touches.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "How many black pieces is the c7-knight attacking at once?",
+            "options": [
+              "Two: the king and queen",
+              "Three: the king, queen and one rook",
+              "Four: the king, queen and both rooks",
+              "Five: every black piece"
+            ],
+            "answer": 2,
+            "explanation": "The knight hits e8 (king), a8 (queen), a6 and e6 (both rooks): the classic family fork."
+          }
+        },
+        {
+          "num": 105,
+          "pdfPage": 154,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Two forks at once.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's b-pawn forks a rook on a5 and a knight on c5, while Black's e6-bishop forks White's rook on a2 and knight on h3. Pawns and bishops can fork just like knights.",
+          "hint": "Look for one pawn and one bishop that each attack two enemy pieces.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the White pawn that is forking a black rook and a black knight.",
+            "squares": ["b4"],
+            "explanation": "The b4-pawn attacks both a5 (rook) and c5 (knight)."
+          },
+          "uncertain": "Side to move is not given; both sides have a fork, so 'w' is a guess."
+        }
+      ]
+    },
+    {
+      "id": "pins-and-skewers",
+      "title": "Pins and Skewers",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [128, 131],
+      "summary": "Pins and skewers attack two enemy pieces lined up on a file, rank or diagonal: one directly and one behind it. In a pin the less valuable piece is in front and can't move without exposing something bigger; in a skewer the more valuable piece is in front and must move, giving up the piece behind.",
+      "keyPoints": [
+        "Both tactics attack two pieces on the same diagonal, file or rank: one directly and one x-rayed behind it.",
+        "The result is a material gain, or at least a front piece that can't move without losing something more valuable.",
+        "Pin: the less valuable piece is the one attacked first (in front).",
+        "A pin against a lesser piece (e.g. a knight pinned to a rook) usually doesn't win material but can be a real nuisance (diagram 106).",
+        "A pin against the king is far stronger: the pinned piece may not legally move, so a pinned queen can simply be lost (diagram 107).",
+        "Bishops are the most common pinning pieces, but queens and rooks pin too (diagram 108).",
+        "Skewer: like a pin, except the more valuable piece is attacked first; when it moves away, the piece behind falls (diagram 109)."
+      ],
+      "diagrams": [
+        {
+          "num": 106,
+          "pdfPage": 155,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "An everyday pin.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's g4-bishop pins the f3-knight against the d1-rook: if the knight moves, ...Bxd1 wins the rook. A pin like this rarely wins material outright, but it can be quite annoying.",
+          "hint": "Follow the g4-bishop's diagonal toward White's back rank.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the White piece that is pinned by Black's g4-bishop.",
+            "squares": ["f3"],
+            "explanation": "The f3-knight cannot move without exposing the d1-rook to ...Bxd1."
+          }
+        },
+        {
+          "num": 107,
+          "pdfPage": 155,
+          "indexOnPage": 1,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "A devastating pin.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's queen on c6 is pinned to its king by the b5-bishop. Since a player may not expose his own king, the queen cannot run away and is lost.",
+          "hint": "What stands behind Black's queen on the bishop's diagonal?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is Black's queen lost in this position?",
+            "options": [
+              "It is trapped by White's pawns",
+              "It is pinned to its own king by the b5-bishop, so it may not move off the diagonal",
+              "White threatens mate on f7",
+              "It is skewered in front of the a8-rook"
+            ],
+            "answer": 1,
+            "explanation": "A pin against the king is absolute: moving the queen off the line would leave the king in check, which is illegal, so the queen falls."
+          }
+        },
+        {
+          "num": 108,
+          "pdfPage": 156,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g7" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Pin it, then win it.",
+          "kind": "illustration",
+          "bookLine": "1...dxe4 2.Rxd8",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "dxe4", "note": "The d5-pawn is pinned by White's rook to Black's d8-rook, so taking the bishop loses the rook to Rxd8." }
+          ],
+          "source": null,
+          "explanation": "Black would love to capture the e4-bishop with the d-pawn, but White's rook on the d-file pins that pawn to the d8-rook. Even with the move, Black cannot avoid losing the d5-pawn. Rooks (and queens) pin too, not just bishops.",
+          "hint": "Look down the d-file: what lies behind Black's d-pawn?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black to move would like to play ...dxe4. What does the book say?",
+            "options": [
+              "...dxe4 wins a clean piece",
+              "The d-pawn is pinned to the d8-rook, so ...dxe4 loses to Rxd8 and Black will lose the pawn anyway",
+              "Black can easily keep the d5-pawn",
+              "White's rook is the pinned piece"
+            ],
+            "answer": 1,
+            "explanation": "White's rook pins the d5-pawn against the d8-rook; capturing on e4 drops the rook, and Black cannot avoid losing the pawn."
+          },
+          "uncertain": "The text says the pinning rook is on d1, but the diagram shows the white rook on d2 (rank 1 is empty). Either way it is the white d-file rook."
+        },
+        {
+          "num": 109,
+          "pdfPage": 156,
+          "indexOnPage": 1,
+          "kings": { "w": "g2", "b": "g7" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's rook and bishop are skewered.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's g5-bishop attacks the f6-rook, and behind it on the same diagonal sits the d8-bishop. If the rook steps away, Bxd8 wins the bishop, so Black must allow Bxf6 and lose the exchange.",
+          "hint": "Follow the g5-bishop's diagonal past the rook. What is waiting behind it?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "White's g5-bishop attacks Black's f6-rook. What happens if the rook moves to safety?",
+            "options": [
+              "White plays Bxd8 and wins the bishop behind it",
+              "White's bishop becomes trapped",
+              "Nothing: Black is perfectly fine",
+              "Black wins White's d4-pawn for free"
+            ],
+            "answer": 0,
+            "explanation": "This is a skewer: the more valuable rook is in front, the bishop behind. Moving the rook drops the d8-bishop, so Black must give up the exchange."
+          }
+        }
+      ]
+    },
+    {
+      "id": "windmill",
+      "title": "Windmill",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [131, 131],
+      "summary": "The windmill (the author's favorite tactic) alternates discovered checks with ordinary checks, so the attacker can gobble up enemy material while the defender is powerless to respond.",
+      "keyPoints": [
+        "The windmill is a chain of discovered checks, then ordinary checks, then more discovered checks.",
+        "Because every move is check, the defender gets no time to resist and the attacker can capture piece after piece.",
+        "It can transform a big material deficit into a decisive advantage (diagram 110: from two pieces down to a rook and a pawn up).",
+        "In the example, a rook check on b7 drives the king onto a bishop's diagonal, and each rook move along the b-file then uncovers check while grabbing material."
+      ],
+      "diagrams": [
+        {
+          "num": 110,
+          "pdfPage": 157,
+          "indexOnPage": 0,
+          "kings": { "w": "h2", "b": "b8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White feasts on Black's army.",
+          "kind": "puzzle",
+          "bookLine": "1.Rb7+ Ka8 2.Rxb4+ Ka7 3.Rb7+ Ka8 4.Rxb3+ Ka7 5.Rb7+ Ka8 6.Rxb2+ Ka7 7.Rb7+ Ka8 8.Rb1+ Ka7 9.Rxa1",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is two pieces down. Rb7+ forces the king to a8, onto the d5-bishop's diagonal; each time the rook leaves b7 along the b-file it gives discovered check and captures something (b4, b3, b2), then returns to b7 with check. Finally Rb1+ and Rxa1 leave White a rook and a pawn ahead.",
+          "hint": "Your bishop is aimed at a8. How can your rook keep pushing the king onto that diagonal and then step away?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "x-rays",
+      "title": "X-Rays",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [132, 133],
+      "summary": "An x-ray is a tactical illusion: pieces that seem adequately defended really aren't, because the support runs through another piece or can be knocked away. Remove the supporting piece and the front piece falls, or capture through a piece that appears to be guarding something.",
+      "keyPoints": [
+        "X-rays rely on smoke and mirrors: they target pieces that look adequately defended but aren't.",
+        "Knock away the supporting piece (the 'feet' under the front piece) and the front piece collapses (diagram 111: the d8-rook supports the d5-rook).",
+        "Queens and rooks are the usual x-ray pieces, but other pieces such as bishops can create x-rays too (diagram 112).",
+        "Defenders who calculate only the obvious lines often overlook an x-ray capture through an intervening piece."
+      ],
+      "diagrams": [
+        {
+          "num": 111,
+          "pdfPage": 158,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's weak back rank allows an especially vicious x-ray.",
+          "kind": "puzzle",
+          "bookLine": "1.Qxd8+! Qxd8 2.Rxd5 Qf8 3.Rd8",
+          "sidelines": [
+            "1...Rxd8 is even worse: 2.Rxd8+ Qxd8 3.Rxd8#.",
+            "After 3.Rd8 White ends up a whole rook ahead and wins easily."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Rxd5", "note": "1.Rxd5 Rxd5 2.Rxd5 Qxd5 leaves Black in command." }
+          ],
+          "source": null,
+          "explanation": "Black is a pawn up and threatens ...Rxd2. The d5-rook seems safe, but its only support is the d8-rook. Qxd8+ knocks that support away, and the d5-rook is left hanging; Black's weak back rank makes the follow-up decisive.",
+          "hint": "One black rook is held up only by the other. What happens if the supporting rook suddenly disappears?",
+          "conceptCheck": null
+        },
+        {
+          "num": 112,
+          "pdfPage": 159,
+          "indexOnPage": 0,
+          "kings": { "w": "g3", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "The f3-bishop x-rays through to the b7-pawn.",
+          "kind": "puzzle",
+          "bookLine": "1.Nxb7!",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Bxd5", "note": "1...Nxd5 2.c4 Nb6 (or 2.Nxb7 Nxc3) gets White nowhere; this is the line Black had counted on." }
+          ],
+          "source": null,
+          "explanation": "Black expected only the bishop trade on d5, which leads nowhere. But the f3-bishop stands behind Black's d5-bishop on the long diagonal and so x-rays the b7-pawn, which lets the knight capture on b7.",
+          "hint": "Look along the long light-squared diagonal: which pieces really protect what?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "zwischenzug",
+      "title": "Zwischenzug",
+      "part": "middlegame",
+      "parent": "combination-themes",
+      "bookPages": [133, 135],
+      "summary": "A zwischenzug (German for 'in-between move') is an unexpected move inserted in the middle of an expected sequence, often instead of an obvious recapture. Hunting for them can rescue games that are slipping away, and respecting them forces accurate play: never take the opponent's 'forced' reply for granted.",
+      "keyPoints": [
+        "Zwischenzug: an unexpected move tossed into the middle of an anticipated sequence of moves.",
+        "Reason 1 (tongue in cheek): using such an impressive foreign word makes you sound sophisticated.",
+        "Reason 2: looking for moves that interrupt a normal sequence lets you save or steal games that seemed to be going badly (diagram 113).",
+        "Reason 3: the possibility of a zwischenzug forces the opponent to play accurately; taking his replies for granted sets you up for a hidden knockout (diagram 114).",
+        "Practical lesson: don't assume an immediate recapture; check whether the opponent has an in-between check or bigger threat first."
+      ],
+      "diagrams": [
+        {
+          "num": 113,
+          "pdfPage": 160,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black throws away a winning position.",
+          "kind": "illustration",
+          "bookLine": "1...Nxh5?? 2.Qe8+! Kh7 3.Qxh5+ Kg8 4.Qe8+",
+          "sidelines": [
+            "The straightforward 1...b3 would win quite easily."
+          ],
+          "wrongMoveNotes": [
+            { "san": "Nxh5", "note": "Black assumed White must recapture at once, but the in-between check 2.Qe8+! comes first and White draws by perpetual check." }
+          ],
+          "source": null,
+          "explanation": "White is a pawn down and can't stop Black's passed b-pawn. Black tries to simplify by taking the h5-knight, taking the recapture for granted. White instead inserts Qe8+, picks up the knight with check, and draws by perpetual check.",
+          "hint": "Before capturing, ask whether your opponent must really recapture right away, or whether a check comes first.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What was Black's mistake in playing 1...Nxh5?",
+            "options": [
+              "It let White's knight escape",
+              "Black took the recapture for granted and overlooked an in-between queen check that forces perpetual check",
+              "It gave away the passed b-pawn",
+              "It walked the queen into a knight fork"
+            ],
+            "answer": 1,
+            "explanation": "After 1...Nxh5?? White plays the zwischenzug 2.Qe8+! before recapturing, and after 2...Kh7 3.Qxh5+ Kg8 4.Qe8+ the game is drawn by perpetual check. The simple 1...b3 would have won."
+          }
+        },
+        {
+          "num": 114,
+          "pdfPage": 161,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black has missed a zwischenzug.",
+          "kind": "puzzle",
+          "bookLine": "1.Qxb7!",
+          "sidelines": [
+            "1.gxf3 Qd7 was what Black expected: recapture, then guard b7.",
+            "1...Nbd7 2.gxf3 nets White at least a pawn and leaves him firmly in control."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black, temporarily a piece up, has just taken the f3-knight with his bishop, expecting the 'forced' gxf3 followed by ...Qd7 to protect b7. Instead of recapturing, White first grabs b7, attacking both the a8-rook and the f3-bishop, winning at least a pawn and taking control.",
+          "hint": "Your piece has just been captured. Is there something even better to do before taking back?",
+          "conceptCheck": null
+        }
+      ]
+    }
+  ]
+}

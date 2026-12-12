@@ -1,0 +1,975 @@
+{
+  "chunk": "G",
+  "pdfPages": [232, 260],
+  "sections": [
+    {
+      "id": "minor-pieces",
+      "title": "Minor Pieces",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [206, 207],
+      "summary": "Being able to move bishops and knights is not the same as handling them well. You need to know which pawn structures suit a bishop, what special strengths a knight has, and what to aim for or steer clear of. Mastering this gives many wins and saves many painful losses.",
+      "keyPoints": [
+        "Knowing how the minor pieces move is not enough; you must understand which pawn structures favor bishops, which advantages knights have, and what to strive for or avoid.",
+        "Knights are short-range pieces: they reach their best squares only slowly, so be willing to spend several moves maneuvering them there.",
+        "A knight that blocks one of your own pieces (e.g. a d2-knight shutting in the c1-bishop) should be rerouted; in Ruy Lopez-type structures the classic route is Nd2-f1-g3, where it guards e4 and eyes f5.",
+        "A good grasp of minor-piece play wins many games and helps avoid many bad defeats.",
+        "For deeper study the author recommends Pachman's Complete Chess Strategy, Silman's How to Reassess Your Chess, Euwe's The Middle Game (books one and two), Agur's Bobby Fischer: His Approach to Chess, and Soltis' Pawn Structure Chess."
+      ],
+      "diagrams": [
+        {
+          "num": 197,
+          "pdfPage": 232,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Where should White's knight on d2 eventually go?",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The d2-knight is passive and also blocks the c1-bishop. The book recommends the slow regrouping Nd2-f1-g3: on g3 the knight defends the e4-pawn and looks at f5. Since knights move short distances, it is worth spending the tempi to bring them to their best squares.",
+          "hint": "This knight is in a teammate's way. Which kingside square would let it guard e4 and eye f5?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square the d2-knight should ultimately head for (via f1).",
+            "squares": ["g3"],
+            "explanation": "Via f1 the knight reaches g3, unblocking the c1-bishop, defending e4 and eyeing the f5-square."
+          }
+        }
+      ]
+    },
+    {
+      "id": "battle-of-the-minor-pieces",
+      "title": "Battle of the Minor Pieces",
+      "part": "middlegame",
+      "parent": "minor-pieces",
+      "bookPages": [208, 210],
+      "summary": "The struggle between bishops and knights is among the most subtle and important in chess. Stronger players routinely end up with the better minor piece, so you should try to create a superior minor piece from the opening onward, and only trade bishop for knight when the resulting position suits knights.",
+      "keyPoints": [
+        "The bishop-versus-knight battle is subtle and highly important; a stronger player usually ends up with the better minor piece against a weaker one, and the roles reverse when he faces someone stronger (a merciless 'food chain').",
+        "Only a deep understanding of what each piece needs lets you hold your own in this fight.",
+        "Try to create a superior minor piece right from the opening; if that fails, keep looking for the chance in the middlegame, since it often decides the endgame.",
+        "Before trading a bishop for a knight (e.g. Bc1-g5xf6), make sure the resulting position favors knights: closed, with support points for your knights.",
+        "If the position after such a trade would be wide open and lack advanced support points, avoid the exchange at all costs and aim to keep bishops instead.",
+        "In an open position where bishops are strong, giving up a bishop for a knight is a serious misjudgment.",
+        "Trading bishop for knight is logical when it leaves your knight on a dominant post facing a weaker enemy bishop."
+      ],
+      "diagrams": [
+        {
+          "num": 198,
+          "pdfPage": 234,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's knight is the boss here.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's knight stands on e4, a central post no Black pawn can attack, while Black's f8-bishop is hemmed in by its own pawns on dark squares. This is the kind of minor-piece mismatch the section teaches you to aim for.",
+          "hint": "Compare the two minor pieces: which one has a secure post, and which one is walled in by its own pawns?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which minor piece is clearly superior in this position?",
+            "options": [
+              "White's knight on e4",
+              "Black's bishop on f8",
+              "They are roughly equal",
+              "Neither matters because the position is open"
+            ],
+            "answer": 0,
+            "explanation": "The book's caption says the White knight rules: it is firmly posted on e4, while Black's bishop has little scope."
+          }
+        },
+        {
+          "num": 199,
+          "pdfPage": 235,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "An excellent position for bishops.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Bxf6", "note": "Giving up the b2-bishop for the f6-knight would be crazy: the position is open and the bishops are very strong." }
+          ],
+          "source": null,
+          "explanation": "The position is open, so long-range bishops are at their best. White should keep the b2-bishop rather than trade it for Black's f6-knight.",
+          "hint": "Is the position open or closed, and which minor piece likes that kind of position?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Should White trade the b2-bishop for Black's f6-knight?",
+            "options": [
+              "Yes, knights are always better in the middlegame",
+              "No, the position is open and the bishops are very strong, so keep them",
+              "Yes, because it wins material",
+              "It makes no difference"
+            ],
+            "answer": 1,
+            "explanation": "In an open position the bishops dominate; the book calls trading the b2-bishop for the knight insane."
+          }
+        },
+        {
+          "num": 200,
+          "pdfPage": 235,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "An excellent position for knights.",
+          "kind": "puzzle",
+          "bookLine": "1.Bxf6! Bxf6 2.Nd5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Unlike diagram 199, here giving up the bishop for the knight makes sense. After the recapture with the bishop, White's knight lands on d5, and that knight is far stronger than Black's remaining bishop.",
+          "hint": "Which exchange would leave you with a knight on a dominant central square against a weaker enemy piece?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "laws-of-bishops",
+      "title": "Laws of Bishops",
+      "part": "middlegame",
+      "parent": "minor-pieces",
+      "bookPages": [211, 214],
+      "summary": "Bishops come in three basic types: good, bad and active. They are long-range pieces that thrive in open positions and are excellent at stopping passed pawns from afar. If you are stuck with a bad bishop, you can trade it, make it good by moving your central pawns, or make it active by bringing it outside the pawn chain.",
+      "keyPoints": [
+        "GOOD bishop: its central pawns are not on its color, so they don't obstruct it.",
+        "BAD bishop: its central pawns stand on its color and block it.",
+        "ACTIVE bishop: can be good or bad; it is called active simply because it performs an active role.",
+        "Bishops are long-range pieces that love wide-open positions free of central pawns.",
+        "In the endgame bishops are excellent at stopping enemy passed pawns, often from the other side of the board.",
+        "With a bad bishop, do one of three things: (1) trade it for an enemy bishop or knight;",
+        "(2) make it good by moving your central pawns off the bishop's color;",
+        "(3) make it active by getting it outside the pawn chain.",
+        "Many games have been won by turning a powerless bad bishop into a very active one."
+      ],
+      "diagrams": [
+        {
+          "num": 201,
+          "pdfPage": 237,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's bishop on d3 is a good bishop.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's central pawns on d4 and e5 stand on dark squares, so they do not get in the way of the light-squared bishop on d3. That is the definition of a good bishop.",
+          "hint": "Look at the color of the squares White's central pawns occupy.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What makes White's d3-bishop a 'good' bishop?",
+            "options": [
+              "White's central pawns are on dark squares, so they don't block it",
+              "It is protected by the queen",
+              "It can be exchanged for a knight",
+              "White's central pawns are on light squares"
+            ],
+            "answer": 0,
+            "explanation": "A bishop is good when its own central pawns are not on its color; d4 and e5 are dark squares, leaving the light-squared bishop free."
+          }
+        },
+        {
+          "num": 202,
+          "pdfPage": 237,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's bishop on g2 is bad and practically useless.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's central pawns (c4, d3, e4) all sit on light squares, the same color as the g2-bishop, so they block it and leave it with no scope.",
+          "hint": "Which color are White's central pawns on, and which color does the g2-bishop travel on?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why is White's g2-bishop bad?",
+            "options": [
+              "Its own central pawns stand on its color and wall it in",
+              "It is pinned to the king",
+              "Black's pawns are on light squares",
+              "It is on the edge of the board"
+            ],
+            "answer": 0,
+            "explanation": "A bishop is bad when its central pawns share its color; here c4, d3 and e4 are all light squares."
+          }
+        },
+        {
+          "num": 203,
+          "pdfPage": 238,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "A bishop that is bad but still active.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Several of White's pawns (b3, c4, d3) stand on light squares, so the d5-bishop is technically bad. But it has been placed in front of those pawns on a strong central square, so it still performs an active function.",
+          "hint": "Ask two separate questions: where are the bishop's own pawns, and where is the bishop itself?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "How can White's d5-bishop be both 'bad' and 'active'?",
+            "options": [
+              "Its own pawns are on its color, but it sits outside them doing useful work",
+              "It is bad because it is attacked and active because it is defended",
+              "'Active' just means it can be traded off",
+              "It is actually a good bishop with no activity"
+            ],
+            "answer": 0,
+            "explanation": "Good/bad describes where the bishop's pawns are; active describes whether the bishop itself has a useful role. A bad bishop outside its pawn chain can be active."
+          }
+        },
+        {
+          "num": 204,
+          "pdfPage": 238,
+          "indexOnPage": 1,
+          "kings": { "w": "b4", "b": "f7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The bishop stops every enemy pawn from long range.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Bishops are superb at halting passed pawns from far away. From b7, the bishop's long diagonal runs through f3, g2 and h1, the very squares Black's f-, g- and h-pawns need to pass.",
+          "hint": "Trace the bishop's long diagonal and compare it with the squares the Black pawns must cross.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "How does White's bishop deal with Black's three passed pawns?",
+            "options": [
+              "It controls the squares in front of them along one long diagonal, from a distance",
+              "It must blockade each pawn one at a time",
+              "It cannot; Black will promote",
+              "By sacrificing itself for one of the pawns"
+            ],
+            "answer": 0,
+            "explanation": "The book's point is that a bishop can stop enemy passers from the other side of the board; here one diagonal covers all three pawns' paths."
+          }
+        },
+        {
+          "num": 205,
+          "pdfPage": 239,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black trades off his bad bishop.",
+          "kind": "puzzle",
+          "bookLine": "1...Ba5!",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black's c7-bishop is bad because Black's central pawns on d4 and e5 sit on dark squares. With ...Ba5 Black offers to swap it for White's good dark-squared bishop on d2.",
+          "hint": "Your bishop is hemmed in by your own pawns. Can you exchange it for a better enemy piece?",
+          "conceptCheck": null
+        },
+        {
+          "num": 206,
+          "pdfPage": 239,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A bad bishop is turned into a good one.",
+          "kind": "puzzle",
+          "bookLine": "1.e5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's d3-bishop is hampered by central pawns on light squares. Pushing the e-pawn onto a dark square frees the b1-h7 diagonal and makes the bishop an excellent piece.",
+          "hint": "Can you move one of your central pawns off the bishop's color?",
+          "conceptCheck": null
+        },
+        {
+          "num": 207,
+          "pdfPage": 240,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Bringing the bishop outside the pawn chain.",
+          "kind": "puzzle",
+          "bookLine": "1.Bc1!",
+          "sidelines": [
+            "The idea continues with 2.Ba3, placing the bishop on an active diagonal outside the pawn chain."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's e3-bishop is clearly bad, boxed in by its own pawns on dark squares. The plan Bc1 followed by Ba3 reroutes it to the far side of the pawn chain, where it becomes extremely active.",
+          "hint": "Your bishop is stuck behind its own pawns. Is there a route around to the other side of the chain?",
+          "conceptCheck": null
+        }
+      ],
+      "notes": "Diagram 207: the book gives '1.Bc1! followed by 2.Ba3' without a Black move in between, so only 1.Bc1! is recorded as bookLine."
+    },
+    {
+      "id": "laws-of-knights",
+      "title": "Laws of Knights",
+      "part": "middlegame",
+      "parent": "minor-pieces",
+      "bookPages": [215, 217],
+      "summary": "Knights are the only pieces that jump, which makes them strong in closed positions but vulnerable to bishops when there are no support points and the diagonals are open. To make knights effective, give them advanced support points, closed positions, blockading duties, and endings with pawns on just one wing.",
+      "keyPoints": [
+        "Knights can jump over other units, making them very effective in closed positions but vulnerable to bishops when support points are absent and diagonals are wide open.",
+        "Steinitz held that the best way to beat knights is to deprive them of all advanced support points.",
+        "Law 1: knights need advanced support points to compete with bishops. A sixth-rank support point is ideal; a knight on the fifth is usually better than a bishop; a fourth-rank knight is very strong; it gets weaker the further it is pushed back.",
+        "The first and second ranks are poor homes for a knight and should only serve as a path to better squares.",
+        "Law 2: knights tend to beat bishops in closed positions; a wall of pawns shuts a bishop down, but a knight simply jumps over it.",
+        "Law 3: knights are the best blockaders of passed pawns; they stop the passer and still stay active because they can hop over other units.",
+        "Law 4: knights are usually better than bishops in endings with pawns on only one side of the board; the bishop's long range counts for little there, while the knight's ability to reach both colors becomes very valuable.",
+        "A bishop is permanently stuck on one color complex, so enemy units on the other color are immune to it."
+      ],
+      "diagrams": [
+        {
+          "num": 208,
+          "pdfPage": 241,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "From its sixth-rank post the knight dominates the game.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's knight on e6 occupies an ideal advanced support point, protected by the d5-pawn. Black has no pawn that can chase it away, so it dominates the position.",
+          "hint": "Which rank does the book call the ideal home for a knight?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square of White's dominant knight outpost.",
+            "squares": ["e6"],
+            "explanation": "e6 is a sixth-rank support point, which the book describes as ideal for a knight."
+          }
+        },
+        {
+          "num": 209,
+          "pdfPage": 242,
+          "indexOnPage": 0,
+          "kings": { "w": "h3", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "In closed positions, the agile knight reigns.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Later the knight may continue Ne4-g5-e6."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The position is blocked, which suits the flexible knight. The book's plan is Nd3-f2-e4: from e4 the knight attacks the d6-pawn, blockades Black's passed e-pawn, supports White's kingside majority, and may later jump to e6 via g5.",
+          "hint": "Find a central square directly in front of Black's passed pawn from which the knight would also hit a weak pawn.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square the book wants White's knight to reach via f2.",
+            "squares": ["e4"],
+            "explanation": "On e4 the knight eyes d6, blockades the e5-passer, supports the kingside pawns and can head to e6 via g5."
+          }
+        },
+        {
+          "num": 210,
+          "pdfPage": 242,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Both sides are blockading a passed pawn.",
+          "kind": "illustration",
+          "bookLine": "1.Bc2 Qf4",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's b3-bishop blocks Black's passed b-pawn but has almost no scope. Black's d6-knight blockades White's passed d-pawn and also attacks the pawns on e4 and c4. If White defends e4 with 1.Bc2, Black's queen invades with 1...Qf4 and causes real trouble.",
+          "hint": "A good blockader stops the pawn and stays useful. Which side's blockader does both?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which blockading piece is doing the better job?",
+            "options": [
+              "Black's knight on d6: it stops the d-pawn and also attacks c4 and e4",
+              "White's bishop on b3: it has more scope",
+              "Both are equally effective",
+              "Neither piece is actually blockading"
+            ],
+            "answer": 0,
+            "explanation": "The book contrasts the passive b3-bishop with the d6-knight, which blockades while staying active against White's pawns."
+          }
+        },
+        {
+          "num": 211,
+          "pdfPage": 243,
+          "indexOnPage": 0,
+          "kings": { "w": "d3", "b": "g7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "The knight is far stronger than the bishop.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "Nd5-c7-b5 or Nd5-c7-e6, followed by capturing on d4, wins Black's d-pawn."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "All of White's units stand on light squares, out of reach of Black's dark-squared bishop, while the knight can attack squares of either color. Black's pawns are therefore targets: the knight can go via c7 to b5 or e6 and then take on d4.",
+          "hint": "A bishop sees only one color. Which color are White's units on, and which Black pawn can the knight reach?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black pawn the knight can win by maneuvering via c7.",
+            "squares": ["d4"],
+            "explanation": "The book gives Nd5-c7-b5 (or e6) and then Nxd4, picking up the d4-pawn."
+          }
+        }
+      ]
+    },
+    {
+      "id": "two-bishops",
+      "title": "Two Bishops",
+      "part": "middlegame",
+      "parent": "minor-pieces",
+      "bookPages": [218, 218],
+      "summary": "A single bishop's big flaw is that it is confined to one color, so enemy units can hide on the other. Two bishops cover both colors, leaving nothing safe. So break up the opponent's bishop pair when you can, and avoid exchanges that break up your own.",
+      "keyPoints": [
+        "A lone bishop is stuck on one color for the whole game, so enemy units can sit safely on squares of the other color.",
+        "With two bishops both colors are covered and nothing on the board is safe from them.",
+        "If your opponent owns the two bishops, a good rule is to trade one of them off (for a bishop or a knight), leaving him with a single, manageable bishop.",
+        "If you own the two bishops, do your best to avoid such an exchange."
+      ],
+      "diagrams": [
+        {
+          "num": 212,
+          "pdfPage": 244,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black has a pair of strong bishops.",
+          "kind": "puzzle",
+          "bookLine": "1.Be4!",
+          "sidelines": [
+            "If it were Black's move, 1...f5 would prevent the exchange and keep both bishops."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "When the opponent holds the bishop pair, trade one of the bishops. 1.Be4! offers to swap off Black's b7-bishop, leaving Black with only one bishop. Conversely, Black to move would avoid this with ...f5.",
+          "hint": "The opponent's bishops work as a team across both colors. How can you split them up?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "two-knights",
+      "title": "Two Knights",
+      "part": "middlegame",
+      "parent": "minor-pieces",
+      "bookPages": [219, 219],
+      "summary": "Two knights cooperate poorly: they neither complement each other's powers nor cover each other's weaknesses, as shown by the fact that two knights cannot force mate against a lone king. Even knights on decent-looking posts can be chased away by pawns. Apart from the bishop pair, the best minor-piece duo is bishop plus knight.",
+      "keyPoints": [
+        "Two knights work together poorly: they don't complement each other's powers (as two bishops do) or compensate for each other's weaknesses.",
+        "King and two bishops versus a lone king is an easy mate, while king and two knights versus a lone king is only a draw, which shows how weak their partnership is.",
+        "Knights on fourth-rank posts in a not-too-open center can look good, but if enemy pawns can drive them away the posts are an illusion.",
+        "Apart from the ideal two bishops, a bishop and knight make a much better pair: one covers long distances, the other jumps over units and can control squares of both colors."
+      ],
+      "diagrams": [
+        {
+          "num": 213,
+          "pdfPage": 245,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "h8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Two knights that can be pushed around.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "...a7-a6 followed by ...b6-b5 drives away the c4-knight.",
+            "...f6-f5 drives away the e4-knight."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "At first sight White's knights look fine: the center isn't wide open and both have fourth-rank posts. But neither post is secure; Black can kick the c4-knight with ...a6 and ...b5 and the e4-knight with ...f5.",
+          "hint": "Check whether Black's pawns can attack the squares the knights are sitting on.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Why are White's knights weaker than they appear?",
+            "options": [
+              "Their fourth-rank posts aren't secure: Black's pawns can drive them away",
+              "They are both pinned",
+              "They are stuck on the edge of the board",
+              "Black's queen is attacking both of them"
+            ],
+            "answer": 0,
+            "explanation": "The book shows ...a6/...b5 chasing the c4-knight and ...f5 chasing the e4-knight, so the posts are not true support points."
+          }
+        }
+      ],
+      "notes": "The book prints 'a long King' where 'a lone King' is clearly meant (typo)."
+    },
+    {
+      "id": "mysterious-rook-moves",
+      "title": "Mysterious Rook Moves",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [220, 221],
+      "summary": "A term coined by Nimzovich: a rook move that looks pointless at first, making no threat and serving no obvious defensive purpose. Closer inspection shows it is either prophylactic, stopping an opponent's plan, or a quiet preparation for a bigger scheme.",
+      "keyPoints": [
+        "A mysterious rook move (Nimzovich's term) is a rook move that seems senseless at first glance: it threatens nothing and has no obvious defensive role.",
+        "Type 1: it is prophylactic, preventing the opponent from carrying out a plan or idea he wants (see Prophylaxis, page 265).",
+        "Type 2: it is a subtle preparation for some larger plan.",
+        "A typical prophylactic example: putting a rook on the file that the opponent's freeing pawn break would open, so the break becomes unattractive.",
+        "A typical preparatory example: placing a rook on a file in advance so that a future pawn break, and the captures that follow, open that file for it."
+      ],
+      "diagrams": [
+        {
+          "num": 214,
+          "pdfPage": 246,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White finds a mysterious, prophylactic rook move.",
+          "kind": "puzzle",
+          "bookLine": "1.Rad1",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "1.Rad1 seems to add a needless defender to an already well-protected d4-pawn. Its real point is prophylactic: Black wants to free his game with ...c5, and with a rook on d1 that break would open the d-file and suddenly activate the rook, making it far less attractive.",
+          "hint": "What freeing pawn break is Black hoping for, and which file would it open?",
+          "conceptCheck": null
+        },
+        {
+          "num": 215,
+          "pdfPage": 247,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move finds a mysterious, preparatory rook move.",
+          "kind": "puzzle",
+          "bookLine": "1...Rfe8",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black has a hedgehog setup, whose typical breaks are ...b5 and ...d5. The 'mysterious' 1...Rfe8 defends e7, frees f8 for ...Nf8 or ...Bf8, and strengthens an eventual ...d5, because captures on d5 would then open the e-file for Black's rook.",
+          "hint": "Think about the pawn break you will eventually play and which file it could open; post a rook there ahead of time.",
+          "conceptCheck": null
+        }
+      ],
+      "notes": "Diagram 214: the text speaks of Black's freeing advance '...c7-c5', but the diagram shows Black's c-pawn already on c6 (so the break would be ...c6-c5). Likely a book slip; the board was read as printed."
+    },
+    {
+      "id": "open-files",
+      "title": "Open Files",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [222, 222],
+      "summary": "Everyone knows rooks belong on open files, yet few players get the most out of them. Rooks are very powerful but often stay idle because they depend on other units moving out of their way. Once they do get into the enemy position, their strength becomes obvious.",
+      "keyPoints": [
+        "Rooks belong on open files, but few players know how to get the most out of them.",
+        "Rooks are extremely powerful, yet they often sit idle for a long time because their activity depends on the movement of other pieces and pawns.",
+        "A knight becomes active simply by leaping over its pawns; a bishop can be activated without moving, when a pawn advance opens its diagonal (e.g. a d-pawn move opening the c1-h6 diagonal).",
+        "Rooks have a much harder time finding a way into the enemy position, but once they get into the fight their enormous strength is obvious.",
+        "The subsections that follow give practical pointers for activating rooks: tripling, doubling, entry points, opening files, trading files and fighting for ownership of a file."
+      ],
+      "diagrams": []
+    },
+    {
+      "id": "alekhines-gun-tripling",
+      "title": "Alekhine's Gun/Tripling",
+      "part": "middlegame",
+      "parent": "open-files",
+      "bookPages": [223, 223],
+      "summary": "Tripling both rooks and the queen on an open file creates a crushing battery ready to break into the enemy camp. The specific arrangement of two rooks in front with the queen behind is called Alekhine's Gun, after Alekhine used it to crush Nimzovich.",
+      "keyPoints": [
+        "Tripling rooks and queen on an open file creates a hugely powerful array of heavy pieces poised to invade, which is very hard to resist.",
+        "Which piece leads the formation usually doesn't matter; each position is different.",
+        "Two rooks in front with the queen bringing up the rear is known as ALEKHINE'S GUN, named after Alekhine's famous win over Nimzovich using it.",
+        "Full control of a file can paralyze the opponent, for example through pins along that file."
+      ],
+      "diagrams": [
+        {
+          "num": 216,
+          "pdfPage": 249,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "f7" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Alekhine's Gun.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's rooks on e6 and e3 backed by the queen on e2 form Alekhine's Gun and give White total control of the e-file. The pin on the e7-knight ties down both the knight and the e8-rook, leaving Black passive and helpless.",
+          "hint": "Count the heavy pieces lined up on one file. What stands directly in their line of fire?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black piece that is pinned along the e-file.",
+            "squares": ["e7"],
+            "explanation": "The e7-knight is pinned by the e-file battery; the pin also immobilizes the e8-rook behind it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "doubled-rooks",
+      "title": "Doubled Rooks",
+      "part": "middlegame",
+      "parent": "open-files",
+      "bookPages": [224, 224],
+      "summary": "Doubling rooks is one of the best ways to take over a file. Doubled rooks are very powerful and constantly threaten to jump deep into the enemy position.",
+      "keyPoints": [
+        "One of the best ways to claim a file is to double your rooks on it.",
+        "Never underestimate doubled rooks: their ability to leap into the heart of the enemy position puts the opponent under constant strain.",
+        "Once you own the file, the opponent must guard every possible entry square along it."
+      ],
+      "diagrams": [
+        {
+          "num": 217,
+          "pdfPage": 250,
+          "indexOnPage": 0,
+          "kings": { "w": "g2", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Masters of the d-file.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's doubled rooks have taken the open d-file. Black now has to worry about the rooks invading on d5, d6, d7 or d8.",
+          "hint": "Follow the open file the rooks control into Black's half of the board.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click a square where White's doubled rooks threaten to invade.",
+            "squares": ["d5", "d6", "d7", "d8"],
+            "explanation": "The book lists d5, d6, d7 and d8 as the squares Black must watch."
+          }
+        }
+      ]
+    },
+    {
+      "id": "no-entrance",
+      "title": "No Entrance!",
+      "part": "middlegame",
+      "parent": "open-files",
+      "bookPages": [225, 225],
+      "summary": "An open file only matters if a rook can use it to penetrate the enemy position. If the opponent covers every entry square, owning the file achieves nothing.",
+      "keyPoints": [
+        "An open file is only worth fighting for if a rook can use it to penetrate into the enemy position.",
+        "If no penetration points exist, the open file is useless.",
+        "Defensively, you can neutralize the opponent's control of a file by covering all the entry squares along it."
+      ],
+      "diagrams": [
+        {
+          "num": 218,
+          "pdfPage": 251,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "The a-file offers no entry points.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black owns the open a-file, but White guards every square past a5 (a4 by the b3-pawn, a3 and a1 by the b2-bishop, a2 by the b1-bishop). Black's rooks can't penetrate, so the file is worthless.",
+          "hint": "Go down the a-file square by square and see which squares in White's half are guarded.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the furthest square on the a-file that Black's rooks can safely reach.",
+            "squares": ["a5"],
+            "explanation": "The book notes Black's rooks can't go beyond a5; every square further down is covered by White."
+          }
+        }
+      ]
+    },
+    {
+      "id": "opening-a-file",
+      "title": "Opening a File",
+      "part": "middlegame",
+      "parent": "open-files",
+      "bookPages": [226, 226],
+      "summary": "Open files are rarely handed to you; usually you must open one yourself, typically with a pawn advance that threatens an exchange, or fight for a file that is already open.",
+      "keyPoints": [
+        "Every rook wants an open file, but such a file won't simply be given to you.",
+        "Generally you must either open a file yourself or fight for control of one that is already open.",
+        "A pawn advance that threatens a pawn exchange is a standard way to open a file for your rooks."
+      ],
+      "diagrams": [
+        {
+          "num": 219,
+          "pdfPage": 252,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White creates an open file.",
+          "kind": "puzzle",
+          "bookLine": "1.d4 exd4 2.Nxd4",
+          "sidelines": [
+            "1.d4 threatens 2.dxe5, opening the d-file."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's rooks have no open file. 1.d4 threatens to open the d-file with dxe5; if Black captures with 1...exd4, 2.Nxd4 gives both rooks more scope than before.",
+          "hint": "Your rooks need an open line. Which pawn advance challenges Black's center and forces a file to open?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "the-trading-file",
+      "title": "The Trading File",
+      "part": "middlegame",
+      "parent": "open-files",
+      "bookPages": [227, 227],
+      "summary": "When both sides contest an open file equally with their rooks, mass exchanges usually follow. You can't avoid them, because leaving the file would hand it to the opponent, and afterward the file loses its significance.",
+      "keyPoints": [
+        "An open file is often equally contested by opposing rooks, which usually leads to wholesale trades.",
+        "Such trades can't be avoided, since stepping off the file would surrender it to the opponent.",
+        "After the rooks are exchanged, the file becomes insignificant: a road to nowhere for both sides."
+      ],
+      "diagrams": [
+        {
+          "num": 220,
+          "pdfPage": 253,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "An open file that leads nowhere for either side.",
+          "kind": "illustration",
+          "bookLine": "1...Rxe1+ 2.Rxe1 Re8",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "This is a trading file: both sides' rooks contest the e-file equally. After 1...Rxe1+ 2.Rxe1 Re8 all the rooks come off and the file no longer matters.",
+          "hint": "When both sides bring equal force to the same file, what usually happens?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the likely outcome of the struggle for the e-file here?",
+            "options": [
+              "The rooks get traded off and the file becomes insignificant",
+              "White wins the file by force",
+              "Black wins the file by force",
+              "Both sides should leave the file to avoid trades"
+            ],
+            "answer": 0,
+            "explanation": "The book calls this a trading file: after the exchanges on e1 and e8 all the rooks disappear. Leaving the file instead would just hand it to the opponent."
+          }
+        }
+      ]
+    },
+    {
+      "id": "who-owns-the-file",
+      "title": "Who Owns the File?",
+      "part": "middlegame",
+      "parent": "open-files",
+      "bookPages": [228, 228],
+      "summary": "An open file is often up for grabs, and both sides fight hard to own it. A well-supported rook landing on the file, followed by doubling, can win the file by force and with it the advantage.",
+      "keyPoints": [
+        "Open files are often up for grabs, and both sides will fight hard to claim them.",
+        "Occupying an advanced square on the file with a rook that is backed up by other pieces can seize the file by force.",
+        "Doubling rooks behind the advanced rook reinforces the claim; after the exchanges, the side left with a rook on the file owns it and gains the advantage."
+      ],
+      "diagrams": [
+        {
+          "num": 221,
+          "pdfPage": 254,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black takes over the file by force.",
+          "kind": "puzzle",
+          "bookLine": "1...Rc3 2.Qd2 Rac8 3.Rxc3 Qxc3 4.Qxc3 Rxc3",
+          "sidelines": [
+            "2.Rxc3 Qxc3 lets Black take possession of the c-file at once.",
+            "After 2...Rac8 Black intends 3...b4."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Both sides want the open c-file. Black plants a rook on c3, backed by the queen on a5, then doubles with ...Rac8. After the exchanges Black's rook ends up alone on the c-file, owning it and claiming the advantage.",
+          "hint": "Find a square on the open file that you can occupy with support, so the opponent can't simply contest it.",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "overprotection",
+      "title": "Overprotection",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [229, 230],
+      "summary": "Overprotection, a term coined by Nimzovich in the 1920s, means giving a strategically vital pawn or square more protection than it seems to need. It is a prophylactic idea: the extra defenders discourage the opponent from attacking that point at all, and if he does, your pieces are ready to spring into action.",
+      "keyPoints": [
+        "Nimzovich coined the term OVERPROTECTION in the 1920s; almost every tournament player has heard of it, but very few really understand it.",
+        "Overprotection means giving a strategically important pawn or square more protection than it seemingly needs.",
+        "It is essentially prophylactic (see Prophylaxis, page 265): the overprotecting side wants to dissuade the opponent from attacking that point.",
+        "First recognize why the point is important (e.g. a pawn that cuts the board in half and keeps enemy forces from helping their king).",
+        "With the point heavily overprotected, an enemy challenge backfires: the recapture opens lines (files and diagonals) for all the defending pieces."
+      ],
+      "diagrams": [
+        {
+          "num": 222,
+          "pdfPage": 255,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Overprotection of e5.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "If Black challenges with ...f7-f6, exf6 opens the e-file and the f4-b8 diagonal for White's pieces."
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The e5-pawn virtually splits the board in two and hinders Black's pieces from coming to the king's aid. White has piled defenders onto it so that Black's natural challenge ...f6 would be met by exf6, unleashing White's pieces down the newly opened e-file and f4-b8 diagonal.",
+          "hint": "Which White pawn is the cornerstone of the position, and how many pieces are guarding it?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the pawn White has overprotected.",
+            "squares": ["e5"],
+            "explanation": "White has overprotected the e5-pawn, which cuts the board in half, to discourage Black from challenging it with ...f6."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pawn-center",
+      "title": "Pawn Center",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [231, 232],
+      "summary": "A big pawn center used to be seen as an automatic advantage until the hypermoderns showed it can also be a target. Today it is viewed as both an asset and a responsibility: it gives space and restricts enemy pieces but may need constant defense. Its owner must make it indestructible; the opponent must keep it under constant pressure.",
+      "keyPoints": [
+        "In the 1800s and early 1900s most players believed a large pawn center gave its owner an immediate advantage.",
+        "Hypermoderns such as Réti, Alekhine and Nimzovich argued that a pawn center can also be treated as a target for attack.",
+        "Modern view: an imposing pawn center is both a blessing and a responsibility.",
+        "Plus side: it restricts enemy pieces and gives its owner extra space.",
+        "Minus side: like any built-up structure, it can turn into a liability that needs constant defending.",
+        "The owner's first duty is to make the center indestructible; then the opponent has no play and is slowly suffocated.",
+        "The player facing the center must keep constant pressure on it and try to turn it into a weakness rather than a strength."
+      ],
+      "diagrams": [
+        {
+          "num": 223,
+          "pdfPage": 257,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's big center squeezes Black.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White's pawns on d4, e4 and f4, well supported by pieces, give White a lot of space and restrict Black's forces. Since the center is solid, Black has no way to attack it and is left cramped.",
+          "hint": "A big center is both an asset and a responsibility. What must its owner do to keep it an asset?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "According to the book, what is the first responsibility of the side owning a big center like White's?",
+            "options": [
+              "Make it indestructible",
+              "Push the pawns forward as fast as possible regardless of support",
+              "Exchange the central pawns",
+              "Ignore it and attack on a wing"
+            ],
+            "answer": 0,
+            "explanation": "If the center is made indestructible, the opponent is left without play and gets squeezed, as Black is here."
+          }
+        },
+        {
+          "num": 224,
+          "pdfPage": 258,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's pawn center is under heavy pressure.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Here Black does the job of the side facing the center: the c5-pawn, the c6-knight, the g7-bishop and the d8-rook all bear down on d4, trying to turn White's center into a weakness.",
+          "hint": "Count how many Black units are aimed at the d4-pawn.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is Black's task when facing White's pawn center?",
+            "options": [
+              "Keep constant pressure on it and try to make it a weakness",
+              "Leave it alone and wait",
+              "Build an identical center of his own",
+              "Trade queens immediately"
+            ],
+            "answer": 0,
+            "explanation": "The book says the player facing a pawn center must apply constant pressure to it, aiming to make it a liability."
+          }
+        }
+      ]
+    },
+    {
+      "id": "pawn-chain",
+      "title": "Pawn Chain",
+      "part": "middlegame",
+      "parent": null,
+      "bookPages": [233, 234],
+      "summary": "A pawn chain is two or more diagonally linked pawns; every pawn in it is protected by another except the rear one, the base. Hence the key rule: always attack a pawn chain at its base. The aim isn't necessarily to win the base pawn but to remove the support from the rest of the chain so that those pawns become targets.",
+      "keyPoints": [
+        "A pawn chain is two or more pawns linked diagonally.",
+        "Every pawn in the chain is defended by another pawn except the rearmost one, called the BASE.",
+        "Key rule: ALWAYS ATTACK A PAWN CHAIN AT ITS BASE.",
+        "Striking the front of the chain hits it where it is strongest; striking the only undefended pawn, the base, threatens to bring down the whole row.",
+        "First identify all the chains on the board and check which bases are actually under pressure.",
+        "Attacking the base doesn't necessarily mean trying to win the base pawn; the goal is to knock away the support from the rest of the chain and make those pawns attackable."
+      ],
+      "diagrams": [
+        {
+          "num": 225,
+          "pdfPage": 259,
+          "indexOnPage": 0,
+          "kings": { "w": "h2", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "caption",
+          "caption": "White to play. Can you spot the pawn chains?",
+          "kind": "puzzle",
+          "bookLine": "1.a5! bxa5 2.R2xa5 Rxb5 3.Rxb5",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Three chains stand out: Black's b6-c5 and e6-f5, and White's g3-f4-e5. The bases on g3 and e6 are not under attack, but White is already pressuring b6. 1.a5! eliminates that base; after the exchanges the c5-pawn has lost its support and comes under fire from White's queen, e3-bishop, rook and knight.",
+          "hint": "Find the chain whose base you are already pressuring, and hit that base with a pawn.",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the base of the Black pawn chain that White should attack.",
+            "squares": ["b6"],
+            "explanation": "b6 is the base of the b6-c5 chain; removing it leaves the c5-pawn without pawn support."
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "name": "chess-strategy-trainer",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Interactive lessons and puzzles based on Silman's The Complete Book of Chess Strategy, graded against the book and explained with Stockfish 19.",
+  "license": "GPL-3.0-or-later",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "postinstall": "node scripts/copy-engine.mjs",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "content:build": "tsx scripts/build-content.ts",
+    "content:lichess": "tsx scripts/select-lichess.ts",
+    "content:analyze": "tsx scripts/precompute.ts",
+    "stockfish:native": "bash scripts/get-stockfish.sh",
+    "test": "tsx scripts/test-content.ts"
+  },
+  "dependencies": {
+    "chessground": "9.2.1",
+    "chessops": "0.15.2",
+    "preact": "10.29.8",
+    "ts-fsrs": "^6.0.1"
+  },
+  "devDependencies": {
+    "@preact/preset-vite": "2.10.6",
+    "@types/node": "^22.10.0",
+    "stockfish": "19.0.2",
+    "tsx": "4.23.15",
+    "typescript": "5.9.3",
+    "vite": "8.4.2"
+  }
+}

@@ -1,0 +1,60 @@
+# How the content was produced and verified
+
+The source PDF is a scan with no text layer, so every lesson had to be read from page images. The pipeline is built so that **every position and every move line is checked by at least two independent methods** before it reaches the app.
+
+## 1. Text, moves and questions → `content-src/raw/*.json`
+
+The book was split into 14 page ranges, aligned to section boundaries. Each range was read page by page, following [`tools/EXTRACTION_GUIDE.md`](../tools/EXTRACTION_GUIDE.md), into structured JSON:
+
+- each heading → a section with a paraphrased summary and **every** rule, checklist item and tip as key points;
+- each numbered diagram → its caption, side to move, the book's main line (exact SAN), side lines, refuted moves, an explanation, a hint, and a concept-check question (multiple choice or click-a-square) for illustrative diagrams;
+- each opening chapter → every move sequence printed from move 1;
+- the four quiz sections and the answer key → true/false and multiple-choice questions.
+
+All prose is written in our own words. Moves, positions, player names and opening names are copied exactly.
+
+## 2. Board positions → `content-src/diagrams.json`
+
+`tools/recognizer/` (Python + OpenCV) reads the 400-dpi page scans:
+
+1. `boards.py` finds each diagram frame, corrects page skew, and cuts the board into 64 squares. It found all 302 diagrams.
+2. `cluster.py` runs k-means on all 19,328 squares. The 90 clusters were labelled by eye (`classify_labels.py`).
+3. `classify.py` classifies every square in three stages:
+   - **empty or occupied**, from ink in the square's centre after removing the dark-square stipple;
+   - **piece type**, by k-NN over the labelled squares;
+   - **colour**, from how filled the piece's body is (filled = black, outline = white). This separates the colours perfectly for every piece type.
+4. `classify_clean.py` is an independent second classifier. Squares where the two disagree, and all low-confidence squares, were reviewed by eye (`review.py`). The confirmed corrections are in `content-src/diagram-fixes.json`.
+
+## 3. Cross-checks → `npm run content:build`
+
+`scripts/build-content.ts` builds the app data and refuses anything inconsistent (`content-src/validation-report.md`):
+
+- every position must be legal (chessops);
+- the king squares must match the reading from step 1;
+- every printed book line (415 of them) must replay legally from the recognised position. A failure means either the position or the line is wrong;
+- where the book gives the moves leading to a diagram, those moves must reproduce the board. If the printed diagram contradicts both those moves and the following book line, the move-verified position is used, and the difference is logged;
+- book misprints that make a line unplayable are corrected in `content-src/line-fixes.json`, with a note shown to the student.
+
+Final state: 300/300 diagrams resolved, 415/415 lines legal.
+
+## 4. Visual verification
+
+`tools/recognizer/sheets.py` renders every final position next to its scan. All 300 were compared square by square. The result was one real misread (a rook read as a pawn in #217, now fixed), plus the two deliberate move-verified positions (#41, #53), where the printed diagram contradicts the book's own moves.
+
+## 5. Lichess practice → `content-src/lichess.json`
+
+`scripts/select-lichess.ts` streams the 6.2-million-puzzle Lichess database. For each lesson it keeps puzzles that:
+
+- have the lesson's theme (from `curriculum.json`) or match a move-pattern filter (e.g. a bishop sacrifice on h7 with check for the Greek gift);
+- are rated 1500–2200 with rating deviation ≤ 90, popularity ≥ 85 and ≥ 1000 plays.
+
+It picks 8 per lesson, spread from easiest to hardest.
+
+## 6. Engine analysis → `content-src/analysis.json`
+
+`scripts/precompute.ts` runs a pool of native Stockfish 19 processes over every position where the student is to move: book puzzles, concept positions, opening drills and Lichess puzzles, about 1,900 unique positions. For each it scores **every legal move** (MultiPV = number of legal moves) and records its principal variation:
+
+- depth 14 for book positions, depth 12 for Lichess positions;
+- at most 8 s per position.
+
+The cache is keyed by position, so re-runs only analyse new positions.

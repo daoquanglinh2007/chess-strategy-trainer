@@ -1,0 +1,757 @@
+{
+  "chunk": "E1",
+  "pdfPages": [162, 179],
+  "sections": [
+    {
+      "id": "king-in-the-center",
+      "title": "King in the Center",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [136, 138],
+      "summary": "When your own king is castled and the opponent's is still sitting in the middle, treat it as a signal to open lines and attack at once. In closed positions with a locked center, a delay in castling can be tolerated, but in open positions an uncastled king is a grave liability. The section boils this down to three rules: castle early, punish an opponent who doesn't, and prevent him from castling if you can.",
+      "keyPoints": [
+        "If you are castled and the enemy king is still in the center, that is a warning light: open up the position and start a quick attack.",
+        "A lightning attack is usually impossible when the center is completely blocked, so in closed positions it can be acceptable to postpone castling for a while.",
+        "In open positions, leaving your king in the middle is close to suicidal.",
+        "Rule 1: castle as quickly as possible.",
+        "Even tempting active ideas (in diagram 116, ...Nc7 aiming for ...b7-b5, or ...Bg4 to loosen White's control of e5) should wait until the king is safely castled.",
+        "Rule 2: if your opponent leaves his king in the center, punish it with an immediate attack, typically by forcing open the center with a pawn break (e.g. f4-f5).",
+        "Rule 3: if you can stop the opponent from castling, by all means do it - e.g. Qe2 lining up on e7 so that castling would drop a piece."
+      ],
+      "diagrams": [
+        {
+          "num": 115,
+          "pdfPage": 162,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's king is safe in the center because the position is closed.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Neither side has castled, but the pawn chains (White d5/e4/c4 against Black c5/d6/e5) lock the center. With no open lines through the middle, White has no quick way to reach Black's king, so leaving it on e8 for a while is acceptable here - unlike in open positions.",
+          "hint": "Look at the central pawns: can either side open lines toward the kings quickly?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Black has not castled yet. Why is that not a problem in this position?",
+            "options": [
+              "The center is locked by pawns, so White cannot quickly open lines against the king",
+              "Black is ahead in material",
+              "Kings are never in danger before move 15",
+              "Black's queen alone is enough to shield the king"
+            ],
+            "answer": 0,
+            "explanation": "The book's point is that a closed, blocked center makes a fast attack impossible, so delaying castling is tolerable in closed positions."
+          }
+        },
+        {
+          "num": 116,
+          "pdfPage": 163,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "caption",
+          "caption": "Black to move.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is castled and Black is not, so there is little to think about: Black should castle. Active plans such as ...Nc7 (preparing ...b7-b5) or ...Bg4 (to weaken White's hold on e5) only make sense once the king is safe.",
+          "hint": "Before starting any plan, ask yourself whether your king is safe.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What should be Black's priority here?",
+            "options": [
+              "Castle kingside first, and only then consider ...Nc7 or ...Bg4",
+              "Play ...Nc7 at once to prepare ...b7-b5",
+              "Play ...Bg4 immediately to fight for e5",
+              "Leave the king in the center and push ...b7-b5"
+            ],
+            "answer": 0,
+            "explanation": "The book says the aggressive ideas ...Nc7 and ...Bg4 should come only AFTER Black is safely castled (Rule 1: castle as quickly as possible)."
+          }
+        },
+        {
+          "num": 117,
+          "pdfPage": 163,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "Black's uncastled king is asking for punishment.",
+          "kind": "puzzle",
+          "bookLine": "1.f5! exf5 2.exf5 gxf5 3.Bg5",
+          "sidelines": [
+            "2...O-O is much better than 2...gxf5, though White's advantage would still be clear"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White is castled while Black's king still sits on e8, so White strikes at once with the pawn break f4-f5 to rip open the center. After the exchanges, Bg5 hits the e7-knight and Black's king has no safe shelter left. This is Rule 2: punish a king left in the center with an immediate attack.",
+          "hint": "The enemy king is still in the middle - which pawn advance pries open lines toward it?",
+          "conceptCheck": null
+        },
+        {
+          "num": 118,
+          "pdfPage": 164,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black's king is stuck in the center.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "O-O", "note": "Castling now abandons the e7-bishop, which only the king defends, and White wins a piece with 2.Qxe7." }
+          ],
+          "source": null,
+          "explanation": "Black carelessly left his king in the middle, and White's last move 1.Qe2 (backed by the e1-rook) attacks e7. Because the king is the e7-bishop's only defender, castling would lose a piece, so the king is kept in the center. This is Rule 3: if you can stop the opponent from castling, do it.",
+          "hint": "Which Black piece is protected only by the king?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black piece that would be lost if Black castled now.",
+            "squares": ["e7"],
+            "explanation": "The e7-bishop is attacked by the queen on e2 (with the rook on e1 behind it) and defended only by the king; after ...O-O, 2.Qxe7 wins it."
+          }
+        }
+      ]
+    },
+    {
+      "id": "kingside-focal-points",
+      "title": "Kingside Focal-Points",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [139, 151],
+      "summary": "A successful kingside attack is not about throwing pieces at the enemy king and hoping something turns up. Experienced attackers aim at a handful of specific targets around the castled king. The book names five - h7, g7, f7, g6 and the dark-square complex f6/g7/h6 - and treats each one in its own subsection.",
+      "keyPoints": [
+        "Don't attack unscientifically by just piling pieces toward the king and hoping for luck; strong players aim at concrete targets.",
+        "Against a king castled on g8 there are five basic focal points: 1) h7, 2) g7, 3) f7, 4) g6, 5) the dark-squared complex of h6, g7 and f6."
+      ],
+      "diagrams": [],
+      "notes": "The heading is printed as 'Kingside Focal-Points' (with a hyphen). Its own text is just the introduction on p.139; its five subsections run to p.151."
+    },
+    {
+      "id": "attack-against-h7",
+      "title": "Attack Against h7",
+      "part": "middlegame",
+      "parent": "kingside-focal-points",
+      "bookPages": [139, 142],
+      "summary": "h7 is one of the easiest points in a castled position to attack, since many White pieces can aim at it together: a bishop on the b1-h7 diagonal, a knight on g5, the queen on that diagonal or the h-file, and a rook on h1 once the h-pawn has gone. Countless games have ended with a queen landing on h7, so both attacker and defender must keep this square under constant watch.",
+      "keyPoints": [
+        "Several White pieces can easily target h7 (compare the Classic Bishop Sacrifice, p.116).",
+        "1) A bishop on the b1-h7 diagonal exerts strong pressure on the h7-pawn.",
+        "The f6-knight is usually h7's main defender; a pawn advance such as g2-g4-g5 that drives it away makes the bishop's pressure count.",
+        "2) A knight jumping to g5 adds another attacker against h7.",
+        "If h7 is hit several times and guarded only by the f6-knight, removing that knight can decide the game (diagram 120).",
+        "3) The queen can join on the b1-h7 diagonal (lined up with the bishop) or swing over to the h-file, e.g. Qd1-h5.",
+        "A queen-and-bishop battery on b1-h7 threatening Qh7 mate can force the defender into concessions such as giving up a pawn.",
+        "4) A rook on h1 becomes a powerful attacker if White's h-pawn disappears and the h-file opens - so grabbing an h-pawn with a piece can be a fatal mistake for the defender.",
+        "Huge numbers of players have been mated by a queen arriving on h7: defend this point with great care, and always look for chances against it."
+      ],
+      "diagrams": [
+        {
+          "num": 119,
+          "pdfPage": 165,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's bishop is aimed at the h7-pawn.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The d3-bishop on the b1-h7 diagonal is pointed at h7. For now the f6-knight holds h7, but once White advances g2-g4-g5 and kicks that knight away, the bishop's pressure will start to hurt Black.",
+          "hint": "Which Black piece is currently guarding h7, and how could White chase it away?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black piece that is h7's main defender.",
+            "squares": ["f6"],
+            "explanation": "The book identifies the f6-knight as h7's main protector; White's plan g2-g4-g5 aims to drive it off."
+          }
+        },
+        {
+          "num": 120,
+          "pdfPage": 166,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "h8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "A pretty combination wrecks Black.",
+          "kind": "puzzle",
+          "bookLine": "1.Nxd5!! Qxd5 2.Bxf6",
+          "sidelines": [
+            "1...Nxd5 2.Qxh7#",
+            "After 2.Bxf6 White threatens both Bxe7 and Qxh7 mate, and Black cannot cope with both"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Qc2 and Ng5 both hit h7, which is defended only by the f6-knight. The shocking 1.Nxd5!! clears the b2-f6 diagonal with tempo. Taking back with the knight allows mate on h7, and after 1...Qxd5 2.Bxf6 removes h7's guardian, leaving twin threats of Bxe7 and Qxh7 mate.",
+          "hint": "Which White piece is blocking your b2-bishop from reaching h7's lone defender?",
+          "conceptCheck": null
+        },
+        {
+          "num": 121,
+          "pdfPage": 166,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "A queen-and-bishop lineup on the b1-h7 diagonal can be very strong.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "1...g6 2.Bxh6 - Black gives up the h6-pawn",
+            "1...f5 2.Rxe6 - Black gives up the e6-pawn"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The queen on d3 in front of the c2-bishop forms a battery on the b1-h7 diagonal and threatens Qh7 mate. Black has to block or create room, and either way loses a pawn: 1...g6 drops h6 to Bxh6, while 1...f5 drops e6 to Rxe6.",
+          "hint": "Follow the diagonal from c2 through d3 - where does it end?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is White threatening in this position?",
+            "options": [
+              "Qh7 mate, using the queen-and-bishop battery on the b1-h7 diagonal",
+              "Qxd8, winning Black's queen",
+              "d4-d5, breaking open the center",
+              "Rxe6, winning a pawn by force with no other threat"
+            ],
+            "answer": 0,
+            "explanation": "The book says the b1-h7 lineup threatens Qh7 mate, which forces Black to part with a pawn (1...g6 2.Bxh6 or 1...f5 2.Rxe6)."
+          }
+        },
+        {
+          "num": 122,
+          "pdfPage": 167,
+          "indexOnPage": 0,
+          "kings": { "w": "h1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White has just played his queen from e2 to h5, creating a nasty threat against h7.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "With the d3-bishop already on the b1-h7 diagonal, the queen's leap to h5 adds a second attacker against h7. This shows the queen reaching the h-file to combine with the bishop against the h7 point.",
+          "hint": "Which Black pawn are both the queen and the d3-bishop now aiming at?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black pawn that White's queen and d3-bishop are ganging up on.",
+            "squares": ["h7"],
+            "explanation": "Qh5 and Bd3 both target h7; the book calls the threat against h7 nasty."
+          }
+        },
+        {
+          "num": 123,
+          "pdfPage": 167,
+          "indexOnPage": 1,
+          "kings": { "w": "e1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Should Black take the h-pawn?",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [
+            "1...Bxh4?? 2.Qh5 and any bishop move runs into 3.Qxh7+"
+          ],
+          "wrongMoveNotes": [
+            { "san": "Bxh4", "note": "Marked ??: 2.Qh5 attacks the bishop, and once it moves away the opened h-file lets the h1-rook back up 3.Qxh7+." }
+          ],
+          "source": null,
+          "explanation": "White's rook still stands on h1. If Black grabs the h4-pawn, the h-file opens and that rook suddenly joins the attack: 2.Qh5 hits the bishop, and whenever the bishop retreats, Qxh7+ follows with the rook's support. A rook on h1 becomes deadly once White's h-pawn is gone.",
+          "hint": "Think about which White piece would wake up if the h-file opened.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Is 1...Bxh4 a good idea for Black?",
+            "options": [
+              "No - after 2.Qh5 the bishop must move, and the open h-file lets White play Qxh7+",
+              "Yes - it simply wins a pawn",
+              "Yes - opening the h-file helps Black attack White's king",
+              "It makes no difference either way"
+            ],
+            "answer": 0,
+            "explanation": "The book marks 1...Bxh4 as a blunder: 2.Qh5 and any bishop move allows 3.Qxh7+, because the h1-rook now supports the queen along the open file."
+          }
+        }
+      ]
+    },
+    {
+      "id": "attack-against-g7",
+      "title": "Attack Against g7",
+      "part": "middlegame",
+      "parent": "kingside-focal-points",
+      "bookPages": [142, 145],
+      "summary": "g7 is the hardest of the three key kingside points (h7, g7, f7) to reach; it is usually attacked by a bishop on the long dark diagonal or on h6, supported by the queen. But an attack on g7 that does get through tends to be the deadliest of all, because a queen on g7 covers both f8 and h8 and leaves a king on g8 nowhere to run.",
+      "keyPoints": [
+        "Of the big three kingside points (h7, g7, f7), g7 is the hardest to reach.",
+        "Threats against g7 usually come from a bishop on the long a1-h8 diagonal or from a bishop going to h6.",
+        "The queen can also sit on the long diagonal, but it more often attacks from g3, g4, g5 or even h6.",
+        "Queen and bishop working together (e.g. Qc3 or Qg4 with a bishop on b2) create powerful threats against g7.",
+        "A bishop landing on h6 with the queen on the g-file can cost the defender material (diagram 124: Black loses the exchange).",
+        "Why g7 is deadliest (king on g8): Qxh7+ often lets the king slip to f8, Qxf7+ allows ...Kh8, but Qxg7+ controls both f8 and h8 and will usually end the game on the spot.",
+        "When you decide a kingside attack is called for, consider g7 as a possible main target."
+      ],
+      "diagrams": [
+        {
+          "num": 124,
+          "pdfPage": 168,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White has just played Bc1-h6, and Black cannot avoid losing the exchange.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The bishop's arrival on h6 combines with the queen on g3, which bears down the g-file, to target g7. According to the book, this pressure costs Black the exchange (rook for minor piece) whatever he does.",
+          "hint": "Which square are the h6-bishop and the g3-queen both pointing at?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that White's h6-bishop and g3-queen are both aiming at.",
+            "squares": ["g7"],
+            "explanation": "Bh6 hits g7 directly and the queen on g3 supports along the g-file - the classic way to create threats against g7."
+          }
+        },
+        {
+          "num": 125,
+          "pdfPage": 169,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black has no way to stop mate on g7.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The queen on c3 with the b2-bishop behind it forms a battery on the long dark diagonal aimed straight at g7. Black cannot block or defend in time (the c4-bishop even pins the f7-pawn, ruling out ...f6), so Qxg7 mate is coming.",
+          "hint": "Trace the long dark diagonal from b2 - what is at the far end?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square where White will deliver mate.",
+            "squares": ["g7"],
+            "explanation": "The book says Black cannot avoid mate on g7, delivered by the queen backed by the b2-bishop on the long diagonal."
+          }
+        },
+        {
+          "num": 126,
+          "pdfPage": 169,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "The queen on g4 teams up with the b2-bishop to threaten g7.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Here the queen attacks g7 down the g-file from g4 while the b2-bishop hits it along the open long diagonal. Two attackers against a point defended only by the king create a nasty threat.",
+          "hint": "Which Black square is hit by both the queen and the b2-bishop?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that White's g4-queen and b2-bishop are both attacking.",
+            "squares": ["g7"],
+            "explanation": "Qg4 (on the g-file) and Bb2 (on the a1-h8 diagonal) combine against g7."
+          }
+        },
+        {
+          "num": 127,
+          "pdfPage": 170,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "After ...Kf8 Black's king is perfectly safe.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A typical queen check on h7 against a king on g8 often leaves the f8-square open. Here Black simply steps to f8 and is in no danger - showing why checks on h7 are frequently less effective than checks on g7.",
+          "hint": "Where can the king go when the queen checks from h7?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "White's queen gives check from h7. Click the square where Black's king escapes safely.",
+            "squares": ["f8"],
+            "explanation": "The book notes that after Qxh7+ the king can often run to f8, and here it is perfectly safe there."
+          }
+        },
+        {
+          "num": 128,
+          "pdfPage": 170,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "After ...Kh8 Black's king lives to fight another day.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "A queen check on f7 against a king on g8 leaves h8 available. Black escapes with ...Kh8 and survives, another reminder that f7 and h7 checks are often less final than a check on g7.",
+          "hint": "The queen checks from f7 - which corner square is still open?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "White's queen gives check from f7. Click the square the Black king escapes to.",
+            "squares": ["h8"],
+            "explanation": "The book points out that Qxf7+ allows ...Kh8, and here the king survives there."
+          }
+        },
+        {
+          "num": 129,
+          "pdfPage": 171,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "The king is finished because f8 and h8 are both covered.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The queen on g7, supported by the f5-knight, checks the king and also controls both f8 and h8, so the king has no escape. This is why a successful hit on g7 tends to be deadlier than one on h7 or f7.",
+          "hint": "Count the king's flight squares when the queen stands on g7.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "With Black's king on g8, why is a queen check on g7 usually more deadly than one on h7 or f7?",
+            "options": [
+              "From g7 the queen covers both f8 and h8, leaving the king no flight square",
+              "Because g7 is a light square",
+              "Because a queen on g7 can never be captured",
+              "Because the queen on g7 also attacks the a8-rook"
+            ],
+            "answer": 0,
+            "explanation": "The book explains that Qxh7+ often allows ...Kf8 and Qxf7+ allows ...Kh8, but Qxg7+ covers both escape squares and usually ends the game."
+          }
+        }
+      ]
+    },
+    {
+      "id": "attack-against-f7",
+      "title": "Attack Against f7",
+      "part": "middlegame",
+      "parent": "kingside-focal-points",
+      "bookPages": [145, 147],
+      "summary": "f7 is a classic early target because, until Black castles, only the king defends it. Even a routine developing move like Bc4 aims at it, and the queen (via b3, f3 or h5), a rook on an opened f-file and a knight jumping to g5 can all add pressure, often combining with threats elsewhere such as b7 or h7.",
+      "keyPoints": [
+        "Before castling, f7 is protected only by the king, which makes it a favourite target for early blows.",
+        "A simple developing move like Bc4 (after 1.e4 e5 2.Nf3 Nc6) puts immediate pressure on f7.",
+        "Other pieces can reach f7 with relative ease:",
+        "1) The queen can jump to b3, f3 or h5; Qb3 may create a double attack against b7 and f7.",
+        "2) An open f-file gives White's rook direct access to f7; the advance f2-f4 threatening fxe5, combined with Qh5 and/or doubling rooks, increases the pressure.",
+        "3) A knight jumping from f3 to g5 brings another attacker to bear on f7.",
+        "Combining threats against f7 and h7 (e.g. Ng5 plus Qh5) can be decisive."
+      ],
+      "diagrams": [
+        {
+          "num": 130,
+          "pdfPage": 171,
+          "indexOnPage": 1,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White's bishop immediately eyes the f7-point.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "reachedBy": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+          "source": null,
+          "explanation": "A plain developing move, Bc4, already aims at f7. Before Black castles, that pawn is defended only by the king, which is why f7 is such a popular target in the opening.",
+          "hint": "Which Black pawn is defended only by the king right now?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the square that White's c4-bishop is targeting.",
+            "squares": ["f7"],
+            "explanation": "The bishop on c4 points along the a2-g8 diagonal at f7, which only the uncastled king protects."
+          }
+        },
+        {
+          "num": 131,
+          "pdfPage": 172,
+          "indexOnPage": 0,
+          "kings": { "w": "e1", "b": "e8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White's queen has just gone from d1 to b3; the twin threats Qxb7 and Bxf7+ win a pawn.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "From b3 the queen lines up behind the c4-bishop against f7 and at the same time attacks b7. Black cannot meet both Qxb7 and Bxf7+, so a pawn falls. This is the queen joining the attack on f7 via b3.",
+          "hint": "From b3, which two Black pawns can the queen hit?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "Which two targets does White's queen move to b3 attack at once?",
+            "options": [
+              "b7 and f7",
+              "e5 and g4",
+              "a7 and d6",
+              "f7 and h7"
+            ],
+            "answer": 0,
+            "explanation": "The book describes the double threat of Qxb7 and Bxf7+, which wins a pawn."
+          }
+        },
+        {
+          "num": 132,
+          "pdfPage": 172,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "White gets ready to set f7 on fire.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has just played f2-f4. The threat of fxe5 will open the f-file for the f1-rook, and together with Qh5 and/or doubling rooks (plus the b3-bishop already eyeing the a2-g8 diagonal) the pressure on f7 will mount.",
+          "hint": "Which file will open after fxe5, and what is at the end of it?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the Black pawn that White's coming f-file play is aimed at.",
+            "squares": ["f7"],
+            "explanation": "The book says fxe5 will open the f-file and, with Qh5 and/or doubled rooks, increase the pressure against f7."
+          }
+        },
+        {
+          "num": 133,
+          "pdfPage": 173,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "Black is crushed.",
+          "kind": "illustration",
+          "bookLine": "1...h6 2.Nxf7",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "The knight's jump from f3 to g5, together with Qh5 and the c4-bishop, creates a double threat against h7 and f7. Black cannot cover both: for example 1...h6 is met by 2.Nxf7, and heavy material losses follow.",
+          "hint": "Count the attackers on h7 and on f7.",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What does the knight on g5 combined with the queen on h5 create here?",
+            "options": [
+              "A double threat against h7 and f7",
+              "A threat to win the c5-bishop",
+              "A threat against the e5-pawn",
+              "A plan to trap Black's queen on d8"
+            ],
+            "answer": 0,
+            "explanation": "The book says the double threat against h7 and f7 seals Black's fate; 1...h6 2.Nxf7 shows one way it ends."
+          }
+        }
+      ]
+    },
+    {
+      "id": "attack-against-g6",
+      "title": "Attack Against g6",
+      "part": "middlegame",
+      "parent": "kingside-focal-points",
+      "bookPages": [148, 149],
+      "summary": "g6 often becomes weak after Black answers pressure on h7 with ...h7-h6. If Black's f-pawn has also left f7 or been removed, g6 turns into a hole that White's knight, queen and b1-h7 bishop can all use - sometimes after a sacrifice on h7 that strips away its last guard.",
+      "keyPoints": [
+        "Defending h7 with ...h7-h6 often leaves the g6-square weak.",
+        "If Black's f-pawn has been removed or has advanced from f7, g6 can become a real hole.",
+        "White's knight, queen and bishop on the b1-h7 diagonal can all aim at and use g6.",
+        "A sacrifice on h7 can be used to weaken g6 and open it for a decisive knight landing (diagram 135)."
+      ],
+      "diagrams": [
+        {
+          "num": 134,
+          "pdfPage": 174,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "inferred",
+          "caption": "White's knight, queen and c2-bishop can all reach g6.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black has played ...h6 and has no f-pawn, so nothing can ever guard g6 with a pawn. The f4-knight, the h5-queen and the c2-bishop on the b1-h7 diagonal all have access to this hole.",
+          "hint": "Which square next to Black's king can no Black pawn ever defend?",
+          "conceptCheck": {
+            "type": "click-square",
+            "prompt": "Click the weakened square that White's knight, queen and c2-bishop can all use.",
+            "squares": ["g6"],
+            "explanation": "With ...h6 played and the f-pawn gone, g6 is a hole reachable by Nf4, Qh5 and the c2-bishop."
+          }
+        },
+        {
+          "num": 135,
+          "pdfPage": 174,
+          "indexOnPage": 1,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White sacrifices on h7 to weaken g6.",
+          "kind": "puzzle",
+          "bookLine": "2.Qxh7+!! Nxh7 3.Bxh7+ Kh8 4.Ng6#",
+          "sidelines": [],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Black has just played 1...e6-e5 to seize the central initiative, but overlooks a beautiful way to weaken g6. The queen sacrifice removes the h7-pawn that guarded g6; after the bishop recaptures on h7 with check, the f4-knight lands on g6 with mate.",
+          "hint": "Which square near Black's king would be a perfect mating post for a knight if the h7-pawn disappeared?",
+          "conceptCheck": null
+        }
+      ]
+    },
+    {
+      "id": "attack-against-dark-squared-complex-on-f6-g7-and-h6",
+      "title": "Attack Against Dark-Squared Complex on f6, g7, and h6",
+      "part": "middlegame",
+      "parent": "kingside-focal-points",
+      "bookPages": [149, 151],
+      "summary": "After ...g7-g6 and ...Bg7, the dark squares f6, g7 and h6 are potentially weak, even though that potential is often never realized; both sides need to keep it in mind. Because the fianchettoed bishop is their main guard, the attacker often tries to exchange it, typically with Be3, Qd2 and Bh6. Once it is gone, White's pieces can invade the dark squares, and a pawn or knight on f6 can be devastating.",
+      "keyPoints": [
+        "Fianchettoing with ...g7-g6 and ...Bg7 potentially weakens f6, g7 and h6.",
+        "This weakness is often never exploited, but an experienced player stays aware of it from both sides of the board.",
+        "The fianchettoed bishop is the chief defender of f6 and h6, so the attacker often goes out of his way to trade it off.",
+        "The most common method: prepare with Bc1-e3 and Qd1-d2, then play Bh6 to force the bishop exchange.",
+        "The defender usually has to accept the trade; dodging it with ...Bh8 can lose the exchange to Bxf8.",
+        "Once the dark-squared bishops are traded, White's pieces may suddenly reach f6, g7 and h6 (e.g. queen on h6 plus pawn to f6 means Qg7 mate).",
+        "Turning f6 into a hole creates many problems for the defender; a common one is a knight check on f6 that drives the king onto the a1-h8 diagonal, where a queen behind the knight sets up a winning discovered check."
+      ],
+      "diagrams": [
+        {
+          "num": 136,
+          "pdfPage": 175,
+          "indexOnPage": 0,
+          "kings": { "w": "g1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "inferred",
+          "caption": "Black cannot avoid trading off his dark-squared bishop.",
+          "kind": "illustration",
+          "bookLine": "",
+          "sidelines": [],
+          "wrongMoveNotes": [
+            { "san": "Bh8", "note": "Avoiding the trade this way loses the exchange to 2.Bxf8." }
+          ],
+          "source": null,
+          "explanation": "White prepared 1.Bh6 with Be3 and Qd2. The bishop offers itself in exchange for Black's fianchettoed bishop, the main guardian of f6 and h6. Black must accept the trade, since retreating with ...Bh8 lets White take the f8-rook.",
+          "hint": "Which Black piece holds the dark squares around the king together?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "What is the strategic purpose of White's Bh6 here?",
+            "options": [
+              "To exchange Black's fianchettoed bishop, the main defender of f6 and h6",
+              "To win the h7-pawn",
+              "To prepare queenside castling",
+              "To attack the c6-knight"
+            ],
+            "answer": 0,
+            "explanation": "The book explains that the attacker often goes out of his way to trade the fianchettoed bishop, and Be3/Qd2/Bh6 is the most common way to do it."
+          }
+        },
+        {
+          "num": 137,
+          "pdfPage": 176,
+          "indexOnPage": 0,
+          "kings": { "w": "h1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "White mates by force.",
+          "kind": "puzzle",
+          "bookLine": "1.f6",
+          "sidelines": [
+            "After 1.f6 nothing can be done about 2.Qg7 mate (the f6-pawn protects g7)"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "With the dark-squared bishops gone, White's queen has already settled on the weakened h6-square. Pushing the pawn to f6 completes the occupation of Black's kingside dark squares, and Qg7 mate can no longer be prevented.",
+          "hint": "Your queen already sits on one weak dark square - which pawn move would support it on another?",
+          "conceptCheck": null
+        },
+        {
+          "num": 138,
+          "pdfPage": 176,
+          "indexOnPage": 1,
+          "kings": { "w": "h1", "b": "g8" },
+          "sideToMove": "b",
+          "sideToMoveSource": "moves",
+          "caption": "The knight on f6 wins a lot of material.",
+          "kind": "illustration",
+          "bookLine": "1...Kh8 2.Nd7+ f6 3.Nxc5",
+          "sidelines": [
+            "1...Qxf6 2.Qxf6 is obviously out of the question for Black"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "White has just played 1.Ng4-f6+. The king is forced onto the long a1-h8 diagonal, where the a1-queen waits behind the knight. Any knight move now gives discovered check, and the best is 2.Nd7+, which after 2...f6 picks off the c5-knight.",
+          "hint": "What lies behind the f6-knight on the long diagonal?",
+          "conceptCheck": {
+            "type": "multiple-choice",
+            "prompt": "After 1...Kh8, how does White win material?",
+            "options": [
+              "The knight moves with discovered check from the a1-queen and then grabs a loose piece",
+              "A back-rank mate with the e1-rook",
+              "Trapping Black's queen on d8",
+              "A pawn breakthrough on the queenside"
+            ],
+            "answer": 0,
+            "explanation": "With the king on the a1-h8 diagonal, 2.Nd7+ unmasks the a1-queen; after 2...f6 the knight takes on c5."
+          }
+        }
+      ]
+    },
+    {
+      "id": "mating-net",
+      "title": "Mating Net",
+      "part": "middlegame",
+      "parent": "attack-against-the-enemy-king",
+      "bookPages": [152, 153],
+      "summary": "In the middle of a mating attack the instinct is to check as often as possible, but aimless checks usually just chase the king to safety. An attack exists to deliver mate or win a lasting advantage, and to mate you must first take away the king's escape routes. Trapping the king like this before the decisive checks is called a mating net.",
+      "keyPoints": [
+        "Checking at every opportunity feels powerful and controlling, but it is usually the wrong approach.",
+        "The purpose of a kingside initiative is to checkmate the king or to trade the attack for a long-lasting advantage that torments the opponent for the rest of the game.",
+        "To mate, you must stop the king from running to safety; ill-considered checks often drive it out of the danger zone and let it escape.",
+        "Before giving check, examine the move closely and make sure it achieves something positive.",
+        "A very useful method is to first cut off the king's flight squares; after that, any check should be decisive.",
+        "Trapping the enemy king so it cannot escape is called a MATING NET.",
+        "A quiet move that seals an escape route (e.g. Rf1 seizing the f-file in diagram 139) is often stronger than an immediate check."
+      ],
+      "diagrams": [
+        {
+          "num": 139,
+          "pdfPage": 178,
+          "indexOnPage": 0,
+          "kings": { "w": "h1", "b": "g8" },
+          "sideToMove": "w",
+          "sideToMoveSource": "moves",
+          "caption": "To check or not to check?",
+          "kind": "puzzle",
+          "bookLine": "1.Rf1!",
+          "sidelines": [
+            "1...Bxf1 2.Qh7+ Kf8 3.Qf7# - the c4-bishop is deflected from guarding f7 (see Deflection, p.124)",
+            "1...Bf6 2.Qxg6+ Kf8 3.Rxf6+ with massive material gains",
+            "1...Qf6 is Black's best defence, but White's eventual win is not in doubt"
+          ],
+          "wrongMoveNotes": [],
+          "source": null,
+          "explanation": "Checking right away is tempting, but it would only drive Black's king toward the f-file and freedom. The quiet 1.Rf1! first seizes the f-file so the king cannot flee across it, completing the mating net; after that Black faces mate or decisive material losses.",
+          "hint": "Before checking, ask where the king would run - can you close that door first?",
+          "conceptCheck": null,
+          "uncertain": "In the 1...Bxf1 line the book prints '2.Qxh7+', but no piece stands on h7 (the move is 2.Qh7+), and it omits the forced 2...Kf8 before 3.Qf7 mate; the sideline above is corrected. The book also prints Black's best defence as '2...Qf6', which must mean 1...Qf6 (the reply to 1.Rf1)."
+        }
+      ]
+    }
+  ]
+}
