@@ -6,6 +6,7 @@ export type Route =
   | { name: 'course'; id: string }
   | { name: 'lesson'; id: string; step: number }
   | { name: 'quiz'; course: string }
+  | { name: 'practice'; id: string }
   | { name: 'review' }
   | { name: 'about' };
 
@@ -15,6 +16,7 @@ export function parse(hash: string): Route {
     case 'course': return parts[1] ? { name: 'course', id: parts[1] } : { name: 'home' };
     case 'lesson': return parts[1] ? { name: 'lesson', id: parts[1], step: Number(parts[2] ?? 0) || 0 } : { name: 'home' };
     case 'quiz': return parts[1] ? { name: 'quiz', course: parts[1] } : { name: 'home' };
+    case 'practice': return parts[1] ? { name: 'practice', id: parts[1] } : { name: 'home' };
     case 'review': return { name: 'review' };
     case 'about': return { name: 'about' };
     default: return { name: 'home' };
@@ -26,6 +28,7 @@ export const href = {
   course: (id: string) => `#/course/${id}`,
   lesson: (id: string, step = 0) => (step ? `#/lesson/${id}/${step}` : `#/lesson/${id}`),
   quiz: (course: string) => `#/quiz/${course}`,
+  practice: (id: string) => `#/practice/${id}`,
   review: () => '#/review',
   about: () => '#/about',
 };

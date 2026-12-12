@@ -47,6 +47,31 @@ export class Engine {
     });
     return { best: best.split(' ')[1], lines };
   }
+  /**
+   * Iterative-deepening trace: the best move found at each completed depth (multipv 1), plus the final
+   * top-2 lines. Used to measure how deep a search must go before it finds (and keeps) a move.
+   */
+  async searchTrace(fen: string, depth: number, movetime: number) {
+    this.send('setoption name MultiPV value 2');
+    this.send('ucinewgame');
+    this.send(`position fen ${fen}`);
+    this.send('isready'); await this.waitFor((l) => l === 'readyok');
+    const bestByDepth = new Map<number, string>();
+    const lines = new Map<number, UciLine>();
+    this.send(`go depth ${depth} movetime ${movetime}`);
+    const best = await this.waitFor((l) => l.startsWith('bestmove'), (l) => {
+      if (!l.startsWith('info') || !l.includes(' pv ') || / (lower|upper)bound/.test(l)) return;
+      const d = Number(l.match(/ depth (\d+)/)?.[1]);
+      const mpv = Number(l.match(/ multipv (\d+)/)?.[1] ?? 1);
+      const cp = l.match(/ score cp (-?\d+)/); const mate = l.match(/ score mate (-?\d+)/);
+      const pv = l.split(' pv ')[1].split(' ').slice(0, 4);
+      if (mpv === 1) bestByDepth.set(d, pv[0]);
+      const prev = lines.get(mpv);
+      if (!prev || d >= prev.depth) lines.set(mpv, { depth: d, cp: cp ? Number(cp[1]) : undefined, mate: mate ? Number(mate[1]) : undefined, pv });
+    });
+    return { best: best.split(' ')[1], lines, bestByDepth };
+  }
+
   /** Scores every legal move (MultiPV = number of legal moves). */
   async analyseAll(fen: string, depth: number, movetime: number, pvPlies = 10): Promise<PositionAnalysis | null> {
     const pos = Chess.fromSetup(parseFen(fen).unwrap()).unwrap();

@@ -19,7 +19,9 @@
     "content:analyze": "tsx scripts/precompute.ts",
     "stockfish:native": "bash scripts/get-stockfish.sh",
     "test": "tsx scripts/test-content.ts",
-    "content:masters": "tsx scripts/mine-masters.ts"
+    "content:masters": "tsx scripts/mine-masters.ts",
+    "content:practice": "tsx scripts/select-practice.ts",
+    "content:hard": "tsx scripts/mine-hard.ts"
   },
   "dependencies": {
     "chessground": "9.2.1",

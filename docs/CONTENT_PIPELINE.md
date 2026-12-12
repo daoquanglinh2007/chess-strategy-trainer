@@ -82,3 +82,52 @@ against them.
   the second-best move, in a position that is not yet decided (between −0.6 and +3.0).
 - **Selection**: at most 8 positions per theme, one per game. The positions then go through the normal precompute, so
   every wrong move is explained.
+
+## 9. Tiered practice pools → `content-src/practice-lichess.json`
+
+`scripts/select-practice.ts` builds a pool for each lesson that lists Lichess themes. It reservoir-samples the whole
+database separately for each tier:
+
+| Tier | Rating | Puzzles per lesson | Minimum plays |
+| --- | --- | --- | --- |
+| Core | 1500–1999 | 12 | 1,000 |
+| Advanced | 2000–2399 | 14 | 500 |
+| Expert | 2400–2850 | 14 | 300 |
+
+All tiers also require rating deviation ≤ 100 and popularity ≥ 80. Within a tier, picks are spread evenly by rating,
+and puzzles already used inside a lesson are excluded. Mating-pattern themes have few high-rated puzzles, so some
+Expert tiers are small or empty.
+
+## 10. Hard strategic positions → `content-src/practice-masters.json`
+
+`scripts/mine-hard.ts` reuses the master-game detectors (`scripts/lib/master-detect.ts`), but keeps only quiet moves
+(no capture, no check). Positions already used in lessons are excluded.
+
+**Measuring difficulty.** For each candidate, native Stockfish 19 runs to depth 20 (MultiPV 2) and records its best move
+at every depth.
+- *Depth-to-find* is the shallowest depth from which the best move equals the master's move and stays so through depth 20.
+- The position is kept if the master's move is the final best, at least 0.40 ahead of the second-best move, and the
+  position is not yet decided.
+
+**Multi-move lines.** After the game's reply, if the master's next move is again Stockfish's clear choice (depth 18,
+gap ≥ 0.40), the line is extended, up to 3 master moves.
+
+**Estimated rating.** Each position's rating is computed as
+
+    1450 + 55 × depth-to-find + 100 (quiet) + 160 × extra master moves
+    − 150 if the best move is over 3 pawns ahead (−60 if over 1.5)
+
+clamped to 1500–2800 and shown as "est." in the app.
+
+**Selection.** Easy positions are plentiful, so each theme takes at most 10 Core positions and up to 20 Advanced/Expert
+ones, at most one per game per theme.
+- A cheap depth-10 pre-check skips moves already found by depth 4 once a theme's Core quota is full.
+- Candidates are processed round-robin across themes.
+- The shipped set merges two passes over 12 months of games: 225 positions (84 Core, 117 Advanced, 24 Expert). Deep
+  quiet moves are rare even at master level, so Expert stays small, and the minority attack (8) and hanging pawns (12)
+  are limited by how often those structures occur.
+
+**Rating updates in the app.** Each attempt updates a Glicko-2 rating for that lesson's theme (`src/lib/glicko.ts`).
+- The puzzle acts as the opponent: its rating, with RD 80 for Lichess puzzles or 150 for estimated ones.
+- Score: a first-try solve counts 1, a solve after a text hint 0.5, a mistake or a revealed move 0.
+- Adaptive mode serves the closest unseen puzzle to rating + 50, which means roughly a 43% expected solve rate.

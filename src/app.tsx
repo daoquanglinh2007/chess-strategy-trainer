@@ -6,6 +6,7 @@ import { LessonPage } from './pages/LessonPage';
 import { QuizPage } from './pages/QuizPage';
 import { ReviewPage } from './pages/ReviewPage';
 import { About } from './pages/About';
+import { PracticePage } from './pages/PracticePage';
 import { useProgress, dueCards } from './lib/progress';
 
 export function App() {
@@ -33,6 +34,7 @@ export function App() {
         {r.name === 'course' && <CoursePage id={r.id} />}
         {r.name === 'lesson' && <LessonPage id={r.id} step={r.step} />}
         {r.name === 'quiz' && <QuizPage course={r.course} />}
+        {r.name === 'practice' && <PracticePage id={r.id} />}
         {r.name === 'review' && <ReviewPage />}
         {r.name === 'about' && <About />}
       </main>

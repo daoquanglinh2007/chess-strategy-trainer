@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'preact/hooks';
-import { loadIndex, loadLesson, prefetchLesson, flatLessons, type Index } from '../lib/data';
+import { loadIndex, loadLesson, prefetchLesson, flatLessons, lessonMeta, type Index } from '../lib/data';
+import { INITIAL } from '../lib/glicko';
+import { fmtRating } from './PracticePage';
 import { progress, useProgress } from '../lib/progress';
 import { href, go } from '../lib/router';
 import type { Lesson, Step } from '../lib/types';
@@ -34,6 +36,15 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
   const cur = step > 0 ? steps[step - 1] : undefined;
   const allDone = steps.every((s) => done[s.id]?.done);
   const course = flat[at]?.course;
+  const practice = index ? lessonMeta(index, lesson.id)?.practice : undefined;
+  const practiceTotal = practice ? practice.core + practice.advanced + practice.expert : 0;
+  const practiceBox = practiceTotal > 0 && (
+    <div class="practice-box">
+      <div><b>Practice this theme</b> · {practiceTotal} rated puzzles (Core {practice!.core} · Advanced {practice!.advanced} · Expert {practice!.expert})
+        <div class="muted small">Adaptive mode matches puzzles to your rating for this theme: {fmtRating(prog.ratings[lesson.id] ?? INITIAL)}.</div></div>
+      <a class="btn primary" href={href.practice(lesson.id)}>Practice →</a>
+    </div>
+  );
 
   const solved = (s: Step) => (firstTry: boolean, hinted: boolean) => {
     progress.recordStep(lesson.id, s.id, s.type, { firstTry, hinted });
@@ -76,6 +87,7 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
             {count(steps, 'master') > 0 && <span class="tag master">{count(steps, 'master')} master-game positions</span>}
             {count(steps, 'lichess') > 0 && <span class="tag lichess">{count(steps, 'lichess')} practice puzzles</span>}
           </div>
+          {practiceBox}
           <div class="actions">
             {steps.length > 0
               ? <button class="btn primary big" onClick={() => goStep(firstUndone(steps, done))}>{Object.keys(done).length ? 'Continue' : 'Start'} →</button>
@@ -86,6 +98,7 @@ export function LessonPage({ id, step }: { id: string; step: number }) {
 
       {cur && <StepView key={cur.id} lesson={lesson} step={cur} onSolved={solved(cur)} header={<span class="count">{step} / {steps.length}</span>} />}
 
+      {step === steps.length && steps.length > 0 && allDone && practiceBox}
       <footer class="lesson-nav">
         {step > 0
           ? <button class="btn ghost" onClick={() => goStep(step - 1)}>← Back</button>

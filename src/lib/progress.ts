@@ -2,7 +2,8 @@
 // Export/import on the settings page moves them between devices.
 import { useEffect, useState } from 'preact/hooks';
 import { fsrs, createEmptyCard, Rating, type Card, type Grade } from 'ts-fsrs';
-import type { Step } from './types';
+import type { Step, Tier } from './types';
+import { INITIAL, update, type Rating as GlickoRating } from './glicko';
 
 export interface StepResult { done: boolean; firstTry: boolean; at: number }
 export interface SolveResult { firstTry: boolean; hinted: boolean }
@@ -17,14 +18,16 @@ export interface Progress {
   quizzes: Record<string, { best: number; total: number }>;
   srs: Record<string, SrsCard>;                        // `${lesson}/${step}` -> card
   imbalance: Record<string, { right: number; total: number; at: number }>; // `${lesson}/${step}` -> checklist score
+  ratings: Record<string, GlickoRating>;               // lessonId (theme) -> Glicko-2 rating
+  practice: Record<string, Record<string, { solved: boolean; tier: Tier; at: number }>>; // lessonId -> itemId -> last result
   last?: { lesson: string; step: number };
-  settings: { imbalanceChecklist: boolean; playElo: number };
+  settings: { imbalanceChecklist: boolean; playElo: number; unlockAllTiers: boolean };
 }
 
 const KEY = 'cst-progress-v1';
 const empty = (): Progress => ({
-  v: 2, steps: {}, lessonsDone: {}, quizzes: {}, srs: {}, imbalance: {},
-  settings: { imbalanceChecklist: true, playElo: 2000 },
+  v: 2, steps: {}, lessonsDone: {}, quizzes: {}, srs: {}, imbalance: {}, ratings: {}, practice: {},
+  settings: { imbalanceChecklist: true, playElo: 2000, unlockAllTiers: false },
 });
 
 const scheduler = fsrs({ enable_fuzz: true, enable_short_term: false, request_retention: 0.9 });
@@ -98,6 +101,16 @@ export const progress = {
     const prev = state.quizzes[course];
     if (!prev || score > prev.best) state.quizzes[course] = { best: score, total };
     commit();
+  },
+  /** Records a practice attempt and updates the theme rating; returns [before, after]. */
+  recordPractice(lesson: string, item: string, tier: Tier, puzzleRating: number, puzzleRd: number, score: number): [GlickoRating, GlickoRating] {
+    const before = state.ratings[lesson] ?? { ...INITIAL };
+    const after = update(before, puzzleRating, puzzleRd, score);
+    state.ratings[lesson] = after;
+    const rec = (state.practice[lesson] ??= {});
+    rec[item] = { solved: score > 0, tier, at: Date.now() };
+    commit();
+    return [before, after];
   },
   setSetting<K extends keyof Progress['settings']>(k: K, v: Progress['settings'][K]) { state.settings[k] = v; commit(); },
   export: () => JSON.stringify(state),

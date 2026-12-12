@@ -17,7 +17,8 @@ import { join } from 'node:path';
 import { tokenize, replay, setupFromPlacement, tryPosition, boardOf, START_FEN } from './lib/chess.ts';
 import { studentPositions } from './lib/positions.ts';
 import { epd } from '../src/lib/epd.ts';
-import type { AnalysisCache, ConceptCheck, Course, Lesson, LessonMeta, Step, Quiz, LichessPuzzle, ImbalanceTag, MasterStep } from '../src/lib/types.ts';
+import type { AnalysisCache, ConceptCheck, Course, Lesson, LessonMeta, Step, Quiz, LichessPuzzle, ImbalanceTag, MasterStep, PracticeItem, PracticePool, Tier } from '../src/lib/types.ts';
+import { tierOf } from '../src/lib/types.ts';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const SRC = join(ROOT, 'content-src');
@@ -291,6 +292,22 @@ const allQuizzes: Quiz[] = quizzesRaw.map((q, i) => ({
 }));
 const partOfQuiz = new Map(quizzesRaw.map((q, i) => [allQuizzes[i].id, q.part as string]));
 const quizzesFor = (title: string) => allQuizzes.filter((q) => q.related.some((t) => t.toLowerCase() === title.toLowerCase()));
+// ---------- practice pools (tiered, rated) ----------
+const practiceLichess: Record<string, Record<Tier, LichessPuzzle[]>> = readJson(join(SRC, 'practice-lichess.json'), {});
+const practiceMasters: Record<string, MasterStep[]> = readJson(join(SRC, 'practice-masters.json'), {});
+const pools = new Map<string, PracticeItem[]>();
+for (const [lesson, tiers] of Object.entries(practiceLichess))
+  for (const list of Object.values(tiers)) for (const p of list)
+    (pools.get(lesson) ?? pools.set(lesson, []).get(lesson)!).push({ id: `p-${p.id}`, tier: tierOf(p.rating), rating: p.rating, step: { type: 'lichess', id: `pli-${p.id}`, puzzle: p } });
+for (const [lesson, list] of Object.entries(practiceMasters))
+  for (const m of list) {
+    const rating = m.difficulty?.rating ?? 1800;
+    (pools.get(lesson) ?? pools.set(lesson, []).get(lesson)!).push({ id: m.id, tier: tierOf(rating), rating, estimated: true, step: m });
+  }
+mkdirSync(join(OUT, 'practice'), { recursive: true });
+const stalePractice = new Set(readdirSync(join(OUT, 'practice')));
+let practiceMissing = 0, practiceItems = 0;
+
 const courses: Course[] = [];
 let missingAnalysis = 0;
 for (const c of curriculum.courses) {
@@ -321,6 +338,17 @@ for (const c of curriculum.courses) {
       }
       writeFileSync(join(OUT, 'lessons', `${sec.id}.json`), JSON.stringify(lesson));
       staleLessons.delete(`${sec.id}.json`);
+      const items = (pools.get(sec.id) ?? []).sort((a, b) => a.rating - b.rating);
+      if (items.length) {
+        const pool: PracticePool = { lesson: sec.id, title: sec.title, items, analysis: {} };
+        for (const it of items) for (const fen of studentPositions(it.step).fens) {
+          const a = analysis[epd(fen)];
+          if (a) pool.analysis[epd(fen)] = trimAnalysis(a); else practiceMissing++;
+        }
+        writeFileSync(join(OUT, 'practice', `${sec.id}.json`), JSON.stringify(pool));
+        stalePractice.delete(`${sec.id}.json`);
+        practiceItems += items.length;
+      }
       unit.lessons.push({
         id: sec.id, title: sec.title, bookPages: sec.bookPages,
         counts: {
@@ -331,6 +359,11 @@ for (const c of curriculum.courses) {
           questions: steps.filter((s) => s.type === 'question').length,
           masters: steps.filter((s) => s.type === 'master').length,
         },
+        practice: items.length ? {
+          core: items.filter((i) => i.tier === 'core').length,
+          advanced: items.filter((i) => i.tier === 'advanced').length,
+          expert: items.filter((i) => i.tier === 'expert').length,
+        } : undefined,
       });
     }
     course.units.push(unit);
@@ -343,6 +376,7 @@ for (const c of curriculum.courses) {
 }
 
 for (const f of staleLessons) rmSync(join(OUT, 'lessons', f));
+for (const f of stalePractice) rmSync(join(OUT, 'practice', f));
 writeFileSync(join(OUT, 'index.json'), JSON.stringify({
   generated: new Date().toISOString().slice(0, 10),
   source: 'Based on Jeremy Silman, The Complete Book of Chess Strategy (Siles Press, 1998). Explanations paraphrased.',
@@ -353,6 +387,7 @@ const report = [
   '# Content validation report', '',
   `Diagrams: ${stats.diagrams} · puzzles: ${stats.puzzles} · concept checks: ${stats.concepts} · excluded: ${stats.excluded}`,
   `Book lines replayed: ${stats.lines} · failing: ${stats.lineErrors} · Lichess puzzles: ${stats.lichess}`,
+  `Practice pools: ${pools.size} lessons, ${practiceItems} items · positions without analysis: ${practiceMissing}`,
   `Imbalance tags: ${imbalances.size} (material corrected from the board: ${stats.imbalanceMaterialFixed}) · master-game positions: ${stats.masters}`,
   `Analysis cache entries: ${Object.keys(analysis).length} · student positions without analysis: ${missingAnalysis}`, '',
   '## Issues', '', ...issues.map((i) => `- ${i}`), '',

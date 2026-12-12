@@ -31,11 +31,14 @@ export function About() {
         <li><b>Imbalance checklist</b>: before middlegame diagrams you list Silman's six imbalances (material, space, pawn structure, minor pieces, development, initiative) and compare with the book's reading.</li>
         <li><b>Play it out</b>: continue any position against Stockfish 19 at a strength you choose, with a goal (convert, hold, defend). Positions with 7 pieces or fewer use the Lichess tablebase for perfect play.</li>
         <li><b>Master-game positions</b> come from real over-the-board games (Lichess broadcast database, CC0) where a 2400+ player applied the lesson's idea and Stockfish 19 confirms the move.</li>
+        <li><b>Rated practice</b>: lessons with a practice pool offer Core (below 2000), Advanced (2000–2399) and Expert (2400+) puzzles. Adaptive mode tracks a Glicko-2 rating per theme and serves puzzles slightly above it. Strategic positions from master games carry an estimated rating measured from how deep Stockfish must search to find the move.</li>
         <li><b>Spaced repetition</b>: opening lines, book and master puzzles, and anything you miss are scheduled for <a href={href.review()}>review</a> with the FSRS algorithm.</li>
       </ul>
       <h2>Settings</h2>
       <label class="setting"><input type="checkbox" checked={p.settings.imbalanceChecklist}
         onChange={(e) => progress.setSetting('imbalanceChecklist', (e.target as HTMLInputElement).checked)} /> Show the imbalance checklist before middlegame diagrams</label>
+      <label class="setting"><input type="checkbox" checked={p.settings.unlockAllTiers}
+        onChange={(e) => progress.setSetting('unlockAllTiers', (e.target as HTMLInputElement).checked)} /> Unlock all practice tiers (Advanced and Expert) right away</label>
       <h2>Engine</h2>
       <p>Endgame positions with 7 pieces or fewer are checked against the public Lichess tablebase (only the position is sent). The analysis board runs Stockfish 19 (lite network, WebAssembly) in your browser. {iso ? 'This page is cross-origin isolated, so the multi-threaded build is used.' : 'This page is not cross-origin isolated, so the single-threaded build is used (deploy with the included _headers / vercel.json to enable threads).'}</p>
       <h2>Your progress</h2>

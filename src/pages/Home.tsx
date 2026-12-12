@@ -42,6 +42,22 @@ export function Home() {
         </div>
         <div class="overall"><div class="bar"><div style={{ width: `${(100 * totals.done) / Math.max(1, totals.total)}%` }} /></div><span>{totals.done} / {totals.total} lessons</span></div>
       </section>
+      {(() => {
+        const rated = Object.entries(p.ratings).filter(([, r]) => r.n > 0).map(([id, r]) => ({ id, r, title: flat.find((l) => l.id === id)?.title ?? id })).sort((a, b) => a.r.r - b.r.r);
+        if (!rated.length) return null;
+        const avg = Math.round(rated.reduce((n, x) => n + x.r.r, 0) / rated.length);
+        return (
+          <section class="card themes-card">
+            <h2>Your theme ratings <span class="muted small">average {avg} over {rated.length} {rated.length === 1 ? 'theme' : 'themes'}</span></h2>
+            <ol class="theme-list">
+              {rated.slice(0, 6).map((x) => (
+                <li key={x.id}><a href={href.practice(x.id)}><span class="title">{x.title}</span><span class="bar"><div style={{ width: `${Math.max(4, Math.min(100, (x.r.r - 1200) / 16))}%` }} /></span><b>{Math.round(x.r.r)}{x.r.rd > 110 ? '?' : ''}</b></a></li>
+              ))}
+            </ol>
+            <p class="muted small">Weakest first. "?" marks a provisional rating (play more to firm it up).</p>
+          </section>
+        );
+      })()}
       <section class="courses">
         {index.courses.map((c) => {
           const r = courseProgress(c, p);

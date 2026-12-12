@@ -49,6 +49,7 @@ export function CoursePage({ id }: { id: string }) {
                       {(l.counts.masters ?? 0) > 0 && <span class="tag master">{l.counts.masters} master games</span>}
                       {(l.counts.questions ?? 0) > 0 && <span class="tag question">{l.counts.questions} {l.counts.questions === 1 ? 'question' : 'questions'}</span>}
                       {l.counts.lichess > 0 && <span class="tag lichess">{l.counts.lichess} practice</span>}
+                      {l.practice && <span class="tag rated" title="Rated practice pool (Core / Advanced / Expert)">{p.ratings[l.id] ? `★ ${Math.round(p.ratings[l.id].r)}` : `+${l.practice.core + l.practice.advanced + l.practice.expert} rated`}</span>}
                       {total === 0 && <span class="tag">reading</span>}
                     </span>
                     <span class="pages">p. {l.bookPages[0]}</span>

@@ -12,7 +12,7 @@
 import { readFileSync, writeFileSync, readdirSync, existsSync } from 'node:fs';
 import { join } from 'node:path';
 import { cpus } from 'node:os';
-import type { AnalysisCache, Lesson } from '../src/lib/types.ts';
+import type { AnalysisCache, Lesson, PracticePool } from '../src/lib/types.ts';
 import { Engine } from './lib/uci-engine.ts';
 import { epd } from '../src/lib/epd.ts';
 import { studentPositions } from './lib/positions.ts';
@@ -47,6 +47,14 @@ for (const f of readdirSync(lessonDir)) {
   const lesson: Lesson = JSON.parse(readFileSync(join(lessonDir, f), 'utf8'));
   for (const s of lesson.steps) {
     const { fens, kind } = studentPositions(s);
+    for (const fen of fens) add(fen, kind === 'book' ? DEPTH_BOOK : DEPTH_LICHESS);
+  }
+}
+const practiceDir = join(ROOT, 'public', 'data', 'practice');
+if (existsSync(practiceDir)) for (const f of readdirSync(practiceDir)) {
+  const pool: PracticePool = JSON.parse(readFileSync(join(practiceDir, f), 'utf8'));
+  for (const it of pool.items) {
+    const { fens, kind } = studentPositions(it.step);
     for (const fen of fens) add(fen, kind === 'book' ? DEPTH_BOOK : DEPTH_LICHESS);
   }
 }

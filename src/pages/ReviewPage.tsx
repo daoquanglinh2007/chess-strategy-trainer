@@ -1,7 +1,7 @@
 // Spaced repetition (FSRS): review due positions and opening lines; grading is automatic
 // (clean solve = Good, text hint = Hard, mistake or revealed move = Again).
 import { useEffect, useState } from 'preact/hooks';
-import { loadLesson, loadIndex, flatLessons } from '../lib/data';
+import { loadLessonOrPractice, loadIndex, flatLessons, PRACTICE_PREFIX } from '../lib/data';
 import { useProgress, progress, dueCards, gradeOf } from '../lib/progress';
 import { href } from '../lib/router';
 import { StepView, KIND } from '../components/StepView';
@@ -37,7 +37,7 @@ export function ReviewPage() {
     const c = p.srs[session[i]];
     if (!c) { setI(i + 1); return; }
     setAnswered(null);
-    loadLesson(c.lesson).then((lesson) => {
+    loadLessonOrPractice(c.lesson).then((lesson) => {
       const step = lesson.steps.find((s) => s.id === c.step);
       if (!step) { progress.removeFromReview(session[i]); setI(i + 1); return; } // content changed: drop the card
       setItem({ lesson, step });
@@ -92,9 +92,9 @@ export function ReviewPage() {
           <ol class="lessons">
             {deck.map(([key, c]) => (
               <li key={key}>
-                <a href={href.lesson(c.lesson)}>
+                <a href={c.lesson.startsWith(PRACTICE_PREFIX) ? href.practice(c.lesson.slice(PRACTICE_PREFIX.length)) : href.lesson(c.lesson)}>
                   <span class="check">{c.card.due <= new Date() ? '●' : '○'}</span>
-                  <span class="title">{titles[c.lesson] ?? c.lesson}</span>
+                  <span class="title">{c.lesson.startsWith(PRACTICE_PREFIX) ? `${titles[c.lesson.slice(PRACTICE_PREFIX.length)] ?? ''} · practice` : titles[c.lesson] ?? c.lesson}</span>
                   <span class="counts"><span class={`tag ${c.type}`}>{KIND[c.type]}{c.step.startsWith('d') ? ` ${c.step.slice(1)}` : ''}</span></span>
                   <span class="pages">{when(c.card.due)}</span>
                 </a>

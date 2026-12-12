@@ -11,7 +11,9 @@ import { join } from 'node:path';
 import { position, playUci, START_FEN } from '../src/lib/chess.ts';
 import { epd } from '../src/lib/epd.ts';
 import { studentPositions } from './lib/positions.ts';
-import type { Lesson, Course, Quiz, ConceptCheck } from '../src/lib/types.ts';
+import type { Lesson, Course, Quiz, ConceptCheck, PracticePool } from '../src/lib/types.ts';
+import { tierOf } from '../src/lib/types.ts';
+import { existsSync } from 'node:fs';
 
 const ROOT = new URL('..', import.meta.url).pathname;
 const DATA = join(ROOT, 'public', 'data');
@@ -63,6 +65,31 @@ for (const id of ids) {
     for (const fen of studentPositions(s).fens) if (!l.analysis[epd(fen)]) warnMissing++;
   }
 }
+// practice pools: every item replays, ratings are sane, tiers match ratings, index counts match files
+let practiceItems = 0, practiceMissing = 0;
+const pDir = join(DATA, 'practice');
+for (const c of index.courses) for (const u of c.units) for (const l of u.lessons) {
+  const file = join(pDir, `${l.id}.json`);
+  if (!l.practice) { if (existsSync(file)) errors.push(`${l.id}: practice file without index entry`); continue; }
+  if (!existsSync(file)) { errors.push(`${l.id}: index lists practice but no file`); continue; }
+  const pool: PracticePool = JSON.parse(readFileSync(file, 'utf8'));
+  const ids = new Set<string>();
+  for (const it of pool.items) {
+    const tag = `practice/${l.id}/${it.id}`;
+    practiceItems++;
+    if (ids.has(it.id)) errors.push(`${tag}: duplicate id`); ids.add(it.id);
+    if (!(it.rating >= 1000 && it.rating <= 3200)) errors.push(`${tag}: rating ${it.rating} out of range`);
+    if (tierOf(it.rating) !== it.tier) errors.push(`${tag}: tier ${it.tier} does not match rating ${it.rating}`);
+    if (it.step.type === 'lichess') replays(it.step.puzzle.fen, it.step.puzzle.moves, tag);
+    else replays(it.step.fen, it.step.line.uci, tag);
+    for (const fen of studentPositions(it.step).fens) if (!pool.analysis[epd(fen)]) practiceMissing++;
+  }
+  const counts = { core: 0, advanced: 0, expert: 0 };
+  for (const it of pool.items) counts[it.tier]++;
+  if (counts.core !== l.practice.core || counts.advanced !== l.practice.advanced || counts.expert !== l.practice.expert) errors.push(`${l.id}: practice counts differ from index`);
+}
+console.log(`${practiceItems} practice items checked; ${practiceMissing} practice positions without pre-computed analysis`);
+
 for (const c of index.courses) {
   const qs: Quiz[] = JSON.parse(readFileSync(join(DATA, 'quizzes', `${c.id}.json`), 'utf8'));
   if (qs.length !== c.quizCount) errors.push(`${c.id}: quiz count mismatch`);

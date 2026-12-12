@@ -92,6 +92,8 @@ export interface MasterStep {
   hint: string;
   explanation: string;
   game: { white: string; black: string; whiteElo?: number; blackElo?: number; event: string; date: string; moveNo: number; url?: string };
+  /** Measured difficulty for practice positions: depth at which Stockfish first finds the move, and a rating estimate. */
+  difficulty?: { rating: number; depthToFind: number; estimated: boolean };
 }
 
 export type Step = PuzzleStep | ConceptStep | OpeningStep | LichessStep | QuestionStep | MasterStep;
@@ -109,11 +111,20 @@ export interface Lesson {
   analysis: AnalysisCache;                 // every student-to-move position in this lesson
 }
 
+export type Tier = 'core' | 'advanced' | 'expert';
+export const TIER_RANGE: Record<Tier, [number, number]> = { core: [0, 1999], advanced: [2000, 2399], expert: [2400, 9999] };
+export const tierOf = (rating: number): Tier => (rating >= 2400 ? 'expert' : rating >= 2000 ? 'advanced' : 'core');
+
+/** One extra puzzle in a lesson's practice pool, with its rating (Lichess rating, or measured estimate). */
+export interface PracticeItem { id: string; tier: Tier; rating: number; estimated?: boolean; step: LichessStep | MasterStep }
+export interface PracticePool { lesson: string; title: string; items: PracticeItem[]; analysis: AnalysisCache }
+
 export interface LessonMeta {
   id: string;
   title: string;
   bookPages: [number, number];
   counts: { puzzles: number; concepts: number; openings: number; lichess: number; questions: number; masters?: number };
+  practice?: Record<Tier, number>;          // sizes of the tiered practice pool (absent = none)
 }
 
 export interface Course {

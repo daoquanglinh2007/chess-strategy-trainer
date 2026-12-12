@@ -13,6 +13,9 @@ Interactive lessons built on Jeremy Silman's *The Complete Book of Chess Strateg
 - **Imbalance checklist** (Silman's core method): before each middlegame diagram you mark who holds the six imbalances the book names (material, space, pawn structure, minor pieces, development, initiative). You are graded against a reading grounded in the book, with a one-line reason for each and the resulting plan.
 - **Play it out vs Stockfish**: after a puzzle, concept, opening line or practice puzzle, continue the position against Stockfish 19 (1500–2500 or full strength) with a concrete goal: convert, hold, defend or keep the balance. Positions with 7 pieces or fewer use the Lichess tablebase for perfect defence, and any move that throws away the result is flagged immediately, with take-back.
 - **72 master-game positions**: strategic exercises mined from real over-the-board games between 2400+ players (Lichess broadcast database, CC0): minority attacks, IQP breaks and blockades, knight outposts, open files, doubled rooks, rooks on the 7th, pawn-chain breaks and hanging-pawn breaks. Each is kept only if Stockfish 19 independently picks the master's move as clearly best.
+- **Rated practice with difficulty tiers**: lessons get a practice pool split into Core (below 2000), Advanced (2000–2399) and Expert (2400+). Tactical and endgame lessons draw 1,510 extra Lichess puzzles up to 2850; 9 strategic lessons draw 225 rated positions mined from master games (84 Core, 117 Advanced, 24 Expert). Higher tiers unlock as you improve, or all at once in settings.
+- **Adaptive difficulty**: a Glicko-2 rating per theme (the system Lichess uses) updates after every attempt. Adaptive mode serves the next puzzle slightly above your level, and the home page lists your weakest themes.
+- **Hard strategic positions with measured difficulty**: master-game positions where the master's quiet move (no capture or check) is Stockfish 19's clear choice. Difficulty is measured by *depth-to-find*: the search depth from which Stockfish first finds the move and keeps it. Many continue for 2–3 master moves, each verified, and each gets an estimated rating.
 - **Spaced repetition (FSRS)**: opening lines and book or master puzzles join your review deck when you complete them; anything you miss joins too. Each card is rescheduled from how cleanly you solve it (clean = Good, hint = Hard, mistake = Again).
 - Progress saved in the browser (export/import on the settings page), light/dark themes, works on phones.
 
@@ -79,10 +82,12 @@ content-src/              source of truth for the lesson content
   curriculum.json         learning-path order + Lichess themes per lesson
   lichess.json            selected Lichess puzzles
   imbalances.json         Silman-imbalance tags for 185 middlegame diagrams (checklist answers)
-  masters.json            verified positions from master games
+  masters.json            verified positions from master games (inside lessons)
+  practice-lichess.json   tiered Lichess practice puzzles per lesson
+  practice-masters.json   rated hard positions from master games (depth-to-find)
   analysis.json           Stockfish 19 analysis cache
   validation-report.md    result of the last content build
-scripts/                  content pipeline (build-content, select-lichess, mine-masters, precompute, get-stockfish, test-content)
+scripts/                  content pipeline (build-content, select-lichess, select-practice, mine-masters, mine-hard, precompute, get-stockfish, test-content)
 tools/recognizer/         Python/OpenCV scanned-diagram recogniser and review-sheet generator
 docs/CONTENT_PIPELINE.md  how the content was produced and verified
 ```
@@ -105,6 +110,12 @@ To mine master-game positions (download any months of `lichess_db_broadcast_YYYY
 
 ```bash
 npm run content:masters && npm run content:build && npm run content:analyze && npm run content:build
+```
+
+To rebuild the rated practice pools (Lichess tiers, then hard master positions; then analyse them):
+
+```bash
+npm run content:practice && npm run content:hard && npm run content:build && npm run content:analyze && npm run content:build
 ```
 
 To re-pick the Lichess puzzles (download `lichess_db_puzzle.csv.zst` into `.cache/` first):

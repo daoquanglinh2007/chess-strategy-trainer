@@ -257,3 +257,21 @@ cg-board square.selected { background: rgba(47, 111, 98, .45); }
 .grade { align-self: center; font-size: .88rem; padding: 4px 10px; border-radius: 12px; background: var(--surface-2); }
 .grade.g1 { color: var(--bad); } .grade.g2 { color: #c99400; } .grade.g3 { color: var(--good); }
 .setting { display: flex; align-items: center; gap: 8px; margin: 6px 0; cursor: pointer; }
+
+/* ---- rated practice ---- */
+.small { font-size: .82rem; }
+.rating-pill { font-size: .9rem; color: var(--muted); background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 3px 12px; }
+.rating-pill b { color: var(--accent); }
+.tiers { display: flex; gap: 8px; flex-wrap: wrap; margin: 6px 0 16px; }
+.tierbtn { display: flex; flex-direction: column; align-items: flex-start; gap: 2px; padding: 8px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--surface); color: var(--text); font: inherit; cursor: pointer; min-width: 120px; }
+.tierbtn span { font-size: .78rem; color: var(--muted); }
+.tierbtn.on { border-color: var(--accent); background: var(--accent-soft); }
+.tierbtn:disabled { opacity: .5; cursor: not-allowed; }
+.practice-box { display: flex; align-items: center; justify-content: space-between; gap: 14px; flex-wrap: wrap; margin: 16px 0 4px; padding: 12px 16px; border-radius: var(--radius); border: 1px solid var(--accent); background: var(--accent-soft); }
+.tag.rated { color: var(--accent); }
+.themes-card { margin-top: 18px; }
+.themes-card h2 { display: flex; align-items: baseline; gap: 10px; flex-wrap: wrap; }
+.theme-list { list-style: none; padding: 0; margin: 6px 0; }
+.theme-list a { display: grid; grid-template-columns: minmax(120px, 1fr) 2fr 54px; gap: 12px; align-items: center; padding: 5px 0; color: var(--text); }
+.theme-list a:hover { text-decoration: none; color: var(--accent); }
+.theme-list b { text-align: right; }
