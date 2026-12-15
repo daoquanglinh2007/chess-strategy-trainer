@@ -200,7 +200,9 @@ main { overflow-x: clip; }
 /* analysis */
 .evalbar { position: relative; width: 22px; height: var(--board); background: #3b3a37; border-radius: 4px; overflow: hidden; }
 .evalbar .fill { position: absolute; bottom: 0; left: 0; right: 0; background: #f2f0ea; transition: height .3s; }
-.evalbar.black .fill { background: #f2f0ea; }
+.evalbar.black { background: #f2f0ea; }
+.evalbar.black .fill { background: #3b3a37; }
+.live-eval { line-height: 1.5; }
 .evalbar .val { position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%) rotate(-90deg); font-size: .68rem; font-weight: 700; color: #888; white-space: nowrap; }
 .engine-head { font-size: .85rem; color: var(--muted); margin-bottom: 6px; }
 .pvs { padding-left: 1.2em; margin: 6px 0; font-size: .9rem; }

@@ -21,13 +21,13 @@ export interface Progress {
   ratings: Record<string, GlickoRating>;               // lessonId (theme) -> Glicko-2 rating
   practice: Record<string, Record<string, { solved: boolean; tier: Tier; at: number }>>; // lessonId -> itemId -> last result
   last?: { lesson: string; step: number };
-  settings: { imbalanceChecklist: boolean; playElo: number; unlockAllTiers: boolean };
+  settings: { imbalanceChecklist: boolean; playElo: number; unlockAllTiers: boolean; playShowEval: boolean };
 }
 
 const KEY = 'cst-progress-v1';
 const empty = (): Progress => ({
   v: 2, steps: {}, lessonsDone: {}, quizzes: {}, srs: {}, imbalance: {}, ratings: {}, practice: {},
-  settings: { imbalanceChecklist: true, playElo: 2000, unlockAllTiers: false },
+  settings: { imbalanceChecklist: true, playElo: 2000, unlockAllTiers: false, playShowEval: false },
 });
 
 const scheduler = fsrs({ enable_fuzz: true, enable_short_term: false, request_retention: 0.9 });
